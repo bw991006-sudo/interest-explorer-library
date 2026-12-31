@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.4.0",
+  "release": "1.4.1",
   "updatedAt": "2027-01-01",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -2193,6 +2193,277 @@
           }
         ],
         "version": "动态实测榜，以打开时的车型版本、条件及测试日期为准。"
+      }
+    },
+    {
+      "id": "c-google-mlcc-llm",
+      "title": "Google 机器学习速成课｜大型语言模型简介",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm?hl=zh-cn",
+      "publisher": "Google for Developers",
+      "categoryIds": [
+        "ai"
+      ],
+      "primaryCategoryId": "ai",
+      "format": "course",
+      "language": "zh",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 45,
+        "max": 45,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从词元、上下文、模型训练到注意力机制，认识大模型的基本构造；可选读单元，不要求学完整套机器学习课程。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "具体中文教学模块含示例、练习及先修说明，补充AI原理而非仅学习工具操作。",
+        "scope": "读取中文模块实际正文、学习目标、45分钟官方估计与词元示例；另核英文对应页和Transformer章节。部分内容需要机器学习基础，未运行全部练习。",
+        "evidenceUrl": "https://developers.google.com/machine-learning/crash-course/llm?hl=zh-cn",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核原始入口、内容及适用范围",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-google-teachable-machine",
+      "title": "Teachable Machine｜自己训练一个图像分类模型",
+      "url": "https://www.teachablemachine.withgoogle.com/",
+      "publisher": "Google Teachable Machine",
+      "categoryIds": [
+        "ai"
+      ],
+      "primaryCategoryId": "ai",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "用两类物品照片训练一个小模型，换新的照片测试它能否识别；不用先写代码。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "项目提供收集样本、训练、测试与导出的完整体验路径，可以直观理解数据对机器学习的影响。",
+        "scope": "查阅项目官方说明及图像、声音、姿势三类示范；没有实际运行训练或核验手机端。建议使用电脑浏览器、非私人图片，按需选择权限；本地数据处理方式以实际项目设置为准。",
+        "evidenceUrl": "https://www.teachablemachine.withgoogle.com/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核材料、工具、访问及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "Teachable Machine 官方项目说明",
+            "url": "https://www.teachablemachine.withgoogle.com/",
+            "reason": "实际提供采样、训练、测试与导出流程，说明支持无代码图像分类。"
+          }
+        ],
+        "version": "截至2027-01-01的公开项目说明；浏览器、设备和权限条件需实测。"
+      }
+    },
+    {
+      "id": "c-iihs-small-overlap-front",
+      "title": "IIHS｜汽车小偏置正面碰撞测试到底在测什么？",
+      "url": "https://www.iihs.org/ratings/about-our-tests/small-overlap-front",
+      "publisher": "IIHS 美国公路安全保险协会",
+      "categoryIds": [
+        "tech",
+        "science"
+      ],
+      "primaryCategoryId": "tech",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "通过真实测试配置、假人传感器和车辆结构示意理解汽车碰撞安全评价。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "测试机构原始图文明确测试条件、测量方法与同重量车型比较的限制，有助于理解安全评级背后的工程。",
+        "scope": "读取官方正文及图示说明，包括碰撞重叠率、车身侵入与假人伤害风险评估。仅为美国该项测试原理，不是对具体车型、其他测试体系或现实事故的安全保证。",
+        "evidenceUrl": "https://www.iihs.org/ratings/about-our-tests/small-overlap-front",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核原始入口、内容及适用范围",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-ifixit-headphone-repairability-2026",
+      "title": "iFixit｜14款无线头戴耳机的可维修性比较",
+      "url": "https://www.ifixit.com/News/117206/were-now-scoring-wireless-headphones-for-repairability",
+      "publisher": "iFixit／Carsten Frauenheim",
+      "categoryIds": [
+        "tech"
+      ],
+      "primaryCategoryId": "tech",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从电池、耳垫、充电接口、模块化设计与配件供应看不同耳机为什么好修或难修。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "2026年首次头戴耳机专项评分报道有具体拆解观察、多个品牌差异和评分标准，拓宽数码测评视角。",
+        "scope": "读取2026-05-01完整公开正文中的14款设备、评分方法、代表性拆解及限制。iFixit经营维修相关业务，评分仅代表其维修标准，不是音质或购买排名；型号及数据以该次发布为限。",
+        "evidenceUrl": "https://www.ifixit.com/News/117206/were-now-scoring-wireless-headphones-for-repairability",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核原始入口、内容及适用范围",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-pod-fiction-industrial-design-chair",
+      "title": "纯属叙构 EP38｜不止于设计：每个人都可以做一把椅子",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6443665aa79cc8147027d706",
+      "publisher": "纯属叙构／贝望录／陈旻",
+      "categoryIds": [
+        "tech",
+        "art",
+        "craft",
+        "business",
+        "interview"
+      ],
+      "primaryCategoryId": "tech",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 81,
+        "max": 81,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "听工业设计师谈日常物件、材料创新、传统工艺、美学与设计行业；认识产品设计不止技术参数。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "具体节目跨越工业设计与工艺，嘉宾职业与主题明确；实际听众评论提及17:06关于设计语言的讨论以及从业体验共鸣。",
+        "scope": "读取小宇宙具体节目页、81分钟时长、嘉宾背景和可见评论；未收听全文，嘉宾观点及2023年行业经历不代表当前行业事实。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/6443665aa79cc8147027d706",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核原始入口、内容及适用范围",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "小宇宙具体节目与评论",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6443665aa79cc8147027d706",
+            "reason": "公开节目内容范围、主创、嘉宾、时长及两条涉及节目内容的评论。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-woks-velvet-chicken-video",
+      "title": "The Woks of Life｜为什么中式炒鸡肉能又嫩又滑？",
+      "url": "https://www.youtube.com/watch?v=odGG8AEf0LU",
+      "publisher": "The Woks of Life／Bill",
+      "categoryIds": [
+        "food"
+      ],
+      "primaryCategoryId": "food",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "从切肉、上浆和不同预处理方式的对照示范理解炒鸡肉的口感，附原作者图文步骤入口。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "具体视频时间轴包含有无上浆比较、不同炒法和成品试吃，原作者图文还提供食材、步骤及约20分钟制作参考。",
+        "scope": "核对原视频简介和时间轴（最后标注9:35试吃）及2025-06-20原作者实际食谱；没有播放视频，准确片长、字幕和本机访问未知。制作时注意生熟分离及彻底加热。",
+        "evidenceUrl": "https://www.youtube.com/watch?v=odGG8AEf0LU",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核材料、工具、访问及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "原作者视频",
+            "url": "https://www.youtube.com/watch?v=odGG8AEf0LU",
+            "reason": "具体示范主题与分段时间轴。"
+          },
+          {
+            "title": "原作者详细图文步骤",
+            "url": "https://thewoksoflife.com/how-to-velvet-chicken-stir-fry/",
+            "reason": "可直接阅读的食材、切肉、上浆与预处理步骤；视频访问受限时可读此页。"
+          }
+        ],
+        "version": "普通家庭炉灶与鸡肉；2025-06-20食谱及视频。"
+      }
+    },
+    {
+      "id": "c-joc-sweet-tamagoyaki",
+      "title": "Just One Cookbook｜日式厚蛋烧的层叠技巧",
+      "url": "https://www.justonecookbook.com/japanese-sweet-rolled-omelet/",
+      "publisher": "Just One Cookbook／Namiko Hirasawa Chen",
+      "categoryIds": [
+        "food"
+      ],
+      "primaryCategoryId": "food",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 30,
+        "max": 45,
+        "estimated": true
+      },
+      "sessionMode": "flexible",
+      "description": "探索日式甜蛋卷的调味、火候和分层卷制，普通圆平底锅也可尝试。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "有实际用料、逐步照片、锅具替代说明和火候提示，提供不同于家常番茄炒蛋的饮食文化与操作体验。",
+        "scope": "读取2025-02-10更新的实际配方、操作图文与常见问题；原作者估计30分钟，初次制作留更多时间，未亲自试做；含商品推广链接，不需要购买特定锅具，注意充分加热。",
+        "evidenceUrl": "https://www.justonecookbook.com/japanese-sweet-rolled-omelet/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核材料、工具、访问及适用条件",
+        "depth": "content",
+        "version": "2025年图文食谱；普通平底锅或蛋卷锅，食材及火候按实际调整。"
       }
     }
   ]

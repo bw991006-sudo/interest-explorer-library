@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.5.1",
+  "release": "1.5.2",
   "updatedAt": "2027-01-01",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -2228,9 +2228,10 @@
         "evidenceUrl": "https://developers.google.com/machine-learning/crash-course/llm?hl=zh-cn",
         "reviewedAt": "2027-01-01",
         "fit": "自主兴趣探索，不强制成果或购买",
-        "recheckAfter": "2027-12-31",
-        "recheckReason": "复核原始入口、内容及适用范围",
-        "depth": "content"
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "按技能课程条件复核 Google 官方模块、先修要求、内容及入口。",
+        "depth": "content",
+        "version": "Google 机器学习速成课中文模块（页面最后更新 2026-01-09）；课程假定已了解机器学习、回归、分类数据、泛化、神经网络和嵌入等基础概念。可按基础选择性阅读；不绑定具体商业大模型。"
       }
     },
     {

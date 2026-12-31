@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "release": "1.2.2",
+  "release": "1.3.0",
   "updatedAt": "2027-01-01",
   "libraryId": "interest-explorer-library",
   "title": "兴趣探索器公共资源库",
-  "releaseType": "coverage-first-increment",
+  "releaseType": "evidence-curation-and-coverage",
   "files": [
     {
       "path": "resources.json",
@@ -12,25 +12,25 @@
     },
     {
       "path": "contents.json",
-      "count": 29
+      "count": 41
     },
     {
       "path": "discoveries.json",
-      "count": 66
+      "count": 69
     }
   ],
   "counts": {
     "categories": 20,
     "resources": 43,
     "activeResources": 2,
-    "contents": 29,
-    "activeContents": 22,
-    "discoveries": 66,
-    "readyDiscoveries": 16,
-    "directDiscoveries": 13,
+    "contents": 41,
+    "activeContents": 34,
+    "discoveries": 69,
+    "readyDiscoveries": 19,
+    "directDiscoveries": 16,
     "featured": 2
   },
-  "reviewScope": "V1.2.2：新增6条公开正文核验的具体内容，优先补法律、心理及手工三个原零覆盖方向。法律采用中国大陆官方典型案例，保留依据、日期与半年内复核。文字阅读时长为估算；未验证手机端链接和音视频播放。",
+  "reviewScope": "V1.3.0新增12条具体内容，其中综合证据审核7条（未完整观看或试听），实质文字内容审核5条。覆盖电影、音乐、纪录片、商业、化妆、护肤；专业内容直接核查。保留旧条目及原审核历史，未知访问和片长不捏造。",
   "syncPolicy": {
     "publishManifestLast": true,
     "requireSameRelease": true,
@@ -50,6 +50,8 @@
     "v1.1.0：质量状态不等于个人偏好；未核验条目与原主题关联全部保留，已筛选条目记录具体审核依据与复核期限。",
     "v1.2.0：L1/ L2 与 L3 附加标记；审核深度独立。直达盲盒以合格具体内容为准，主题含L1入口也可供自主浏览。长内容按弹性预算分段；所有旧ID保留，个人状态不上传。",
     "v1.2.1：音乐鉴赏补齐3条L2，实际作品导赏/音乐文化讲稿的文字阅读入口；保留原有全部ID及审核依据，不改变客户端代码和筛选规则。",
-    "V1.2.2：覆盖优先增量，保留原资源与ID。不是全方向覆盖已完成；仍需补齐无可抽取条目的类别。"
-  ]
+    "V1.2.2：覆盖优先增量，保留原资源与ID。不是全方向覆盖已完成；仍需补齐无可抽取条目的类别。",
+    "V1.3.0：需客户端2.5.0及以上，新增 evidence/evidenceSources；旧客户端无法通过校验时保留旧缓存。候选不是正式推荐，新增内容优先补薄弱及真实音视频。"
+  ],
+  "minClientVersion": "2.5.0"
 }

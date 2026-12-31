@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.5.0",
+  "release": "1.5.1",
   "updatedAt": "2027-01-01",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -4458,6 +4458,1719 @@
           }
         ],
         "version": "以本人时间、肤质、工具与妆容需求为准。"
+      }
+    },
+    {
+      "id": "c-law-prepaid-2025",
+      "title": "预付式消费纠纷：健身、美容、培训充值如何适用规则",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/459321.html",
+      "publisher": "最高人民法院",
+      "categoryIds": [
+        "law",
+        "business"
+      ],
+      "primaryCategoryId": "law",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从司法解释认识消费者预付费用与经营者提供服务的法律关系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "从司法解释认识消费者预付费用与经营者提供服务的法律关系。",
+        "scope": "核对最高法公布的解释文本及第一条关于多次或持续提供商品服务的适用范围。",
+        "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/459321.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "中国大陆；法释〔2025〕4号，2025-05-01施行；官方原文；2027-01-01核对，实际纠纷按当时现行法律与具体事实判断。"
+      }
+    },
+    {
+      "id": "c-law-family-cases-2025",
+      "title": "婚姻家庭纠纷典型案例：房产加名、出资与未成年人保护",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/452761.html",
+      "publisher": "最高人民法院",
+      "categoryIds": [
+        "law"
+      ],
+      "primaryCategoryId": "law",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从具体家庭纠纷认识房屋出资、财产安排及保护子女利益的司法思路。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "从具体家庭纠纷认识房屋出资、财产安排及保护子女利益的司法思路。",
+        "scope": "核对2025-01-15发布的婚姻家庭典型案例主题及案例叙述，不将个案结果类推为统一分割比例。",
+        "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/452761.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "中国大陆；最高法2025-01-15婚姻家庭纠纷典型案例及所涉民法典规则；2027-01-01核对，实际纠纷按当时现行法律与具体事实判断。"
+      }
+    },
+    {
+      "id": "c-law-estate-administrator",
+      "title": "遗产管理人制度：遗产由谁管理、如何处理",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/500671.html",
+      "publisher": "最高人民法院",
+      "categoryIds": [
+        "law"
+      ],
+      "primaryCategoryId": "law",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "通过遗产管理典型案例认识遗产处理与对被继承人扶养较多者的利益保护。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "通过遗产管理典型案例认识遗产处理与对被继承人扶养较多者的利益保护。",
+        "scope": "核对2026年最高法公开遗产管理人典型案例及相关案情；不据此推定特定个人继承份额。",
+        "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/500671.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "中国大陆；民法典继承编遗产管理人制度；最高法2026年案例；2027-01-01核对，实际纠纷按当时现行法律与具体事实判断。"
+      }
+    },
+    {
+      "id": "c-law-ip-trademark-2025cases",
+      "title": "知识产权案例：描述性用语能不能成为商标",
+      "url": "https://ipc.court.gov.cn/zh-cn/news/view-5630.html",
+      "publisher": "最高人民法院",
+      "categoryIds": [
+        "law",
+        "business"
+      ],
+      "primaryCategoryId": "law",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从香氛商标案例理解品牌命名与显著性的关系，认识企业名称选择之外的知识产权问题。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "从香氛商标案例理解品牌命名与显著性的关系，认识企业名称选择之外的知识产权问题。",
+        "scope": "核对2026-04-20公开案例中有关商标显著性的争议及所涉条款。",
+        "evidenceUrl": "https://ipc.court.gov.cn/zh-cn/news/view-5630.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "中国大陆；商标法第十一条及最高人民法院知识产权法庭发布案例；2027-01-01核对，实际纠纷按当时现行法律与具体事实判断。"
+      }
+    },
+    {
+      "id": "c-law-ai-online-cases",
+      "title": "网络与AI服务的侵权责任案例",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/512041.html",
+      "publisher": "最高人民法院",
+      "categoryIds": [
+        "law",
+        "ai"
+      ],
+      "primaryCategoryId": "law",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "通过AI搜索链接相关案例了解平台服务、权利保护及对侵权线索的响应。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "通过AI搜索链接相关案例了解平台服务、权利保护及对侵权线索的响应。",
+        "scope": "核对最高法网络相关典型案例的具体事实及裁判理由；不将单一判决扩大到所有模型及服务。",
+        "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/512041.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "中国大陆；最高法2026年发布典型案例，相关判决涉及2025年事实与裁判；中国大陆网络知识产权规则；2027-01-01核对，实际纠纷按当时现行法律与具体事实判断。"
+      }
+    },
+    {
+      "id": "c-law-lease-service-agreement",
+      "title": "合同叫服务协议，实际可能是租赁吗？",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/484831.html",
+      "publisher": "最高人民法院",
+      "categoryIds": [
+        "law"
+      ],
+      "primaryCategoryId": "law",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "阅读具体住房合同争议，理解合同名称与实际权利义务不一定相同。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "阅读具体住房合同争议，理解合同名称与实际权利义务不一定相同。",
+        "scope": "核对最高法网站2025-12-25刊载的法院案例报道；此为报道而非完整裁判文书。",
+        "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/484831.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "中国大陆；民法典合同与租赁相关规则；具体合同性质需结合事实；2027-01-01核对，实际纠纷按当时现行法律与具体事实判断。"
+      }
+    },
+    {
+      "id": "c-skin-aad-facewash",
+      "title": "怎样温和地洗脸",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "理解水温、温和清洁及避免反复摩擦的基础原则。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "理解水温、温和清洁及避免反复摩擦的基础原则。",
+        "scope": "核对AAD洗脸步骤与避免用力擦洗的原文建议。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
+      }
+    },
+    {
+      "id": "c-skin-aad-brush-cleaning",
+      "title": "化妆刷怎样清洁与保养",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare",
+        "makeup"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "学习化妆工具清洁、彻底晾干及避免共用的日常卫生习惯。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "学习化妆工具清洁、彻底晾干及避免共用的日常卫生习惯。",
+        "scope": "核对AAD具体清洁步骤、频率和防止交叉污染的建议。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
+      }
+    },
+    {
+      "id": "c-skin-aad-remove-makeup",
+      "title": "卸妆：从化妆品残留到温和清洁",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare",
+        "makeup"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "认识卸妆产品与普通清洁的用途，以及不同妆容的清洁差异。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "认识卸妆产品与普通清洁的用途，以及不同妆容的清洁差异。",
+        "scope": "核对AAD关于卸妆及温和清洁的原文，不将清洁步骤固定为人人相同的流程。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
+      }
+    },
+    {
+      "id": "c-skin-aad-product-testing",
+      "title": "新护肤品如何先观察皮肤反应",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "理解小范围试用及出现刺激后的处理，不把试用等同医院过敏诊断。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "理解小范围试用及出现刺激后的处理，不把试用等同医院过敏诊断。",
+        "scope": "核对AAD居家小范围产品测试方法与局限。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
+      }
+    },
+    {
+      "id": "c-skin-aad-exfoliation",
+      "title": "去角质是否适合每一种皮肤",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "认识物理、化学去角质及皮肤状态对选择的影响。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "认识物理、化学去角质及皮肤状态对选择的影响。",
+        "scope": "核对AAD关于不同肤质、避免刺激及并非人人需要去角质的说明。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
+      }
+    },
+    {
+      "id": "c-skin-aad-retinoids",
+      "title": "维A类成分与视黄醇：概念、差异及注意事项",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "理解维A类概念、刺激风险及特殊人群限制，不安排自行用药。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "理解维A类概念、刺激风险及特殊人群限制，不安排自行用药。",
+        "scope": "核对AAD原文的类型、刺激及妊娠期相关警示；不提供用量或处方。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
+      }
+    },
+    {
+      "id": "c-skin-aad-lips",
+      "title": "嘴唇干裂时常见护理误区",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "认识可能刺激唇部的产品及日常防护，理解何时寻求专业帮助。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "认识可能刺激唇部的产品及日常防护，理解何时寻求专业帮助。",
+        "scope": "核对AAD关于刺激成分、唇部护理及防晒的建议。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
+      }
+    },
+    {
+      "id": "c-skin-aad-makeup-expiry",
+      "title": "化妆品与防晒用品何时应更换",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen?pp=1",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare",
+        "makeup"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "了解化妆品保存、更换及变质线索，减少长期囤放和不卫生使用。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "了解化妆品保存、更换及变质线索，减少长期囤放和不卫生使用。",
+        "scope": "核对AAD公开更换及保存建议；以实际包装、产品状况及当地要求为准。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen?pp=1",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
+      }
+    },
+    {
+      "id": "c-psych-memory-perception",
+      "title": "中科院心理所｜记忆如何影响感知",
+      "url": "https://psych.cas.cn/news/kyjz/202508/t20250820_7907681.html",
+      "publisher": "中国科学院心理研究所",
+      "categoryIds": [
+        "psychology",
+        "science"
+      ],
+      "primaryCategoryId": "psychology",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从记忆与感知研究理解脑内信息不只是被动接收。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "从记忆与感知研究理解脑内信息不只是被动接收。",
+        "scope": "核对研究机构介绍的记忆与感知问题及颅内刺激研究方法；不将研究结果用于个人诊断。",
+        "evidenceUrl": "https://psych.cas.cn/news/kyjz/202508/t20250820_7907681.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-psych-ai-emotion",
+      "title": "人和多模态模型怎样理解面部表情",
+      "url": "https://www.psych.cas.cn/news/kyjz/202612/t20261208_8322851.html",
+      "publisher": "中国科学院心理研究所",
+      "categoryIds": [
+        "psychology",
+        "ai"
+      ],
+      "primaryCategoryId": "psychology",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "了解人与AI在识别表情信息时可能具有不同判断方式。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "了解人与AI在识别表情信息时可能具有不同判断方式。",
+        "scope": "核对原研究所公布的面部表情识别比较、冲突信息及眼部线索研究；结果受实验设置限制，不能据此诊断情绪。",
+        "evidenceUrl": "https://www.psych.cas.cn/news/kyjz/202612/t20261208_8322851.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-psych-mind-wandering",
+      "title": "任务难度与走神的脑活动研究",
+      "url": "https://www.psych.cas.cn/news/kyjz/202506/t20250617_7870890.html",
+      "publisher": "中国科学院心理研究所",
+      "categoryIds": [
+        "psychology",
+        "science"
+      ],
+      "primaryCategoryId": "psychology",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "认识走神如何成为可研究的心理现象，以及任务难度和神经活动之间的关系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "认识走神如何成为可研究的心理现象，以及任务难度和神经活动之间的关系。",
+        "scope": "核对研究机构正文的任务难度、走神及相位同步指标；不把研究应用为自我诊断。",
+        "evidenceUrl": "https://www.psych.cas.cn/news/kyjz/202506/t20250617_7870890.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-ai-google-embeddings",
+      "title": "Google机器学习速成课｜嵌入向量",
+      "url": "https://developers.google.com/machine-learning/crash-course/embeddings?hl=zh-cn",
+      "publisher": "Google",
+      "categoryIds": [
+        "ai"
+      ],
+      "primaryCategoryId": "ai",
+      "format": "course",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "通过推荐与数据表示例子理解为什么机器学习需要嵌入向量。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "通过推荐与数据表示例子理解为什么机器学习需要嵌入向量。",
+        "scope": "核对中文模块中的嵌入向量介绍及食物推荐例子，可按章节选读。",
+        "evidenceUrl": "https://developers.google.com/machine-learning/crash-course/embeddings?hl=zh-cn",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "2027-01-01核对的机器学习速成课模块；有基础机器学习概念更易理解。"
+      }
+    },
+    {
+      "id": "c-ai-hf-transformers-pipeline",
+      "title": "Hugging Face 中文课程｜试用 Transformers 的 pipeline",
+      "url": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/3",
+      "publisher": "Hugging Face",
+      "categoryIds": [
+        "ai"
+      ],
+      "primaryCategoryId": "ai",
+      "format": "course",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "通过实际文本分类等示例认识预处理、模型与后处理的基本流程。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "通过实际文本分类等示例认识预处理、模型与后处理的基本流程。",
+        "scope": "核对中文具体课程页及代码示例；未运行代码，软件环境及模型版本可能变化。",
+        "evidenceUrl": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/3",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "具体中文课程章节；执行代码时以当时依赖及模型文档为准。"
+      }
+    },
+    {
+      "id": "c-ai-pair-mental-models",
+      "title": "Google PAIR｜让使用者理解AI产品的能力与边界",
+      "url": "https://pair.withgoogle.com/guidebook-v2/chapter/mental-models/",
+      "publisher": "Google PAIR",
+      "categoryIds": [
+        "ai",
+        "business"
+      ],
+      "primaryCategoryId": "ai",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从产品设计角度认识用户预期、反馈及怎样建立准确的AI心智模型。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从产品设计角度认识用户预期、反馈及怎样建立准确的AI心智模型。",
+        "scope": "核对指南关于使用预期、系统输出及设计提示的具体内容；为设计方法，不是模型能力保证。",
+        "evidenceUrl": "https://pair.withgoogle.com/guidebook-v2/chapter/mental-models/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-photo-nikon-focal-length",
+      "title": "尼康｜焦距为何改变画面范围",
+      "url": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-focal-length?src=14",
+      "publisher": "Nikon",
+      "categoryIds": [
+        "photo"
+      ],
+      "primaryCategoryId": "photo",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "认识广角、标准、长焦视角差异，联系手机与相机的取景。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "认识广角、标准、长焦视角差异，联系手机与相机的取景。",
+        "scope": "核对文章中焦距与视角、放大效果的解释；不要求购买镜头。",
+        "evidenceUrl": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-focal-length?src=14",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "通用摄影光学概念；具体设备的等效焦距以规格为准。"
+      }
+    },
+    {
+      "id": "c-photo-adobe-thirds",
+      "title": "Adobe｜三分构图法与何时打破它",
+      "url": "https://www.adobe.com/uk/creativecloud/photography/discover/rule-of-thirds.html?msockid=2cef19ddcec469053a8f0f1acf6e6815",
+      "publisher": "Adobe",
+      "categoryIds": [
+        "photo"
+      ],
+      "primaryCategoryId": "photo",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "借摄影示例理解网格、主体位置和构图留白，不把三分法当作硬性要求。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "借摄影示例理解网格、主体位置和构图留白，不把三分法当作硬性要求。",
+        "scope": "核对实际示例与构图原则说明，不要求使用Adobe软件。",
+        "evidenceUrl": "https://www.adobe.com/uk/creativecloud/photography/discover/rule-of-thirds.html?msockid=2cef19ddcec469053a8f0f1acf6e6815",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "通用构图思路，手机、相机均可尝试。"
+      }
+    },
+    {
+      "id": "c-style-kci-japonism",
+      "title": "京都服饰文化研究财团｜日本美学与西方时尚",
+      "url": "https://artsandculture.google.com/story/japonism-in-fashion-kyoto-costume-institute/6AWBrz8WpvPzKQ?hl=en",
+      "publisher": "Kyoto Costume Institute / Google Arts & Culture",
+      "categoryIds": [
+        "style",
+        "art",
+        "history"
+      ],
+      "primaryCategoryId": "style",
+      "format": "collection",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "观察和服结构、纹样及日本设计师对不同年代服装设计的影响。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "观察和服结构、纹样及日本设计师对不同年代服装设计的影响。",
+        "scope": "核对具体在线展览服装案例与图文说明；未实测手机图像加载。",
+        "evidenceUrl": "https://artsandculture.google.com/story/japonism-in-fashion-kyoto-costume-institute/6AWBrz8WpvPzKQ?hl=en",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-style-va-fashion-gallery",
+      "title": "V&A｜从历史服装观察轮廓与社会风格",
+      "url": "https://artsandculture.google.com/story/gallery-of-fashion-victoria-and-albert-museum/3QWR3WPWCVUsKQ?hl=en",
+      "publisher": "Victoria and Albert Museum / Google Arts & Culture",
+      "categoryIds": [
+        "style",
+        "art",
+        "history"
+      ],
+      "primaryCategoryId": "style",
+      "format": "collection",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "通过不同时代的服饰实物观察面料、廓形及社会审美变化。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "通过不同时代的服饰实物观察面料、廓形及社会审美变化。",
+        "scope": "核对具体展览的历史服装与轮廓演变内容；非当代购物建议。",
+        "evidenceUrl": "https://artsandculture.google.com/story/gallery-of-fashion-victoria-and-albert-museum/3QWR3WPWCVUsKQ?hl=en",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-style-sari-textiles",
+      "title": "印度纱丽：织造技法与穿着文化",
+      "url": "https://artsandculture.google.com/story/wAUhJhNY4glTLQ",
+      "publisher": "Google Arts & Culture",
+      "categoryIds": [
+        "style",
+        "craft",
+        "art",
+        "geography"
+      ],
+      "primaryCategoryId": "style",
+      "format": "collection",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "借纱丽实物图文认识不同地区的织物、纹样和围裹方式。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "借纱丽实物图文认识不同地区的织物、纹样和围裹方式。",
+        "scope": "核对具体纺织与服装文化展览的织造、染色及穿着实例；不把所有地区习惯概括为同一种传统。",
+        "evidenceUrl": "https://artsandculture.google.com/story/wAUhJhNY4glTLQ",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-craft-origami-butterfly",
+      "title": "Origami.me｜折一只立体纸蝴蝶",
+      "url": "https://origami.me/yoshizawa-butterfly/",
+      "publisher": "Origami.me",
+      "categoryIds": [
+        "craft"
+      ],
+      "primaryCategoryId": "craft",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "flexible",
+      "description": "跟随步骤图用普通纸张折出蝴蝶，适合轻量手工探索。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "跟随步骤图用普通纸张折出蝴蝶，适合轻量手工探索。",
+        "scope": "核对具体折纸步骤与材料要求；未亲自完成。",
+        "evidenceUrl": "https://origami.me/yoshizawa-butterfly/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "普通方形纸，按照具体图示调整折叠。"
+      }
+    },
+    {
+      "id": "c-craft-chain-stitch",
+      "title": "链式刺绣针法：让线条像小链条一样延伸",
+      "url": "https://www.embroidery.rocksea.org/stitch/chain-stitch/chain-stitch/",
+      "publisher": "Sarah's Hand Embroidery Tutorials",
+      "categoryIds": [
+        "craft"
+      ],
+      "primaryCategoryId": "craft",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "flexible",
+      "description": "通过逐步图片认识链式针法，使用现有针线做一小段练习。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "通过逐步图片认识链式针法，使用现有针线做一小段练习。",
+        "scope": "核对实际穿针、线圈与下一针连接的步骤；注意针具安全，未亲自操作。",
+        "evidenceUrl": "https://www.embroidery.rocksea.org/stitch/chain-stitch/chain-stitch/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "普通手绣针、布和线；以原图步骤为参考。"
+      }
+    },
+    {
+      "id": "c-food-cantonese-steamed-fish",
+      "title": "The Woks of Life｜粤式清蒸鱼",
+      "url": "https://thewoksoflife.com/cantonese-steamed-fish/",
+      "publisher": "The Woks of Life",
+      "categoryIds": [
+        "food"
+      ],
+      "primaryCategoryId": "food",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "认识姜葱、蒸制及调味如何保留鱼肉的风味，可只阅读或按需实践。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "认识姜葱、蒸制及调味如何保留鱼肉的风味，可只阅读或按需实践。",
+        "scope": "核对食谱中鱼、姜葱、蒸制和调味的具体步骤；按食材实际大小充分加热，未亲自试做。",
+        "evidenceUrl": "https://thewoksoflife.com/cantonese-steamed-fish/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "家用蒸锅及实际食材；时间随鱼的大小调整。"
+      }
+    },
+    {
+      "id": "c-food-miso-soup",
+      "title": "Just One Cookbook｜日式味噌汤与出汁",
+      "url": "https://www.justonecookbook.com/homemade-miso-soup/",
+      "publisher": "Just One Cookbook",
+      "categoryIds": [
+        "food"
+      ],
+      "primaryCategoryId": "food",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "认识昆布、鲣鱼出汁与味噌的角色，探索日式家常汤。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "认识昆布、鲣鱼出汁与味噌的角色，探索日式家常汤。",
+        "scope": "核对实际食材、出汁和味噌加入步骤及替代说明；未试做。",
+        "evidenceUrl": "https://www.justonecookbook.com/homemade-miso-soup/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "家庭炉灶；食材可按实际饮食需求替换。"
+      }
+    },
+    {
+      "id": "c-food-seriouseats-potatoes",
+      "title": "Serious Eats｜怎样让烤土豆外脆内软",
+      "url": "https://www.seriouseats.com/the-best-roast-potatoes-ever-recipe",
+      "publisher": "Serious Eats",
+      "categoryIds": [
+        "food",
+        "science"
+      ],
+      "primaryCategoryId": "food",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从淀粉、预煮和表面粗糙度理解烤土豆口感，不必立刻制作。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从淀粉、预煮和表面粗糙度理解烤土豆口感，不必立刻制作。",
+        "scope": "核对食谱及其对预煮、碱性环境、表面处理和烘烤的解释；未试做。",
+        "evidenceUrl": "https://www.seriouseats.com/the-best-roast-potatoes-ever-recipe",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-food-recipetin-chicken",
+      "title": "RecipeTin Eats｜家用烤箱鸡胸肉",
+      "url": "https://www.recipetineats.com/oven-baked-chicken-breast/",
+      "publisher": "RecipeTin Eats",
+      "categoryIds": [
+        "food"
+      ],
+      "primaryCategoryId": "food",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "理解厚度、调味与加热对鸡胸肉成品的影响。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "理解厚度、调味与加热对鸡胸肉成品的影响。",
+        "scope": "核对实际食谱的厚度处理、调味及中心温度提示；注意生熟分离及充分加热，未试做。",
+        "evidenceUrl": "https://www.recipetineats.com/oven-baked-chicken-breast/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "普通家用烤箱；温度以实际食材与食品安全为准。"
+      }
+    },
+    {
+      "id": "c-food-joc-onigiri",
+      "title": "Just One Cookbook｜日式饭团的形状与馅料",
+      "url": "https://www.justonecookbook.com/onigiri-rice-balls/",
+      "publisher": "Just One Cookbook",
+      "categoryIds": [
+        "food"
+      ],
+      "primaryCategoryId": "food",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "认识不同饭团馅料、成形和海苔搭配，体验日本便当文化。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "认识不同饭团馅料、成形和海苔搭配，体验日本便当文化。",
+        "scope": "核对实际米饭、馅料及成形步骤；注意米饭和馅料的安全储存，未试做。",
+        "evidenceUrl": "https://www.justonecookbook.com/onigiri-rice-balls/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "家用炊具；食材按实际需求选择。"
+      }
+    },
+    {
+      "id": "c-food-woks-mapotofu",
+      "title": "The Woks of Life｜麻婆豆腐的香味层次",
+      "url": "https://thewoksoflife.com/ma-po-tofu-real-deal/",
+      "publisher": "The Woks of Life",
+      "categoryIds": [
+        "food"
+      ],
+      "primaryCategoryId": "food",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 35,
+        "max": 50,
+        "estimated": true
+      },
+      "sessionMode": "flexible",
+      "description": "认识豆瓣酱、花椒和豆腐的搭配，了解一道川菜的基本烹饪逻辑。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "认识豆瓣酱、花椒和豆腐的搭配，了解一道川菜的基本烹饪逻辑。",
+        "scope": "核对具体食材及烹饪步骤，原方给出约35分钟总时间；未试做，注意食材充分加热。",
+        "evidenceUrl": "https://thewoksoflife.com/ma-po-tofu-real-deal/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content",
+        "version": "普通家用炉灶；辛辣程度按个人情况调整。"
+      }
+    },
+    {
+      "id": "c-music-vivaldi-spring",
+      "title": "维瓦尔第《四季·春》第一乐章",
+      "url": "https://commons.wikimedia.org/wiki/File%3AVivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+      "publisher": "John Harrison / Wikimedia Commons",
+      "categoryIds": [
+        "music"
+      ],
+      "primaryCategoryId": "music",
+      "format": "audio",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 3,
+        "max": 4,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "欣赏小提琴协奏曲的春日主题与独奏、合奏的交替。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "欣赏小提琴协奏曲的春日主题与独奏、合奏的交替。",
+        "scope": "核对具体录音名称、演奏者及3分35秒文件时长；未试听，手机播放待验证。",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File%3AVivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://commons.wikimedia.org/wiki/File%3AVivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+            "reason": "核对具体录音名称、演奏者及3分35秒文件时长；未试听，手机播放待验证。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-music-satie-gymnopedie",
+      "title": "萨蒂《第一号吉诺佩迪》",
+      "url": "https://commons.wikimedia.org/wiki/File%3AErik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg?uselang=zh-cn",
+      "publisher": "Robin Alciatore / Musopen / Wikimedia Commons",
+      "categoryIds": [
+        "music"
+      ],
+      "primaryCategoryId": "music",
+      "format": "audio",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 3,
+        "max": 4,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "欣赏简洁钢琴旋律、和声与缓慢节奏营造的空间感。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "欣赏简洁钢琴旋律、和声与缓慢节奏营造的空间感。",
+        "scope": "核对具体音频文件、演奏者来源及约3分钟时长；未试听。",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File%3AErik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg?uselang=zh-cn",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://commons.wikimedia.org/wiki/File%3AErik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg?uselang=zh-cn",
+            "reason": "核对具体音频文件、演奏者来源及约3分钟时长；未试听。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-music-ravel-bolero",
+      "title": "拉威尔《波莱罗》：历史录音",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABolero-Maurice_Ravel-1930.ogg",
+      "publisher": "Wikimedia Commons",
+      "categoryIds": [
+        "music"
+      ],
+      "primaryCategoryId": "music",
+      "format": "audio",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 15,
+        "max": 16,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "聆听重复旋律在不同乐器和不断变化的音色中如何积累张力。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "聆听重复旋律在不同乐器和不断变化的音色中如何积累张力。",
+        "scope": "核对页面所标1930年录音与15分52秒文件时长；历史录音身份依据文件说明，未试听。",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File%3ABolero-Maurice_Ravel-1930.ogg",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://commons.wikimedia.org/wiki/File%3ABolero-Maurice_Ravel-1930.ogg",
+            "reason": "核对页面所标1930年录音与15分52秒文件时长；历史录音身份依据文件说明，未试听。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-music-cctv-guoyue-20260831",
+      "title": "央视《风华国乐》｜传统器乐与现代编配",
+      "url": "https://tv.cctv.com/2026/08/31/VIDEpsEyNwQnKaHir99EekRd260831.shtml",
+      "publisher": "央视网",
+      "categoryIds": [
+        "music"
+      ],
+      "primaryCategoryId": "music",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "选择节目中的不同器乐作品欣赏，例如传统曲目与弹拨摇滚风格。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "选择节目中的不同器乐作品欣赏，例如传统曲目与弹拨摇滚风格。",
+        "scope": "核对2026-08-31具体节目页及曲目介绍；未播放，不保证地区可看或准确总时长。",
+        "evidenceUrl": "https://tv.cctv.com/2026/08/31/VIDEpsEyNwQnKaHir99EekRd260831.shtml",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://tv.cctv.com/2026/08/31/VIDEpsEyNwQnKaHir99EekRd260831.shtml",
+            "reason": "核对2026-08-31具体节目页及曲目介绍；未播放，不保证地区可看或准确总时长。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-film-nfb-unlaced",
+      "title": "NFB｜Unlaced：纸雕定格动画",
+      "url": "https://www.nfb.ca/film/unlaced/",
+      "publisher": "National Film Board of Canada",
+      "categoryIds": [
+        "film",
+        "art"
+      ],
+      "primaryCategoryId": "film",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "观察纸张、雕塑和定格影像构成的微型世界，探索不同于商业动画的表现。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "观察纸张、雕塑和定格影像构成的微型世界，探索不同于商业动画的表现。",
+        "scope": "核对具体影片原页、纸雕与定格表现介绍；页面可能提供付费选项，未验证播放。",
+        "evidenceUrl": "https://www.nfb.ca/film/unlaced/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://www.nfb.ca/film/unlaced/",
+            "reason": "核对具体影片原页、纸雕与定格表现介绍；页面可能提供付费选项，未验证播放。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-film-nfb-pinscreen",
+      "title": "NFB｜Pinscreen：针幕动画如何制作",
+      "url": "https://www.nfb.ca/film/pinscreen/",
+      "publisher": "National Film Board of Canada",
+      "categoryIds": [
+        "film",
+        "documentary",
+        "art"
+      ],
+      "primaryCategoryId": "film",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "通过纪录影像认识针幕动画设备和创作者如何利用光影塑造画面。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "通过纪录影像认识针幕动画设备和创作者如何利用光影塑造画面。",
+        "scope": "核对具体影片原页关于Norman McLaren、针幕设备及演示的介绍；未观看，不假定免费。",
+        "evidenceUrl": "https://www.nfb.ca/film/pinscreen/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://www.nfb.ca/film/pinscreen/",
+            "reason": "核对具体影片原页关于Norman McLaren、针幕设备及演示的介绍；未观看，不假定免费。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-arch-shanghai-jiaotong-library",
+      "title": "上海交大包玉刚图书馆空间改造",
+      "url": "https://www.archdaily.com/zh/959927/shang-hai-jiao-da-bao-yu-gang-tu-shu-guan-kong-jian-gai-zao-ao-mo-mo-gong-zuo-shi",
+      "publisher": "ArchDaily / 奥默默工作室",
+      "categoryIds": [
+        "architecture",
+        "engineering"
+      ],
+      "primaryCategoryId": "architecture",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "观察既有图书馆空间如何利用模块化装置、家具与动线实现更新。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "观察既有图书馆空间如何利用模块化装置、家具与动线实现更新。",
+        "scope": "核对2021年项目正文及预制模块设计说明；不代表实际到访体验。",
+        "evidenceUrl": "https://www.archdaily.com/zh/959927/shang-hai-jiao-da-bao-yu-gang-tu-shu-guan-kong-jian-gai-zao-ao-mo-mo-gong-zuo-shi",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-business-pod-pmf-growth",
+      "title": "最小单位｜PMF、获客与真正的需求",
+      "url": "https://www.xiaoyuzhoufm.com/episode/689dc032759c1ff652ec297d",
+      "publisher": "最小单位",
+      "categoryIds": [
+        "business"
+      ],
+      "primaryCategoryId": "business",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "听创业实践者讨论产品市场匹配、从零到一、获客和品牌建设。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "听创业实践者讨论产品市场匹配、从零到一、获客和品牌建设。",
+        "scope": "核对小宇宙具体节目简介和相关时间轴；为经验观点，不是对所有企业有效的保证，未试听。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/689dc032759c1ff652ec297d",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/689dc032759c1ff652ec297d",
+            "reason": "核对小宇宙具体节目简介和相关时间轴；为经验观点，不是对所有企业有效的保证，未试听。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-business-pod-xiaoyuzhou-model",
+      "title": "商业就是这样 Vol.185｜小宇宙就是这样",
+      "url": "https://www.xiaoyuzhoufm.com/episode/673df83d8d1233fb0dbf1eff",
+      "publisher": "商业就是这样",
+      "categoryIds": [
+        "business",
+        "interview"
+      ],
+      "primaryCategoryId": "business",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 92,
+        "max": 94,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从平台经营者访谈了解播客生态、广告与商业化约束。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从平台经营者访谈了解播客生态、广告与商业化约束。",
+        "scope": "核对2024年节目页的嘉宾、约93分钟时长与商业化讨论主题；为当时观点，未试听。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/673df83d8d1233fb0dbf1eff",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/673df83d8d1233fb0dbf1eff",
+            "reason": "核对2024年节目页的嘉宾、约93分钟时长与商业化讨论主题；为当时观点，未试听。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-tech-ifixit-laptop-scores",
+      "title": "iFixit｜笔记本电脑可维修性比较",
+      "url": "https://www.ifixit.com/repairability/laptop-repairability-scores",
+      "publisher": "iFixit",
+      "categoryIds": [
+        "tech",
+        "engineering"
+      ],
+      "primaryCategoryId": "tech",
+      "format": "collection",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "从电池、键盘与零件可更换性观察不同笔记本的设计取舍。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从电池、键盘与零件可更换性观察不同笔记本的设计取舍。",
+        "scope": "核对具体评分及比较页面的维修评价维度；动态数据以访问时为准，不替代完整性能评测。",
+        "evidenceUrl": "https://www.ifixit.com/repairability/laptop-repairability-scores",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-tech-ifixit-iphone18-camera",
+      "title": "iFixit｜手机可变光圈结构拆解",
+      "url": "https://www.ifixit.com/News/119329/inside-the-tiny-unfixable-eye-iphone-18-pro-and-pro-max-teardown",
+      "publisher": "iFixit",
+      "categoryIds": [
+        "tech",
+        "engineering"
+      ],
+      "primaryCategoryId": "tech",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "通过具体手机拆解认识微型光圈结构、集成度与可维修性的取舍。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "通过具体手机拆解认识微型光圈结构、集成度与可维修性的取舍。",
+        "scope": "核对2026年具体拆解文章的光圈与结构讨论；不据此推荐购买或保证市场现状。",
+        "evidenceUrl": "https://www.ifixit.com/News/119329/inside-the-tiny-unfixable-eye-iphone-18-pro-and-pro-max-teardown",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-tech-imi-regenerative-braking",
+      "title": "汽车技术｜电动车怎样回收制动能量",
+      "url": "https://www.theimi.org.uk/members/motorpro/how-it-works-regenerative-braking",
+      "publisher": "Institute of the Motor Industry / Tom Denton",
+      "categoryIds": [
+        "tech",
+        "engineering",
+        "science"
+      ],
+      "primaryCategoryId": "tech",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 4,
+        "max": 8,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从电机发电与电池储能认识再生制动，理解满电与低速等条件的影响。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从电机发电与电池储能认识再生制动，理解满电与低速等条件的影响。",
+        "scope": "核对行业机构2021年文章、2026-07-10更新的正文及再生制动限制；是原理科普，不是驾驶或维修指导。",
+        "evidenceUrl": "https://www.theimi.org.uk/members/motorpro/how-it-works-regenerative-braking",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-reading-alice",
+      "title": "刘易斯·卡罗尔《爱丽丝漫游奇境》",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "publisher": "Lewis Carroll / Project Gutenberg",
+      "categoryIds": [
+        "reading"
+      ],
+      "primaryCategoryId": "reading",
+      "format": "book",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "按兴趣选读英文原著章节，感受语言游戏、荒诞逻辑及幻想文学。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "按兴趣选读英文原著章节，感受语言游戏、荒诞逻辑及幻想文学。",
+        "scope": "核对具体作品、作者、在线阅读及电子书入口；未通读全部版本，地区版权及设备访问条件以当地为准。",
+        "evidenceUrl": "https://www.gutenberg.org/ebooks/11",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体内容原页",
+            "url": "https://www.gutenberg.org/ebooks/11",
+            "reason": "核对具体作品、作者、在线阅读及电子书入口；未通读全部版本，地区版权及设备访问条件以当地为准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-reading-taohua",
+      "title": "陶渊明《桃花源记并诗》",
+      "url": "https://zh.wikisource.org/wiki/%E6%A1%83%E8%8A%B1%E6%BA%90%E8%A8%98",
+      "publisher": "陶渊明 / 维基文库",
+      "categoryIds": [
+        "reading",
+        "history"
+      ],
+      "primaryCategoryId": "reading",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "阅读经典散文与诗，体会理想生活的想象及叙事结构。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "阅读经典散文与诗，体会理想生活的想象及叙事结构。",
+        "scope": "核对维基文库具体原文、作者及版本异文标注；阅读原作，无需额外作业。",
+        "evidenceUrl": "https://zh.wikisource.org/wiki/%E6%A1%83%E8%8A%B1%E6%BA%90%E8%A8%98",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与适用条件",
+        "depth": "content"
       }
     }
   ]

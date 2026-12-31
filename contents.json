@@ -8011,6 +8011,560 @@
         ]
       },
       "sessionMode": "segment"
+    },
+    {
+      "id": "c-dialect-attitudes",
+      "title": "我们如何面对方言与口音？",
+      "url": "https://www.xiaoyuzhoufm.com/episode/60950bb94b1c3b8d0f267855",
+      "publisher": "各站停车 Local FM",
+      "categoryIds": [
+        "language",
+        "society"
+      ],
+      "primaryCategoryId": "language",
+      "format": "podcast",
+      "language": "zh",
+      "access": "unknown",
+      "region": "CN",
+      "minutes": {
+        "min": 57,
+        "max": 57,
+        "estimated": false
+      },
+      "description": "从方言使用场景、跨地域沟通与口音偏见观察语言和社会认同。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从方言使用场景、跨地域沟通与口音偏见观察语言和社会认同。",
+        "scope": "核对具体单集、57分钟时长及详细节目简介；未完整试听，主播判断并非学术定论。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/60950bb94b1c3b8d0f267855",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.xiaoyuzhoufm.com/episode/60950bb94b1c3b8d0f267855",
+            "title": "我们如何面对方言与口音？",
+            "reason": "核对具体单集、57分钟时长及详细节目简介；未完整试听，主播判断并非学术定论。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-wu-dialects",
+      "title": "五种吴语方言一起聊天是什么体验？",
+      "url": "https://www.xiaoyuzhoufm.com/episode/625f5f3eb2f93397a0a368e8",
+      "publisher": "吴言乱语",
+      "categoryIds": [
+        "language"
+      ],
+      "primaryCategoryId": "language",
+      "format": "podcast",
+      "language": "zh",
+      "access": "unknown",
+      "region": "CN",
+      "minutes": {
+        "min": 55,
+        "max": 55,
+        "estimated": false
+      },
+      "description": "听不同吴语使用者交流，关注声音差异、词汇和日常使用。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2027-01-01",
+        "reason": "听不同吴语使用者交流，关注声音差异、词汇和日常使用。",
+        "scope": "核对55分钟单集、实际主题及分段时间轴；未完整试听，内容为使用者经验。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/625f5f3eb2f93397a0a368e8",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.xiaoyuzhoufm.com/episode/625f5f3eb2f93397a0a368e8",
+            "title": "五种吴语方言一起聊天是什么体验？",
+            "reason": "核对55分钟单集、实际主题及分段时间轴；未完整试听，内容为使用者经验。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-linguistics-phonetics",
+      "title": "语言学与语音学：常见误解和研究者对谈",
+      "url": "https://www.xiaoyuzhoufm.com/episode/5e284e0e418a84a046269c6a",
+      "publisher": "社会人科技评论",
+      "categoryIds": [
+        "language"
+      ],
+      "primaryCategoryId": "language",
+      "format": "podcast",
+      "language": "zh",
+      "access": "unknown",
+      "region": "CN",
+      "minutes": {
+        "min": 118,
+        "max": 118,
+        "estimated": false
+      },
+      "description": "从普通话、汉字和语音研究的讨论进入语言学，长内容可分段体验。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从普通话、汉字和语音研究的讨论进入语言学，长内容可分段体验。",
+        "scope": "核对单集118分钟、两位研究者身份介绍及具体话题；未完整试听，不将所有节目观点视为定论。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/5e284e0e418a84a046269c6a",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.xiaoyuzhoufm.com/episode/5e284e0e418a84a046269c6a",
+            "title": "语言学与语音学：常见误解和研究者对谈",
+            "reason": "核对单集118分钟、两位研究者身份介绍及具体话题；未完整试听，不将所有节目观点视为定论。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-english-evolution",
+      "title": "英语如何演变：相似意思为何有不同语感",
+      "url": "https://www.ted.com/talks/kate_gardoqui_how_did_english_evolve",
+      "publisher": "TED-Ed / Kate Gardoqui",
+      "categoryIds": [
+        "language"
+      ],
+      "primaryCategoryId": "language",
+      "format": "video",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "以两种欢迎表达为起点，探索历史如何影响英语词汇与语感。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "以两种欢迎表达为起点，探索历史如何影响英语词汇与语感。",
+        "scope": "核对原演讲页、2012年发布时间、作者及具体表达例子；未完整播放。",
+        "evidenceUrl": "https://www.ted.com/talks/kate_gardoqui_how_did_english_evolve",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.ted.com/talks/kate_gardoqui_how_did_english_evolve",
+            "title": "英语如何演变：相似意思为何有不同语感",
+            "reason": "核对原演讲页、2012年发布时间、作者及具体表达例子；未完整播放。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-sign-language-garfield",
+      "title": "手语如何改变我的人生——Paula Garfield",
+      "url": "https://www.ted.com/talks/paula_garfield_sign_language_the_language_that_made_me",
+      "publisher": "TEDx / Paula Garfield",
+      "categoryIds": [
+        "language",
+        "people"
+      ],
+      "primaryCategoryId": "language",
+      "format": "video",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过聋人戏剧创作者的真实经历，探索语言获得、身份和个人发展。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过聋人戏剧创作者的真实经历，探索语言获得、身份和个人发展。",
+        "scope": "核对2021年TEDx原演讲页、讲者早期语言经验及其戏剧创作背景；未完整播放，属个人经历。",
+        "evidenceUrl": "https://www.ted.com/talks/paula_garfield_sign_language_the_language_that_made_me",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.ted.com/talks/paula_garfield_sign_language_the_language_that_made_me",
+            "title": "手语如何改变我的人生——Paula Garfield",
+            "reason": "核对2021年TEDx原演讲页、讲者早期语言经验及其戏剧创作背景；未完整播放，属个人经历。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-oracle-bone-script",
+      "title": "甲骨文的发现、字形与早期汉字",
+      "url": "https://www.chnmuseum.cn/portals/0/web/zt/20191022jiagu/",
+      "publisher": "中国国家博物馆",
+      "categoryIds": [
+        "language",
+        "history"
+      ],
+      "primaryCategoryId": "language",
+      "format": "collection",
+      "language": "zh",
+      "access": "free",
+      "region": "CN",
+      "minutes": null,
+      "description": "在具体展览中观察甲骨、造字方式与早期文字研究，不必按课程学习。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "在具体展览中观察甲骨、造字方式与早期文字研究，不必按课程学习。",
+        "scope": "已读2019年专题展原页，包括发现、字形、制作与分组等正文。",
+        "evidenceUrl": "https://www.chnmuseum.cn/portals/0/web/zt/20191022jiagu/",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "flexible"
+    },
+    {
+      "id": "c-hangeul-creation",
+      "title": "韩文字母为何这样设计？",
+      "url": "https://m.hangeul.go.kr/lang/en/html/traceHangeul/traceHangeul1List.do",
+      "publisher": "National Hangeul Museum",
+      "categoryIds": [
+        "language"
+      ],
+      "primaryCategoryId": "language",
+      "format": "collection",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从发音器官、基本元音与音节组合认识韩文的设计原理。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从发音器官、基本元音与音节组合认识韩文的设计原理。",
+        "scope": "核对博物馆永久展览原页的正文索引；另见馆方英文教育介绍；图像和视频未实际播放。",
+        "evidenceUrl": "https://m.hangeul.go.kr/lang/en/html/traceHangeul/traceHangeul1List.do",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://m.hangeul.go.kr/lang/en/html/traceHangeul/traceHangeul1List.do",
+            "title": "韩文字母为何这样设计？",
+            "reason": "核对博物馆永久展览原页的正文索引；另见馆方英文教育介绍；图像和视频未实际播放。"
+          }
+        ]
+      },
+      "sessionMode": "flexible"
+    },
+    {
+      "id": "c-multilingual-education",
+      "title": "多语言教育与母语的作用",
+      "url": "https://www.unesco.org/en/languages-education/need-know",
+      "publisher": "UNESCO",
+      "categoryIds": [
+        "language",
+        "society"
+      ],
+      "primaryCategoryId": "language",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过教育语言、教师资源和学习机会理解多语言社会的实际问题。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过教育语言、教师资源和学习机会理解多语言社会的实际问题。",
+        "scope": "已读2025年3月4日更新的UNESCO原文，含研究依据、政策目标和实施挑战；不把机构建议当作普遍确定效果。",
+        "evidenceUrl": "https://www.unesco.org/en/languages-education/need-know",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-hiragana",
+      "title": "日语平假名与注音是怎样使用的",
+      "url": "https://www.omniglot.com/writing/japanese_hiragana.htm",
+      "publisher": "Omniglot",
+      "categoryIds": [
+        "language"
+      ],
+      "primaryCategoryId": "language",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过书写示例、振假名及横竖排文本观察日语文字系统。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过书写示例、振假名及横竖排文本观察日语文字系统。",
+        "scope": "核对原站具体示例和说明正文；不采用页面可能过时的用字政策数字。",
+        "evidenceUrl": "https://www.omniglot.com/writing/japanese_hiragana.htm",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-kong-yiji",
+      "title": "鲁迅《孔乙己》",
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%94%E4%B9%99%E5%B7%B1",
+      "publisher": "鲁迅 / 维基文库",
+      "categoryIds": [
+        "literature"
+      ],
+      "primaryCategoryId": "literature",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "重读短篇小说，观察叙述视角、人物语言与社会环境。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "重读短篇小说，观察叙述视角、人物语言与社会环境。",
+        "scope": "核对具体作品原文页面；为公共领域作品阅读入口，不用二手概述替代原作。",
+        "evidenceUrl": "https://zh.wikisource.org/wiki/%E5%AD%94%E4%B9%99%E5%B7%B1",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-hometown-luxun",
+      "title": "鲁迅《故乡》",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%95%85%E9%84%89",
+      "publisher": "鲁迅 / 维基文库",
+      "categoryIds": [
+        "literature"
+      ],
+      "primaryCategoryId": "literature",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从回乡叙述、童年记忆和人物变化欣赏现代小说的表达。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从回乡叙述、童年记忆和人物变化欣赏现代小说的表达。",
+        "scope": "已核对1921年作品正文、作者和结尾；与其他小说不同的叙事主题。",
+        "evidenceUrl": "https://zh.wikisource.org/zh-hans/%E6%95%85%E9%84%89",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-red-cliff",
+      "title": "苏轼《前赤壁赋》",
+      "url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+      "publisher": "苏轼 / 维基文库",
+      "categoryIds": [
+        "literature"
+      ],
+      "primaryCategoryId": "literature",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "欣赏散文与韵文结合、景物描写和主客问答中的思想表达。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "欣赏散文与韵文结合、景物描写和主客问答中的思想表达。",
+        "scope": "核对原文专页及作者；古典原作含文言词句，可自行选读或借助注释。",
+        "evidenceUrl": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-mulan-poem",
+      "title": "《木兰诗》：民歌如何叙述一个故事",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%A8%E8%98%AD%E8%A9%A9",
+      "publisher": "维基文库",
+      "categoryIds": [
+        "literature"
+      ],
+      "primaryCategoryId": "literature",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "阅读叙事长诗，关注场景切换、反复句式和人物形象。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "阅读叙事长诗，关注场景切换、反复句式和人物形象。",
+        "scope": "核对原文专页；作为文学作品阅读，不将诗中叙事当成已证实的历史事件。",
+        "evidenceUrl": "https://zh.wikisource.org/wiki/%E6%9C%A8%E8%98%AD%E8%A9%A9",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-gift-magi",
+      "title": "欧·亨利《麦琪的礼物》英文原作",
+      "url": "https://www.gutenberg.org/ebooks/7256",
+      "publisher": "O. Henry / Project Gutenberg",
+      "categoryIds": [
+        "literature"
+      ],
+      "primaryCategoryId": "literature",
+      "format": "book",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过短篇小说感受叙述节奏、反转及人物对爱的理解。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过短篇小说感受叙述节奏、反转及人物对爱的理解。",
+        "scope": "核对古登堡书目及HTML原作开头，具体作品可在线阅读或下载；未将全文阅读当作完成条件。",
+        "evidenceUrl": "https://www.gutenberg.org/ebooks/7256",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-frost-poem-guide",
+      "title": "《未选择的路》：一首诗如何留下多种解释",
+      "url": "https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken",
+      "publisher": "Poetry Foundation / Katherine Robinson",
+      "categoryIds": [
+        "literature"
+      ],
+      "primaryCategoryId": "literature",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从诗歌背景与细读认识看似简单的选择故事为何并不简单。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从诗歌背景与细读认识看似简单的选择故事为何并不简单。",
+        "scope": "核对2016年作者署名、导读正文与诗歌创作背景；区分评论者解读和作者原意。",
+        "evidenceUrl": "https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-how-read-poetry",
+      "title": "怎样读一首诗：声音、隐喻与读者经验",
+      "url": "https://www.poetryfoundation.org/articles/69955/how-to-read-a-poem",
+      "publisher": "Poetry Foundation / Edward Hirsch",
+      "categoryIds": [
+        "literature"
+      ],
+      "primaryCategoryId": "literature",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从实际诗歌阅读方法体验诗歌语言，不要求完成练习或课程。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从实际诗歌阅读方法体验诗歌语言，不要求完成练习或课程。",
+        "scope": "核对2013年文章所列16部分及声音、节奏、隐喻等正文片段；可按兴趣选读。",
+        "evidenceUrl": "https://www.poetryfoundation.org/articles/69955/how-to-read-a-poem",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
     }
   ]
 }

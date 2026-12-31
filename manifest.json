@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "release": "1.4.1",
+  "release": "1.5.0",
   "updatedAt": "2027-01-01",
   "libraryId": "interest-explorer-library",
   "title": "兴趣探索器公共资源库",
-  "releaseType": "initial-stock-increment",
+  "releaseType": "five-category-initial-build",
   "files": [
     {
       "path": "resources.json",
@@ -12,7 +12,7 @@
     },
     {
       "path": "contents.json",
-      "count": 63
+      "count": 115
     },
     {
       "path": "discoveries.json",
@@ -20,17 +20,17 @@
     }
   ],
   "counts": {
-    "categories": 21,
+    "categories": 26,
     "resources": 6,
     "activeResources": 6,
-    "contents": 63,
-    "activeContents": 63,
+    "contents": 115,
+    "activeContents": 115,
     "discoveries": 73,
     "readyDiscoveries": 24,
     "directDiscoveries": 20,
     "featured": 2
   },
-  "reviewScope": "V1.4.1初期储备补充：新增7条具体内容（AI 2、科技3、美食2），其中原文审核4条、综合证据审核3条；未完整播放视频、播客或实测互动。保留既有全部资源及退役ID，不改变客户端最低版本或自动周维护计数。",
+  "reviewScope": "V1.5.0 初期建设：新增 52 条 L2，五个新方向均达到10条储备，真实相关旧条目保留原ID后增补分类。旧方向同步补缺，尚未全部达到10条。按原文、具体作品页、节目时间轴及开发者资料核验，未实测完整音视频或手机交互。",
   "syncPolicy": {
     "publishManifestLast": true,
     "requireSameRelease": true,
@@ -98,79 +98,95 @@
     "V1.2.2：覆盖优先增量，保留原资源与ID。不是全方向覆盖已完成；仍需补齐无可抽取条目的类别。",
     "V1.3.0：需客户端2.5.0及以上，新增 evidence/evidenceSources；旧客户端无法通过校验时保留旧缓存。候选不是正式推荐，新增内容优先补薄弱及真实音视频。",
     "V1.4.0：最低客户端2.6.0；新主分类tech，ai分类保留ID并扩展名称。新增primaryCategoryId作为每周独立配额；老候选不再持续积累。旧合格条目与主题ID保留，已退役父入口的有效具体内容保留，取消无效引用；旧版本历史可恢复。个人权益与反馈仍仅本地。",
-    "V1.4.1：独立手动建设批次7条；渠道地图另维护，不进入客户端包；初期储备仍未完成。"
+    "V1.4.1：独立手动建设批次7条；渠道地图另维护，不进入客户端包；初期储备仍未完成。",
+    "V1.5.0：新增 geography、philosophy、engineering、sports、games；既有分类ID、资源ID、退役ID与主题保持不变，不改变客户端或个人权益。此为手动初期建设，不计自动周维护完成。"
   ],
   "minClientVersion": "2.6.0",
   "curationSummary": {
-    "newConcrete": 7,
-    "promotedEntries": 0,
-    "retiredUnaccepted": 0,
-    "normalPublicCategories": 20,
+    "newConcrete": 52,
+    "normalPublicCategories": 25,
+    "newCategories": [
+      {
+        "id": "geography",
+        "name": "地理与旅行文化",
+        "stock": 12
+      },
+      {
+        "id": "philosophy",
+        "name": "哲学与思想",
+        "stock": 10
+      },
+      {
+        "id": "engineering",
+        "name": "工程与制造",
+        "stock": 12
+      },
+      {
+        "id": "sports",
+        "name": "体育与运动文化",
+        "stock": 11
+      },
+      {
+        "id": "games",
+        "name": "游戏与互动娱乐",
+        "stock": 10
+      }
+    ],
     "primaryNewByCategory": {
-      "history": 0,
-      "science": 0,
-      "psychology": 0,
-      "law": 0,
-      "business": 0,
-      "art": 0,
-      "music": 0,
-      "film": 0,
-      "architecture": 0,
-      "photo": 0,
-      "ai": 2,
-      "makeup": 0,
-      "style": 0,
-      "skincare": 0,
-      "craft": 0,
-      "food": 2,
-      "reading": 0,
-      "documentary": 0,
-      "interview": 0,
-      "tech": 3
+      "geography": 11,
+      "philosophy": 10,
+      "engineering": 7,
+      "sports": 10,
+      "games": 10,
+      "makeup": 4
     },
     "stockByCategory": {
-      "history": 9,
-      "science": 13,
-      "psychology": 3,
+      "history": 17,
+      "science": 18,
+      "psychology": 7,
       "law": 4,
       "business": 6,
-      "art": 21,
+      "art": 23,
       "music": 6,
-      "film": 7,
-      "architecture": 4,
+      "film": 8,
+      "architecture": 9,
       "photo": 8,
-      "ai": 4,
-      "makeup": 3,
+      "ai": 5,
+      "makeup": 7,
       "style": 7,
       "skincare": 3,
-      "craft": 6,
+      "craft": 8,
       "food": 4,
-      "reading": 4,
+      "reading": 8,
       "reading-camp": 0,
-      "documentary": 4,
-      "interview": 13,
-      "tech": 5
+      "documentary": 9,
+      "interview": 18,
+      "tech": 7,
+      "geography": 12,
+      "philosophy": 10,
+      "engineering": 12,
+      "sports": 11,
+      "games": 10
     },
     "initialMinPerCategory": 10,
     "initialStockDeficit": {
-      "history": 1,
-      "psychology": 7,
+      "psychology": 3,
       "law": 6,
       "business": 4,
       "music": 4,
-      "film": 3,
-      "architecture": 6,
+      "film": 2,
+      "architecture": 1,
       "photo": 2,
-      "ai": 6,
-      "makeup": 7,
+      "ai": 5,
+      "makeup": 3,
       "style": 3,
       "skincare": 7,
-      "craft": 4,
+      "craft": 2,
       "food": 6,
-      "reading": 6,
-      "documentary": 6,
-      "tech": 5
+      "reading": 2,
+      "documentary": 1,
+      "tech": 3
     },
-    "note": "初期储备增量；不是正式每周任务结果。未完成全方向10条库存。原V1.4.0的22条新增与候选退役记录在版本历史中。"
+    "note": "真实相关的旧内容跨分类计入库存，不计独立新增。"
   }
 }

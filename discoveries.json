@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.2.0",
+  "release": "1.2.1",
   "updatedAt": "2026-12-31",
   "description": "未知兴趣主题；ready=false 是待补充的主题，不参与默认直达盲盒。",
   "items": [
@@ -203,12 +203,14 @@
       "categoryIds": [
         "music"
       ],
-      "contentIds": [],
+      "contentIds": [
+        "c-music-beethoven-five"
+      ],
       "resourceIds": [
         "r-chenli-music"
       ],
       "status": "active",
-      "ready": false
+      "ready": true
     },
     {
       "id": "d-film-language",

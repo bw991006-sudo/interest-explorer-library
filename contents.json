@@ -8565,6 +8565,411 @@
         "depth": "content"
       },
       "sessionMode": "segment"
+    },
+    {
+      "id": "c-katherine-johnson",
+      "title": "凯瑟琳·约翰逊：从数学兴趣到航天事业",
+      "url": "https://www.nasa.gov/history/katherine-johnson-biography/",
+      "publisher": "NASA / Margot Lee Shetterly",
+      "categoryIds": [
+        "people"
+      ],
+      "primaryCategoryId": "people",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从数学家的教育、家庭选择、职业机会与航天计算经历探索一段真实人生。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从数学家的教育、家庭选择、职业机会与航天计算经历探索一段真实人生。",
+        "scope": "已核对NASA署名传记的童年、教育、职业转变、航天项目及晚年段落；不把个案当成普遍成功公式。",
+        "evidenceUrl": "https://www.nasa.gov/history/katherine-johnson-biography/",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-depth-of-field",
+      "title": "景深：为什么背景会模糊？",
+      "url": "https://www.cambridgeincolour.com/tutorials/depth-of-field.htm",
+      "publisher": "Cambridge in Colour",
+      "categoryIds": [
+        "photo"
+      ],
+      "primaryCategoryId": "photo",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过实际光圈示例和景深图示理解对焦距离、放大倍率、焦距与清晰范围的关系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过实际光圈示例和景深图示理解对焦距离、放大倍率、焦距与清晰范围的关系。",
+        "scope": "已读教程正文、不同光圈示例说明、焦距比较表及条件限制；未实拍验证，手机计算摄影需另行判断。",
+        "evidenceUrl": "https://www.cambridgeincolour.com/tutorials/depth-of-field.htm",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "version": "通用光学摄影原理；适用于可控制光圈或对焦距离的相机，计算摄影另论"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-photoshop-histogram",
+      "title": "从直方图读懂照片的明暗分布",
+      "url": "https://helpx.adobe.com/photoshop/desktop/adjust-color/color-corrections/use-the-histogram-panel.html",
+      "publisher": "Adobe",
+      "categoryIds": [
+        "photo"
+      ],
+      "primaryCategoryId": "photo",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "了解阴影、中间调、高光及通道分布，观察照片调整前后的变化，不要求固定练习。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reviewedAt": "2027-01-01",
+        "reason": "了解阴影、中间调、高光及通道分布，观察照片调整前后的变化，不要求固定练习。",
+        "scope": "核对Adobe 2026年9月30日更新的具体操作页、分布说明与面板选项；未在软件内复现，直方图不直接决定审美质量。",
+        "evidenceUrl": "https://helpx.adobe.com/photoshop/desktop/adjust-color/color-corrections/use-the-histogram-panel.html",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "version": "Photoshop桌面版，2026-09-30官方文档所示界面；其他版本菜单可能不同"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-light-brightness",
+      "title": "买灯泡时，为什么要看流明而不是瓦数？",
+      "url": "https://www.energystar.gov/products/learn-about-brightness",
+      "publisher": "ENERGY STAR",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "用常见灯泡亮度对照了解光输出与功率的区别，认识家用照明包装参数。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2027-01-01",
+        "reason": "用常见灯泡亮度对照了解光输出与功率的区别，认识家用照明包装参数。",
+        "scope": "已读原页亮度解释和不同白炽灯功率对应流明的参考表；美国标识示例，不直接代替本地选购标准。",
+        "evidenceUrl": "https://www.energystar.gov/products/learn-about-brightness",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-food-waste",
+      "title": "冰箱、储藏与购物：减少家庭食物浪费",
+      "url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+      "publisher": "US EPA",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从购买数量、食材保存位置与剩余食品管理观察日常生活中的浪费。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从购买数量、食材保存位置与剩余食品管理观察日常生活中的浪费。",
+        "scope": "核对官方正文的计划购买、储存和处理部分；美国统计与建议有地域条件，食品安全按实际产品和当地指引。",
+        "evidenceUrl": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-bedroom-storage",
+      "title": "小卧室收纳：如何利用被忽略的空间",
+      "url": "https://www.ikea.com/global/en/stories/ideas-inspiration/ikea-storage-school-lesson-2-bedroom-231120/",
+      "publisher": "IKEA",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "观察帘布、床下空间和垂直空间如何改变收纳方式，可仅欣赏和借鉴布局思路。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2027-01-01",
+        "reason": "观察帘布、床下空间和垂直空间如何改变收纳方式，可仅欣赏和借鉴布局思路。",
+        "scope": "核对2023年具体家居文章及实景案例说明；为品牌内容，含商品展示，不要求购买或自行改装家具。",
+        "evidenceUrl": "https://www.ikea.com/global/en/stories/ideas-inspiration/ikea-storage-school-lesson-2-bedroom-231120/",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-houseplant-watering",
+      "title": "室内植物浇水：为什么不能只按日历浇？",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-houseplants",
+      "publisher": "University of Minnesota Extension / Julie Wiesenhorn",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "了解植物需水、盆土干湿、根系空气和排水的关系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "了解植物需水、盆土干湿、根系空气和排水的关系。",
+        "scope": "核对大学推广机构正文及2026年复核标记，包括盆土、排水、水质和环境条件；不套用统一浇水频率。",
+        "evidenceUrl": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-houseplants",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-care-symbols",
+      "title": "洗衣标签上的符号到底是什么意思？",
+      "url": "https://www.ginetex.net/gb/labelling/care-symbols.asp",
+      "publisher": "GINETEX",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "理解洗涤、漂白、烘干、熨烫及专业护理标识，用手边衣物标签进行对照。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "理解洗涤、漂白、烘干、熨烫及专业护理标识，用手边衣物标签进行对照。",
+        "scope": "核对机构对ISO 3758:2023符号的分类与具体含义；不同国家标签体系可能不同，以衣物实际标识为准。",
+        "evidenceUrl": "https://www.ginetex.net/gb/labelling/care-symbols.asp",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-preserve-photographs",
+      "title": "如何保存家庭旧照片与底片",
+      "url": "https://www.loc.gov/preservation/care/photo.html",
+      "publisher": "Library of Congress",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "认识照片材料、光照、湿度、收纳方式与损伤之间的联系，理解家庭影像保存。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "认识照片材料、光照、湿度、收纳方式与损伤之间的联系，理解家庭影像保存。",
+        "scope": "核对国会图书馆处理、存放与保护套材料正文；专业修复及冷藏方法不作为强制家庭操作。",
+        "evidenceUrl": "https://www.loc.gov/preservation/care/photo.html",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-konmari-folding",
+      "title": "衣服竖放收纳：近藤麻理惠的折叠示例",
+      "url": "https://konmari.com/how-to-fold-clothes/",
+      "publisher": "KonMari",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "观察T恤等衣物的折叠与竖放方式，体会不同抽屉组织方式。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2027-01-01",
+        "reason": "观察T恤等衣物的折叠与竖放方式，体会不同抽屉组织方式。",
+        "scope": "核对创作者官网的具体衣物折叠步骤和示例说明；商业品牌主张不视为科学定论，不要求购买产品。",
+        "evidenceUrl": "https://konmari.com/how-to-fold-clothes/",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-pet-games",
+      "title": "给宠物设计居家嗅闻和探索小游戏",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/costofliving/diypetgames",
+      "publisher": "RSPCA",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "探索利用日常物品提供宠物环境丰富化的思路。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2027-01-01",
+        "reason": "探索利用日常物品提供宠物环境丰富化的思路。",
+        "scope": "核对动物福利机构具体犬类嗅闻游戏等示例；仅选符合宠物体型、习惯的安全方案，监督玩耍，避免吞食材料。",
+        "evidenceUrl": "https://www.rspca.org.uk/adviceandwelfare/costofliving/diypetgames",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-compost",
+      "title": "家庭园艺：厨余与庭院材料怎样变成堆肥",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/composting-in-home-gardens",
+      "publisher": "University of Minnesota Extension",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "认识微生物分解、有机材料、空气、水分和庭院土壤的关系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "认识微生物分解、有机材料、空气、水分和庭院土壤的关系。",
+        "scope": "核对大学推广机构可堆肥材料、限制及维护说明；庭院堆肥非所有居住环境适用，按本地管理要求。",
+        "evidenceUrl": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/composting-in-home-gardens",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-home-lighting-layers",
+      "title": "客厅的层次照明：任务、基础与氛围灯光",
+      "url": "https://www.ikea.com/us/en/rooms/living-room/how-to/making-the-most-of-your-living-room-lighting-pxm75352e80eae611ec99d51ff9786fe36f/",
+      "publisher": "IKEA",
+      "categoryIds": [
+        "home"
+      ],
+      "primaryCategoryId": "home",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从阅读、工作、展示和放松的场景观察不同灯光分工与组合，重在空间体验而非购买。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2027-01-01",
+        "reason": "从阅读、工作、展示和放松的场景观察不同灯光分工与组合，重在空间体验而非购买。",
+        "scope": "核对品牌具体文章及任务、基础、氛围、集成照明段落；含商品示例，不提供电气改装指导。",
+        "evidenceUrl": "https://www.ikea.com/us/en/rooms/living-room/how-to/making-the-most-of-your-living-room-lighting-pxm75352e80eae611ec99d51ff9786fe36f/",
+        "fit": "自主兴趣探索；按自身条件选择体验，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
     }
   ]
 }

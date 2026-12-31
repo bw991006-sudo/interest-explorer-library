@@ -1,138 +1,158 @@
 {
   "schemaVersion": 1,
-  "release": "1.5.2",
+  "release": "1.6.0",
   "updatedAt": "2027-01-01",
   "description": "长期资源入口，不包含个人档案。",
   "categories": [
     {
       "id": "history",
-      "name": "历史与世界文化",
-      "group": "knowledge"
+      "name": "历史与文明",
+      "group": "human"
     },
     {
-      "id": "science",
-      "name": "科学与自然",
-      "group": "knowledge"
+      "id": "geography",
+      "name": "地理与世界文化",
+      "group": "human"
     },
     {
-      "id": "psychology",
-      "name": "心理学与人类行为",
-      "group": "knowledge"
+      "id": "politics",
+      "name": "政治与国际关系",
+      "group": "human"
     },
     {
       "id": "law",
-      "name": "法律与社会常识",
-      "group": "knowledge"
+      "name": "法律与社会规则",
+      "group": "human"
+    },
+    {
+      "id": "society",
+      "name": "社会与公共生活",
+      "group": "human"
+    },
+    {
+      "id": "economics",
+      "name": "经济与金融",
+      "group": "human"
     },
     {
       "id": "business",
       "name": "商业与机会探索",
-      "group": "knowledge"
+      "group": "human"
     },
     {
-      "id": "art",
-      "name": "艺术与文化鉴赏",
-      "group": "aesthetic"
-    },
-    {
-      "id": "music",
-      "name": "音乐鉴赏",
-      "group": "aesthetic"
-    },
-    {
-      "id": "film",
-      "name": "电影与影视鉴赏",
-      "group": "aesthetic"
-    },
-    {
-      "id": "architecture",
-      "name": "建筑与空间设计",
-      "group": "aesthetic"
-    },
-    {
-      "id": "photo",
-      "name": "摄影与剪辑",
-      "group": "skill"
-    },
-    {
-      "id": "ai",
-      "name": "AI学习与应用",
-      "group": "skill"
-    },
-    {
-      "id": "makeup",
-      "name": "化妆",
-      "group": "skill"
-    },
-    {
-      "id": "style",
-      "name": "穿搭与个人风格",
-      "group": "skill"
-    },
-    {
-      "id": "skincare",
-      "name": "护肤与医美知识",
-      "group": "skill"
-    },
-    {
-      "id": "craft",
-      "name": "手工与创意实践",
-      "group": "skill"
-    },
-    {
-      "id": "food",
-      "name": "美食与生活技能",
-      "group": "skill"
-    },
-    {
-      "id": "reading",
-      "name": "自由阅读与通识",
-      "group": "open"
-    },
-    {
-      "id": "reading-camp",
-      "name": "读书训练营",
-      "group": "open"
-    },
-    {
-      "id": "documentary",
-      "name": "纪录片",
-      "group": "open"
-    },
-    {
-      "id": "interview",
-      "name": "人物访谈与演讲",
-      "group": "open"
-    },
-    {
-      "id": "tech",
-      "name": "科技产品与汽车",
-      "group": "open"
-    },
-    {
-      "id": "geography",
-      "name": "地理与旅行文化",
-      "group": "knowledge"
+      "id": "psychology",
+      "name": "心理学与人类行为",
+      "group": "human"
     },
     {
       "id": "philosophy",
       "name": "哲学与思想",
-      "group": "knowledge"
+      "group": "human"
     },
     {
-      "id": "engineering",
-      "name": "工程与制造",
-      "group": "knowledge"
+      "id": "people",
+      "name": "人物与人生探索",
+      "group": "human"
+    },
+    {
+      "id": "language",
+      "name": "语言与文字文化",
+      "group": "human"
+    },
+    {
+      "id": "science",
+      "name": "自然科学",
+      "group": "science"
+    },
+    {
+      "id": "math",
+      "name": "数学与逻辑",
+      "group": "science"
+    },
+    {
+      "id": "health",
+      "name": "人体、医学与健康",
+      "group": "science"
+    },
+    {
+      "id": "tech",
+      "name": "科技与工程",
+      "group": "science"
+    },
+    {
+      "id": "ai",
+      "name": "AI与数字技术",
+      "group": "science"
+    },
+    {
+      "id": "literature",
+      "name": "文学与写作",
+      "group": "arts"
+    },
+    {
+      "id": "art",
+      "name": "视觉艺术与设计",
+      "group": "arts"
+    },
+    {
+      "id": "music",
+      "name": "音乐与声音艺术",
+      "group": "arts"
+    },
+    {
+      "id": "film",
+      "name": "电影与影视艺术",
+      "group": "arts"
+    },
+    {
+      "id": "stage",
+      "name": "戏剧与舞台艺术",
+      "group": "arts"
+    },
+    {
+      "id": "architecture",
+      "name": "建筑与空间设计",
+      "group": "arts"
+    },
+    {
+      "id": "photo",
+      "name": "摄影与影像创作",
+      "group": "arts"
+    },
+    {
+      "id": "craft",
+      "name": "手工与创意实践",
+      "group": "arts"
+    },
+    {
+      "id": "style",
+      "name": "时尚与个人风格",
+      "group": "life"
+    },
+    {
+      "id": "makeup",
+      "name": "美容与皮肤管理",
+      "group": "life"
+    },
+    {
+      "id": "food",
+      "name": "美食与饮食文化",
+      "group": "life"
+    },
+    {
+      "id": "home",
+      "name": "家居与日常生活",
+      "group": "life"
     },
     {
       "id": "sports",
       "name": "体育与运动文化",
-      "group": "open"
+      "group": "life"
     },
     {
       "id": "games",
       "name": "游戏与互动娱乐",
-      "group": "open"
+      "group": "life"
     }
   ],
   "items": [
@@ -175,7 +195,8 @@
           }
         ]
       },
-      "sessionMode": "flexible"
+      "sessionMode": "flexible",
+      "primaryCategoryId": "art"
     },
     {
       "id": "r-luoxiang",
@@ -215,7 +236,8 @@
           }
         ],
         "basis": "中国大陆；2027-01-01核对官方转载中华人民共和国刑法第三条及具体节目来源。原账号其他内容须另行核对法条、时效及事实。"
-      }
+      },
+      "primaryCategoryId": "law"
     },
     {
       "id": "r-archdaily",
@@ -255,7 +277,8 @@
             "reason": "具体历史建筑及改造范围"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "architecture"
     },
     {
       "id": "r-gia",
@@ -295,7 +318,8 @@
           }
         ]
       },
-      "sessionMode": "flexible"
+      "sessionMode": "flexible",
+      "primaryCategoryId": "art"
     },
     {
       "id": "r-yixi",
@@ -303,10 +327,10 @@
       "url": "https://yixi.tv/",
       "publisher": "一席",
       "categoryIds": [
-        "interview",
-        "reading",
         "history",
-        "science"
+        "science",
+        "art",
+        "people"
       ],
       "format": "video",
       "language": "zh",
@@ -337,7 +361,15 @@
             "reason": "实际美术史讲稿"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "history",
+      "legacyCategoryIds": [
+        "interview",
+        "reading"
+      ],
+      "formTags": [
+        "lecture"
+      ]
     },
     {
       "id": "r-neal",
@@ -346,7 +378,8 @@
       "publisher": "Neal Agarwal",
       "categoryIds": [
         "science",
-        "art"
+        "art",
+        "games"
       ],
       "format": "interactive",
       "language": "multilingual",
@@ -377,7 +410,8 @@
             "reason": "原库已审核具体互动内容"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "science"
     }
   ]
 }

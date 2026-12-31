@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "1.2.1",
-  "updatedAt": "2026-12-31",
+  "release": "1.2.2",
+  "updatedAt": "2027-01-01",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
     {
@@ -777,6 +777,214 @@
         "fit": "大众自主音乐欣赏；无需专业基础",
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核原文访问及内容适用性；经典音乐作品不因年代淘汰",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-law-online-consumption-2025",
+      "title": "最高人民法院｜网络消费民事典型案例",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+      "publisher": "最高人民法院新闻局",
+      "categoryIds": [
+        "law"
+      ],
+      "minutes": {
+        "min": 10,
+        "max": 25,
+        "estimated": true
+      },
+      "description": "从直播销售承诺、网购退货、票务规则和隐私保护等真实案例认识消费权益。可每次阅读一至两个案例。",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "sessionMode": "segment",
+      "resourceId": null,
+      "quality": {
+        "profile": "professional",
+        "reason": "官方公布的五件民事案例含案情、裁判及理由，便于理解法律在日常交易中的具体应用。",
+        "scope": "已核对2025-06-16官方发布的五个案例正文，原文引用消费者权益保护法、民法典及个人信息保护法；案例不能直接替代个案法律意见。",
+        "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；无需专业基础",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核来源及现行法律与适用条件",
+        "depth": "content",
+        "basis": "中国大陆；最高人民法院2025-06-16发布；《消费者权益保护法》第25条、第55条、《民法典》第498条及《个人信息保护法》第15、16条等原文所引依据；实际适用须核对现行法和个案事实。"
+      }
+    },
+    {
+      "id": "c-law-property-service-2026",
+      "title": "最高人民法院｜第二批涉物业纠纷典型案例",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/519391.html",
+      "publisher": "最高人民法院新闻局",
+      "categoryIds": [
+        "law"
+      ],
+      "minutes": {
+        "min": 10,
+        "max": 25,
+        "estimated": true
+      },
+      "description": "了解物业收费、业主共同决定事项和公共空间管理中的权利与责任。按案例分段阅读。",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "sessionMode": "segment",
+      "resourceId": null,
+      "quality": {
+        "profile": "professional",
+        "reason": "近期官方典型案例含真实纠纷、裁判规则和适用背景，与日常居住有关。",
+        "scope": "核对2026-12-04官方发布正文、案例目录及实际裁判说明；不是对所有物业纠纷的统一结论。",
+        "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/519391.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；无需专业基础",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核来源及现行法律与适用条件",
+        "depth": "content",
+        "basis": "中国大陆；2026-12-04官方典型案例；《民法典》第278、280、942、946条及相关物业服务司法解释等原文所引依据。适用时另核现行规则及合同、事实。"
+      }
+    },
+    {
+      "id": "c-psych-nostalgia",
+      "title": "中国科学院心理研究所｜怀旧情绪的神经机制",
+      "url": "https://psych.cas.cn/news/kyjz/202205/t20220521_6451807.html",
+      "publisher": "中国科学院心理研究所 / 蔡华俭研究组",
+      "categoryIds": [
+        "psychology"
+      ],
+      "minutes": {
+        "min": 5,
+        "max": 10,
+        "estimated": true
+      },
+      "description": "认识怀旧如何连接自传体记忆、情绪调节、自我理解与奖赏体验。",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "sessionMode": "segment",
+      "resourceId": null,
+      "quality": {
+        "profile": "knowledge",
+        "reason": "研究机构对同行评议综述的公开说明，从常见体验进入认知神经科学，并指出研究局限。",
+        "scope": "阅读2022-05-18公开研究报道，含神经模型、后续研究方向与论文 DOI 10.1093/scan/nsac036；为研究综述介绍，不是诊疗建议或确定的因果结论。",
+        "evidenceUrl": "https://psych.cas.cn/news/kyjz/202205/t20220521_6451807.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；无需专业基础",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核链接、实质内容与适用范围",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-psych-social-attention",
+      "title": "中国科学院心理研究所｜情绪如何调节社会性注意",
+      "url": "https://www.psych.ac.cn/news/kyjz/202307/t20230720_6813220.html",
+      "publisher": "中国科学院心理研究所 / 蒋毅研究组",
+      "categoryIds": [
+        "psychology"
+      ],
+      "minutes": {
+        "min": 8,
+        "max": 15,
+        "estimated": true
+      },
+      "description": "通过四个实验理解为什么他人的视线、动作与表情会影响注意分配。",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "sessionMode": "segment",
+      "resourceId": null,
+      "quality": {
+        "profile": "knowledge",
+        "reason": "原研究机构公开说明了实验范式、对照条件、结果和论文来源，有助于区分科学证据与日常猜测。",
+        "scope": "阅读2023-07-20正文、实验与结果部分；论文 DOI 10.1037/emo0001145。实验条件下的群体结果不等于判断个体意图的方法。",
+        "evidenceUrl": "https://www.psych.ac.cn/news/kyjz/202307/t20230720_6813220.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；无需专业基础",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核链接、实质内容与适用范围",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-craft-paper-cutting",
+      "title": "中国非物质文化遗产网｜一刀一剪，现人间千种温情",
+      "url": "https://www.ihchina.cn/art/detail/id/24793.html",
+      "publisher": "中国非物质文化遗产网",
+      "categoryIds": [
+        "craft",
+        "art"
+      ],
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "description": "欣赏中国剪纸的地域风格，了解折叠、阴阳刻、彩色与立体剪纸的不同表现方式。",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "sessionMode": "segment",
+      "resourceId": null,
+      "quality": {
+        "profile": "appreciation",
+        "reason": "有实际技法分类、工艺说明与多件作品资料，适合从视觉欣赏认识手工艺术。",
+        "scope": "读取2022-03-31图文正文及作品说明；未核验所有图片真机加载；属于工艺欣赏，不是完整的安全操作教程。",
+        "evidenceUrl": "https://www.ihchina.cn/art/detail/id/24793.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；无需专业基础",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核链接、实质内容与适用范围",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-craft-space-tie-dye",
+      "title": "王亚平在太空演示非遗扎染",
+      "url": "https://www.ihchina.cn/art/detail/id/24768.html",
+      "publisher": "央视新闻 / 中国非物质文化遗产网转载",
+      "categoryIds": [
+        "craft",
+        "science"
+      ],
+      "minutes": {
+        "min": 5,
+        "max": 10,
+        "estimated": true
+      },
+      "description": "通过天宫课堂的扎染演示了解传统防染技艺与微重力环境中的液体行为。",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "sessionMode": "segment",
+      "resourceId": null,
+      "quality": {
+        "profile": "discovery",
+        "reason": "航天员实际演示记录有讲解正文，将科学现象与传统工艺联系起来，短时且易进入。",
+        "scope": "核对2022-03-25公开图文演示记录；推荐文字阅读，不宣称核验视频播放，不作为独立染料使用指南。",
+        "evidenceUrl": "https://www.ihchina.cn/art/detail/id/24768.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；无需专业基础",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核链接、实质内容与适用范围",
         "depth": "content"
       }
     }

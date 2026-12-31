@@ -1,0 +1,861 @@
+{
+  "checkedAt": "2027-01-01",
+  "policy": "1.4.12",
+  "release": "1.6.0",
+  "branch": "v1.6.0-rc6.2-review",
+  "summary": {
+    "checkedAt": "2027-01-01",
+    "newEntriesReopened": 74,
+    "directPageContent": 60,
+    "officialIndexOrProgramMetadata": 14,
+    "correctedLinks": 4,
+    "oldReview": "162条旧资源及6条入口已按既有审核证据与实质归属复核；本轮重开重点旧条目，不声称重新访问所有旧链接。",
+    "clientSource": "2.8.0 RC6.2",
+    "sourceFingerprint": "3c0761d3 (FNV1a UTF16 without trailing newline)",
+    "devicePlayback": "未测试国内访问、完整音视频播放及iPhone真机；不将网页可读当作可观看。",
+    "publishReady": false
+  },
+  "contentCorrections": [
+    {
+      "id": "c-un-bodies",
+      "url": "https://www.un.org/about-us/main-bodies",
+      "reason": "采用检索返回的原机构页面地址。"
+    },
+    {
+      "id": "c-un-peacekeeping",
+      "url": "https://peacekeeping.un.org/zh/what-is-peacekeeping",
+      "reason": "采用原机构明确主题的中文入口，旧节点当前无法直接读取。"
+    },
+    {
+      "id": "c-home-preserve-photographs",
+      "url": "https://www.loc.gov/preservation/care/photo",
+      "reason": "采用国会图书馆当前检索返回地址，保持同一主题和ID。"
+    },
+    {
+      "id": "c-wto-explained",
+      "url": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
+      "reason": "由简介总览改为具体职能说明页；已读谈判、实施监督及成员协作段落。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "c-un-bodies",
+      "title": "联合国的六个主要机构分别做什么",
+      "url": "https://www.un.org/about-us/main-bodies",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "采用检索返回的原机构页面地址。 联合国原站正文索引列出六大机构及其职责；本轮直接打开仍受限。",
+      "evidence": "https://www.un.org/about-us/main-bodies",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-schengen",
+      "title": "申根区为什么可以跨境而少设内部边检",
+      "url": "https://www.consilium.europa.eu/en/policies/schengen-area/",
+      "check": "original-page-content-returned",
+      "scope": "已查阅官方专题正文及具体章节；不是实时签证或通关建议。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.consilium.europa.eu/en/policies/schengen-area/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-asean-timor",
+      "title": "东帝汶加入东盟：从申请到正式成员",
+      "url": "https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "官方2025-10-26事件正文索引载有2011年申请、2022年观察员资格及2023年路线图；直接打开受限。 本轮复核：东盟原站正文索引核对2025-10-26入盟及2011、2022、2023年关键阶段；直接读取受限。",
+      "evidence": "https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-un-peacekeeping",
+      "title": "联合国维和行动是什么",
+      "url": "https://peacekeeping.un.org/zh/what-is-peacekeeping",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "采用原机构明确主题的中文入口，旧节点当前无法直接读取。 联合国中文官方专题正文索引核对维和原则及政治、安全、保护平民职责；不采用其中动态行动数字；直接读取受限。",
+      "evidence": "https://peacekeeping.un.org/zh/what-is-peacekeeping",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-swiss-initiative",
+      "title": "瑞士直接民主：联邦公民倡议",
+      "url": "https://www.ch.ch/en/political-system/political-rights/initiatives/what-is-a-federal-popular-initiative/",
+      "check": "original-page-content-returned",
+      "scope": "已读瑞士官方解释中的制度性质、历史及宪法层级；不涉及个人投票指导。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ch.ch/en/political-system/political-rights/initiatives/what-is-a-federal-popular-initiative/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-paris-agreement",
+      "title": "巴黎协定如何组织国际气候合作",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+      "check": "original-page-content-returned",
+      "scope": "已读公约秘书处解释，区分2015年通过与2016年生效；不以旧页面成员数作为实时消息。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-wto-explained",
+      "title": "世界贸易组织究竟做什么",
+      "url": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
+      "check": "original-page-content-returned",
+      "scope": "由简介总览改为具体职能说明页；已读谈判、实施监督及成员协作段落。 不将机构自身宗旨表述当作对现实政策的独立评价。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-uk-bill",
+      "title": "一项英国议会法案怎样成为法律",
+      "url": "https://www.parliament.uk/about/how/laws/passage-bill/",
+      "check": "original-page-content-returned",
+      "scope": "核对议会原站正文索引和议事程序说明；用于制度比较，不作英国法律意见。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.parliament.uk/about/how/laws/passage-bill/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-mofcom-services",
+      "title": "跨境服务贸易负面清单：政策为何这样设计",
+      "url": "https://www.mofcom.gov.cn/zcjd/zhsw/art/2024/art_a0059dcf9ae24ea5a818df39fb893a9f.html",
+      "check": "original-page-content-returned",
+      "scope": "已读2024-03-25官方解读；属历史政策案例，不替代当前清单或合规审查。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.mofcom.gov.cn/zcjd/zhsw/art/2024/art_a0059dcf9ae24ea5a818df39fb893a9f.html",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-boe-money",
+      "title": "银行如何创造货币",
+      "url": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+      "check": "original-page-content-returned",
+      "scope": "已读贷款、偿还、存款货币和监管约束的解释；英国示例不直接等同中国制度。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-imf-inflation",
+      "title": "通胀：价格上涨意味着什么",
+      "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+      "check": "original-page-content-returned",
+      "scope": "已读2019年原文结构化正文，覆盖CPI、核心通胀和购买力；非实时通胀数据。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-econlib-comparative",
+      "title": "比较优势：为什么擅长所有事情仍可能需要分工",
+      "url": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+      "check": "original-page-content-returned",
+      "scope": "核对比较优势主题正文和机会成本例子；用作概念讨论。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-owid-growth",
+      "title": "经济增长和生活条件到底有什么关系",
+      "url": "https://ourworldindata.org/what-is-economic-growth",
+      "check": "original-page-content-returned",
+      "scope": "已读文章的核心定义、衡量困难及生活条件叙述；可分段阅读。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://ourworldindata.org/what-is-economic-growth",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-owid-trade",
+      "title": "全球贸易如何变化：历史图表",
+      "url": "https://ourworldindata.org/trade-and-globalization",
+      "check": "original-page-content-returned",
+      "scope": "核对原站专题正文、图表与2025年更新说明；数据随来源更新，不代表固定结论。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://ourworldindata.org/trade-and-globalization",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-compound-calculator",
+      "title": "复利计算器：时间与假设利率的关系",
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+      "check": "original-page-content-returned",
+      "scope": "已核对监管机构实际计算器及参数；未操作真机，假设收益不是保证或投资建议。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-menu-econ",
+      "title": "菜单经济学：为什么商家不随时改价",
+      "url": "https://www.xiaoyuzhoufm.com/episode/660de07b6881bd2df33ec215",
+      "check": "original-page-content-returned",
+      "scope": "核对单集29分钟、完整简介、时间轴及曼昆原论文延伸入口；未完整试听。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.xiaoyuzhoufm.com/episode/660de07b6881bd2df33ec215",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-book-pricing",
+      "title": "书为什么会把价格直接印在书上",
+      "url": "https://www.xiaoyuzhoufm.com/episode/655e895e210b96d2e59e7a1a",
+      "check": "original-page-content-returned",
+      "scope": "核对32分钟单集简介及时间轴，未完整试听；不作各国现行定价法规依据。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.xiaoyuzhoufm.com/episode/655e895e210b96d2e59e7a1a",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-boe-interest",
+      "title": "利率是什么：储蓄、借贷和经济",
+      "url": "https://www.bankofengland.co.uk/explainers/what-are-interest-rates",
+      "check": "original-page-content-returned",
+      "scope": "已读2026-12-17更新的官方解释；不提供个人产品建议。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.bankofengland.co.uk/explainers/what-are-interest-rates",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-core-market",
+      "title": "市场怎样传递信息：印度渔业与价格机制",
+      "url": "https://books.core-econ.org/the-economy-v1/book/text/11.html",
+      "check": "original-page-content-returned",
+      "scope": "已读第11单元介绍、渔业案例与主要概念；章节较长，自主选择片段，不要求学完整门课。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://books.core-econ.org/the-economy-v1/book/text/11.html",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-birthday-problem",
+      "title": "生日悖论：为什么相同生日并不罕见",
+      "url": "https://mathworld.wolfram.com/BirthdayProblem.html",
+      "check": "original-page-content-returned",
+      "scope": "已核对数学百科具体条目及公式；留意生日分布假设。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://mathworld.wolfram.com/BirthdayProblem.html",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-eigenvectors",
+      "title": "特征向量与特征值的几何直觉",
+      "url": "https://www.3blue1brown.com/lessons/eigenvalues/",
+      "check": "original-page-content-returned",
+      "scope": "已读作者原始课文及先备线性变换说明；有图文与视频入口，未完整播放视频。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.3blue1brown.com/lessons/eigenvalues/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-seeing-probability",
+      "title": "看见统计：概率、期望与方差",
+      "url": "https://seeing-theory.brown.edu/basic-probability/cn.html",
+      "check": "original-page-content-returned",
+      "scope": "已读中文交互页面各节说明与操作入口；未进行移动端实操。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://seeing-theory.brown.edu/basic-probability/cn.html",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-simpson",
+      "title": "辛普森悖论：汇总数据为什么可能反转结论",
+      "url": "https://plato.stanford.edu/entries/paradox-simpson/",
+      "check": "original-page-content-returned",
+      "scope": "核对条目2026-06-06修订、概念及案例章节；可只读前两节或深入理论，不作为医疗研究结论。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://plato.stanford.edu/entries/paradox-simpson/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-monty-hall",
+      "title": "三门问题：为什么应该考虑换门",
+      "url": "https://mathworld.wolfram.com/MontyHallProblem.html",
+      "check": "original-page-content-returned",
+      "scope": "核对原条目三门情境、概率和推广条件。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://mathworld.wolfram.com/MontyHallProblem.html",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-language-thought",
+      "title": "语言会怎样影响我们思考",
+      "url": "https://www.ted.com/talks/lera_boroditsky_how_language_shapes_the_way_we_think",
+      "check": "original-page-content-returned",
+      "scope": "核对TEDWomen 2017原演讲页、认知科学家署名及具体例子；未完整观看，不将演讲概括成语言决定思想。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ted.com/talks/lera_boroditsky_how_language_shapes_the_way_we_think",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-sleep-stages",
+      "title": "睡眠中的不同阶段：深睡与快速眼动",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "check": "original-page-content-returned",
+      "scope": "核对研究所原文的睡眠分期、测量依据及年龄变化。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-anesthesia",
+      "title": "麻醉是怎样让人失去疼痛感的",
+      "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia",
+      "check": "original-page-content-returned",
+      "scope": "核对官方科普正文的分类与科学研究部分；不提供药物、剂量或操作建议。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-wound-healing",
+      "title": "伤口修复的四个阶段",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535406/",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对2025-04-04更新的专业原文索引，包括四阶段和细胞机制；直接页面触发验证，未读完全文。 本轮复核：StatPearls 原始专业章节正文索引，作者 Ozgok Kangal 与 Kopitnik，2025-04-04 更新；核对四个相互重叠的修复阶段及机制。直接打开原链接遇验证。",
+      "evidence": "https://www.ncbi.nlm.nih.gov/sites/books/NBK535406/?report=reader",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-taste-sense",
+      "title": "为什么鼻塞时食物会变得没有味道",
+      "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+      "check": "original-page-content-returned",
+      "scope": "已核对官方正文；仅选感觉原理，不用于自诊或治疗味觉异常。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.nidcd.nih.gov/health/taste-disorders",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-hearing-sense",
+      "title": "声音进入耳朵之后发生了什么",
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "check": "original-page-content-returned",
+      "scope": "核对官方逐步机制及解剖图；另有动画入口，未完整播放。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-digestive-system",
+      "title": "一口食物在人体里的旅程",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "check": "original-page-content-returned",
+      "scope": "已读专业机构公开正文及器官、营养和消化过程表。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-heart-works",
+      "title": "心脏为什么能持续推动血液",
+      "url": "https://www.nhlbi.nih.gov/health/heart",
+      "check": "original-page-content-returned",
+      "scope": "核对研究所原页及其心脏泵血、瓣膜、节律说明。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.nhlbi.nih.gov/health/heart",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-vaccine-principle",
+      "title": "疫苗如何发挥作用",
+      "url": "https://www.who.int/zh/news-room/feature-stories/detail/how-do-vaccines-work",
+      "check": "original-page-content-returned",
+      "scope": "已读WHO 2025-02-25中文原文；一般公共卫生科普，不用于具体接种决定或当前病例统计。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.who.int/zh/news-room/feature-stories/detail/how-do-vaccines-work",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-bone-remodeling",
+      "title": "骨骼不是固定不变的：骨重塑",
+      "url": "https://www.niams.nih.gov/health-topics/what-bone",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对NIAMS原文索引的骨组成、骨细胞和重塑章节；直接打开受限。 本轮复核：NIAMS 原站正文索引核对骨组织成分、骨细胞与重塑；直接打开受限。",
+      "evidence": "https://www.niams.nih.gov/health-topics/what-bone",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-lung-gas-exchange",
+      "title": "呼吸时氧气怎样进入血液",
+      "url": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+      "check": "original-page-content-returned",
+      "scope": "本轮直接阅读NHLBI官方正文：膈肌与胸腔变化、肺泡气体交换及血液循环；页面标2025-06-27更新，未播放动画。一般人体原理，不提供诊疗或训练处方。",
+      "evidence": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-kunqu-peony",
+      "title": "昆曲《牡丹亭·游园惊梦》：梅兰芳、俞振飞录音配像",
+      "url": "https://tv.cctv.com/2017/08/12/VIDERIoaLKwOAoOgffbIAI9s170812.shtml",
+      "check": "original-page-content-returned",
+      "scope": "核对2017-08-12具体节目、1959年录音来源、录音和配像演员；未完整观看。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://tv.cctv.com/2017/08/12/VIDERIoaLKwOAoOgffbIAI9s170812.shtml",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-peking-drunken",
+      "title": "京剧《贵妃醉酒》：经典音配像",
+      "url": "https://tv.cctv.com/2011/01/12/VIDEA6scVa6g2eW7zYbBMFRD110112.shtml",
+      "check": "original-page-content-returned",
+      "scope": "核对具体节目及梅兰芳录音、李胜素配像等演员说明；未完整观看。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://tv.cctv.com/2011/01/12/VIDEA6scVa6g2eW7zYbBMFRD110112.shtml",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-only-green",
+      "title": "央视《只此青绿》舞台精品专题：舞绘千里江山图",
+      "url": "https://tv.cctv.com/2026/03/08/VIDE3vdxxzpvxvunTmW0bZyD260308.shtml",
+      "check": "original-page-content-returned",
+      "scope": "核对2026-03-07舞台精品专题节目简介及创作主题；不是完整原剧的保证，未完整观看。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://tv.cctv.com/2026/03/08/VIDE3vdxxzpvxvunTmW0bZyD260308.shtml",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-swan-corps",
+      "title": "《天鹅湖》幕后：群舞演员如何配合",
+      "url": "https://www.youtube.com/watch?v=TkCijrMgeM8",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对2012-10-24官方视频说明、舞团身份及编舞与群舞内容；未完整观看，地区访问未知。 本轮复核：Royal Ballet and Opera 官方视频元数据确认2012-10-24发布及群舞演员讨论；未完整观看。",
+      "evidence": "https://www.youtube.com/watch?v=TkCijrMgeM8",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-les-mis-one-day",
+      "title": "《悲惨世界》音乐剧：One Day More 现场合唱",
+      "url": "https://www.youtube.com/watch?v=_SMkjLk2TAw",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对West End LIVE 2024具体现场演出视频和官方发布者；未完整观看，地区访问未知。 本轮复核：Official London Theatre 官方视频元数据确认 West End LIVE 2024 的 One Day More 表演，发布于2024-09-06；未完整观看。",
+      "evidence": "https://www.youtube.com/watch?v=_SMkjLk2TAw",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-war-horse-puppetry",
+      "title": "《战马》幕后：真人大小的马偶怎样成为舞台角色",
+      "url": "https://www.youtube.com/watch?v=4ETWLt5eUeM",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对2026-07-26剧院官方制作视频、创作团队及道具背景；未完整观看，地区访问未知。 本轮复核：National Theatre 官方视频元数据确认2026-07-26发布、马偶设计及动作指导团队；未完整观看。",
+      "evidence": "https://www.youtube.com/watch?v=4ETWLt5eUeM",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-boheme-duet",
+      "title": "普契尼《波希米亚人》：第一幕二重唱",
+      "url": "https://www.metopera.org/discover/video/?videoId=5145339555001&videoName=la-boheme-o-soave-fanciulla-popov-perez",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对Met具体排练片段、Dmytro Popov与Ailyn Pérez、2016–17演季及制作人员；未完整观看。 本轮复核：Met 原站索引确认第一幕二重唱、Popov/Pérez、2016–17演季；未完整观看。",
+      "evidence": "https://www.metopera.org/discover/video/?videoId=5145339555001&videoName=la-boheme-o-soave-fanciulla-popov-perez",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-mcgregor-choreo",
+      "title": "编舞家的现场创作过程",
+      "url": "https://www.ted.com/talks/wayne_mcgregor_a_choreographer_s_creative_process_in_real_time",
+      "check": "original-page-content-returned",
+      "scope": "核对TEDGlobal 2012演讲原页、舞者共同即兴创作的具体描述；未完整观看。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ted.com/talks/wayne_mcgregor_a_choreographer_s_creative_process_in_real_time",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-ja-movement",
+      "title": "JA Collective：动作与视觉艺术的舞台实验",
+      "url": "https://www.ted.com/talks/ja_collective_a_hypnotic_exploration_of_movement",
+      "check": "original-page-content-returned",
+      "scope": "核对TED2024具体演出原页及两位编舞家署名；未完整观看。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ted.com/talks/ja_collective_a_hypnotic_exploration_of_movement",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-kabuki-art",
+      "title": "歌舞伎：日本传统戏剧的舞台语言",
+      "url": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对UNESCO具体非遗项目原文索引及艺术特征；直接访问需验证，视频未播放。 本轮复核：UNESCO 原非遗项目正文索引核对角色类型、花道、旋转舞台和定式动作；直接读取触发验证。",
+      "evidence": "https://ich.unesco.org/en/RL/Kabuki-theatre-00163",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-dialect-attitudes",
+      "title": "我们如何面对方言与口音？",
+      "url": "https://www.xiaoyuzhoufm.com/episode/60950bb94b1c3b8d0f267855",
+      "check": "original-page-content-returned",
+      "scope": "核对具体单集、57分钟时长及详细节目简介；未完整试听，主播判断并非学术定论。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.xiaoyuzhoufm.com/episode/60950bb94b1c3b8d0f267855",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-wu-dialects",
+      "title": "五种吴语方言一起聊天是什么体验？",
+      "url": "https://www.xiaoyuzhoufm.com/episode/625f5f3eb2f93397a0a368e8",
+      "check": "original-page-content-returned",
+      "scope": "核对55分钟单集、实际主题及分段时间轴；未完整试听，内容为使用者经验。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.xiaoyuzhoufm.com/episode/625f5f3eb2f93397a0a368e8",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-linguistics-phonetics",
+      "title": "语言学与语音学：常见误解和研究者对谈",
+      "url": "https://www.xiaoyuzhoufm.com/episode/5e284e0e418a84a046269c6a",
+      "check": "original-page-content-returned",
+      "scope": "核对单集118分钟、两位研究者身份介绍及具体话题；未完整试听，不将所有节目观点视为定论。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.xiaoyuzhoufm.com/episode/5e284e0e418a84a046269c6a",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-english-evolution",
+      "title": "英语如何演变：相似意思为何有不同语感",
+      "url": "https://www.ted.com/talks/kate_gardoqui_how_did_english_evolve",
+      "check": "original-page-content-returned",
+      "scope": "核对原演讲页、2012年发布时间、作者及具体表达例子；未完整播放。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ted.com/talks/kate_gardoqui_how_did_english_evolve",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-sign-language-garfield",
+      "title": "手语如何改变我的人生——Paula Garfield",
+      "url": "https://www.ted.com/talks/paula_garfield_sign_language_the_language_that_made_me",
+      "check": "original-page-content-returned",
+      "scope": "核对2021年TEDx原演讲页、讲者早期语言经验及其戏剧创作背景；未完整播放，属个人经历。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ted.com/talks/paula_garfield_sign_language_the_language_that_made_me",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-oracle-bone-script",
+      "title": "甲骨文的发现、字形与早期汉字",
+      "url": "https://www.chnmuseum.cn/portals/0/web/zt/20191022jiagu/",
+      "check": "original-page-content-returned",
+      "scope": "已读2019年专题展原页，包括发现、字形、制作与分组等正文。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.chnmuseum.cn/portals/0/web/zt/20191022jiagu/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-hangeul-creation",
+      "title": "韩文字母为何这样设计？",
+      "url": "https://m.hangeul.go.kr/lang/en/html/traceHangeul/traceHangeul1List.do",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对博物馆永久展览原页的正文索引；另见馆方英文教育介绍；图像和视频未实际播放。 本轮复核：国立韩文博物馆具体展览原站索引含字母设计与元音、辅音构形说明；直接打开受限。",
+      "evidence": "https://m.hangeul.go.kr/lang/en/html/traceHangeul/traceHangeul1List.do",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-multilingual-education",
+      "title": "多语言教育与母语的作用",
+      "url": "https://www.unesco.org/en/languages-education/need-know",
+      "check": "original-page-content-returned",
+      "scope": "已读2025年3月4日更新的UNESCO原文，含研究依据、政策目标和实施挑战；不把机构建议当作普遍确定效果。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.unesco.org/en/languages-education/need-know",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-hiragana",
+      "title": "日语平假名与注音是怎样使用的",
+      "url": "https://www.omniglot.com/writing/japanese_hiragana.htm",
+      "check": "original-page-content-returned",
+      "scope": "核对原站具体示例和说明正文；不采用页面可能过时的用字政策数字。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.omniglot.com/writing/japanese_hiragana.htm",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-kong-yiji",
+      "title": "鲁迅《孔乙己》",
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%94%E4%B9%99%E5%B7%B1",
+      "check": "original-page-content-returned",
+      "scope": "核对具体作品原文页面；为公共领域作品阅读入口，不用二手概述替代原作。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://zh.wikisource.org/wiki/%E5%AD%94%E4%B9%99%E5%B7%B1",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-hometown-luxun",
+      "title": "鲁迅《故乡》",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%95%85%E9%84%89",
+      "check": "original-page-content-returned",
+      "scope": "已核对1921年作品正文、作者和结尾；与其他小说不同的叙事主题。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://zh.wikisource.org/zh-hans/%E6%95%85%E9%84%89",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-red-cliff",
+      "title": "苏轼《前赤壁赋》",
+      "url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+      "check": "original-page-content-returned",
+      "scope": "核对原文专页及作者；古典原作含文言词句，可自行选读或借助注释。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-mulan-poem",
+      "title": "《木兰诗》：民歌如何叙述一个故事",
+      "url": "https://zh.wikisource.org/wiki/%E6%9C%A8%E8%98%AD%E8%A9%A9",
+      "check": "original-page-content-returned",
+      "scope": "核对原文专页；作为文学作品阅读，不将诗中叙事当成已证实的历史事件。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://zh.wikisource.org/wiki/%E6%9C%A8%E8%98%AD%E8%A9%A9",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-gift-magi",
+      "title": "欧·亨利《麦琪的礼物》英文原作",
+      "url": "https://www.gutenberg.org/ebooks/7256",
+      "check": "original-page-content-returned",
+      "scope": "核对古登堡书目及HTML原作开头，具体作品可在线阅读或下载；未将全文阅读当作完成条件。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.gutenberg.org/ebooks/7256",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-frost-poem-guide",
+      "title": "《未选择的路》：一首诗如何留下多种解释",
+      "url": "https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对2016年作者署名、导读正文与诗歌创作背景；区分评论者解读和作者原意。 本轮复核：Poetry Foundation 原文索引确认 Katherine Robinson 2016-05-27 诗歌细读及创作背景；直接打开受限。",
+      "evidence": "https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-how-read-poetry",
+      "title": "怎样读一首诗：声音、隐喻与读者经验",
+      "url": "https://www.poetryfoundation.org/articles/69955/how-to-read-a-poem",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "核对2013年文章所列16部分及声音、节奏、隐喻等正文片段；可按兴趣选读。 本轮复核：Poetry Foundation 原文索引确认 Edward Hirsch 2013-02-15 阅读指南及16部分结构；直接打开受限。",
+      "evidence": "https://www.poetryfoundation.org/articles/69955/how-to-read-a-poem",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-katherine-johnson",
+      "title": "凯瑟琳·约翰逊：从数学兴趣到航天事业",
+      "url": "https://www.nasa.gov/history/katherine-johnson-biography/",
+      "check": "original-page-content-returned",
+      "scope": "已核对NASA署名传记的童年、教育、职业转变、航天项目及晚年段落；不把个案当成普遍成功公式。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.nasa.gov/history/katherine-johnson-biography/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-depth-of-field",
+      "title": "景深：为什么背景会模糊？",
+      "url": "https://www.cambridgeincolour.com/tutorials/depth-of-field.htm",
+      "check": "original-page-content-returned",
+      "scope": "已读教程正文、不同光圈示例说明、焦距比较表及条件限制；未实拍验证，手机计算摄影需另行判断。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.cambridgeincolour.com/tutorials/depth-of-field.htm",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-photoshop-histogram",
+      "title": "从直方图读懂照片的明暗分布",
+      "url": "https://helpx.adobe.com/photoshop/desktop/adjust-color/color-corrections/use-the-histogram-panel.html",
+      "check": "original-page-content-returned",
+      "scope": "核对Adobe 2026年9月30日更新的具体操作页、分布说明与面板选项；未在软件内复现，直方图不直接决定审美质量。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://helpx.adobe.com/photoshop/desktop/adjust-color/color-corrections/use-the-histogram-panel.html",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-light-brightness",
+      "title": "买灯泡时，为什么要看流明而不是瓦数？",
+      "url": "https://www.energystar.gov/products/learn-about-brightness",
+      "check": "original-page-content-returned",
+      "scope": "已读原页亮度解释和不同白炽灯功率对应流明的参考表；美国标识示例，不直接代替本地选购标准。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.energystar.gov/products/learn-about-brightness",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-food-waste",
+      "title": "冰箱、储藏与购物：减少家庭食物浪费",
+      "url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+      "check": "original-page-content-returned",
+      "scope": "核对官方正文的计划购买、储存和处理部分；美国统计与建议有地域条件，食品安全按实际产品和当地指引。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-bedroom-storage",
+      "title": "小卧室收纳：如何利用被忽略的空间",
+      "url": "https://www.ikea.com/global/en/stories/ideas-inspiration/ikea-storage-school-lesson-2-bedroom-231120/",
+      "check": "original-page-content-returned",
+      "scope": "核对2023年具体家居文章及实景案例说明；为品牌内容，含商品展示，不要求购买或自行改装家具。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ikea.com/global/en/stories/ideas-inspiration/ikea-storage-school-lesson-2-bedroom-231120/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-houseplant-watering",
+      "title": "室内植物浇水：为什么不能只按日历浇？",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-houseplants",
+      "check": "original-page-content-returned",
+      "scope": "核对大学推广机构正文及2026年复核标记，包括盆土、排水、水质和环境条件；不套用统一浇水频率。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-houseplants",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-care-symbols",
+      "title": "洗衣标签上的符号到底是什么意思？",
+      "url": "https://www.ginetex.net/gb/labelling/care-symbols.asp",
+      "check": "original-page-content-returned",
+      "scope": "核对机构对ISO 3758:2023符号的分类与具体含义；不同国家标签体系可能不同，以衣物实际标识为准。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ginetex.net/gb/labelling/care-symbols.asp",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-preserve-photographs",
+      "title": "如何保存家庭旧照片与底片",
+      "url": "https://www.loc.gov/preservation/care/photo",
+      "check": "official-index-or-publisher-metadata",
+      "scope": "采用国会图书馆当前检索返回地址，保持同一主题和ID。 国会图书馆原站正文索引覆盖照片及底片的处理、收纳、光照与储存条件；直接打开受限。",
+      "evidence": "https://www.loc.gov/preservation/care/photo",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-konmari-folding",
+      "title": "衣服竖放收纳：近藤麻理惠的折叠示例",
+      "url": "https://konmari.com/how-to-fold-clothes/",
+      "check": "original-page-content-returned",
+      "scope": "核对创作者官网的具体衣物折叠步骤和示例说明；商业品牌主张不视为科学定论，不要求购买产品。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://konmari.com/how-to-fold-clothes/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-pet-games",
+      "title": "给宠物设计居家嗅闻和探索小游戏",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/costofliving/diypetgames",
+      "check": "original-page-content-returned",
+      "scope": "核对动物福利机构具体犬类嗅闻游戏等示例；仅选符合宠物体型、习惯的安全方案，监督玩耍，避免吞食材料。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.rspca.org.uk/adviceandwelfare/costofliving/diypetgames",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-compost",
+      "title": "家庭园艺：厨余与庭院材料怎样变成堆肥",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/composting-in-home-gardens",
+      "check": "original-page-content-returned",
+      "scope": "核对大学推广机构可堆肥材料、限制及维护说明；庭院堆肥非所有居住环境适用，按本地管理要求。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/composting-in-home-gardens",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    },
+    {
+      "id": "c-home-lighting-layers",
+      "title": "客厅的层次照明：任务、基础与氛围灯光",
+      "url": "https://www.ikea.com/us/en/rooms/living-room/how-to/making-the-most-of-your-living-room-lighting-pxm75352e80eae611ec99d51ff9786fe36f/",
+      "check": "original-page-content-returned",
+      "scope": "核对品牌具体文章及任务、基础、氛围、集成照明段落；含商品示例，不提供电气改装指导。 本轮重新取得原页面内容；未验证手机、音视频完整播放或互动操作。",
+      "evidence": "https://www.ikea.com/us/en/rooms/living-room/how-to/making-the-most-of-your-living-room-lighting-pxm75352e80eae611ec99d51ff9786fe36f/",
+      "limitations": "未实测中国大陆访问、完整播放、付费权益或真机交互。"
+    }
+  ],
+  "stock": [
+    {
+      "id": "history",
+      "name": "历史与文明",
+      "count": 18
+    },
+    {
+      "id": "geography",
+      "name": "地理与世界文化",
+      "count": 14
+    },
+    {
+      "id": "politics",
+      "name": "政治与国际关系",
+      "count": 10
+    },
+    {
+      "id": "law",
+      "name": "法律与社会规则",
+      "count": 10
+    },
+    {
+      "id": "society",
+      "name": "社会与公共生活",
+      "count": 10
+    },
+    {
+      "id": "economics",
+      "name": "经济与金融",
+      "count": 12
+    },
+    {
+      "id": "business",
+      "name": "商业与机会探索",
+      "count": 12
+    },
+    {
+      "id": "psychology",
+      "name": "心理学与人类行为",
+      "count": 10
+    },
+    {
+      "id": "philosophy",
+      "name": "哲学与思想",
+      "count": 10
+    },
+    {
+      "id": "people",
+      "name": "人物与人生探索",
+      "count": 10
+    },
+    {
+      "id": "language",
+      "name": "语言与文字文化",
+      "count": 10
+    },
+    {
+      "id": "science",
+      "name": "自然科学",
+      "count": 21
+    },
+    {
+      "id": "math",
+      "name": "数学与逻辑",
+      "count": 10
+    },
+    {
+      "id": "health",
+      "name": "人体、医学与健康",
+      "count": 10
+    },
+    {
+      "id": "tech",
+      "name": "科技与工程",
+      "count": 17
+    },
+    {
+      "id": "ai",
+      "name": "AI与数字技术",
+      "count": 10
+    },
+    {
+      "id": "literature",
+      "name": "文学与写作",
+      "count": 10
+    },
+    {
+      "id": "art",
+      "name": "视觉艺术与设计",
+      "count": 26
+    },
+    {
+      "id": "music",
+      "name": "音乐与声音艺术",
+      "count": 10
+    },
+    {
+      "id": "film",
+      "name": "电影与影视艺术",
+      "count": 10
+    },
+    {
+      "id": "stage",
+      "name": "戏剧与舞台艺术",
+      "count": 10
+    },
+    {
+      "id": "architecture",
+      "name": "建筑与空间设计",
+      "count": 10
+    },
+    {
+      "id": "photo",
+      "name": "摄影与影像创作",
+      "count": 10
+    },
+    {
+      "id": "craft",
+      "name": "手工与创意实践",
+      "count": 11
+    },
+    {
+      "id": "style",
+      "name": "时尚与个人风格",
+      "count": 10
+    },
+    {
+      "id": "makeup",
+      "name": "美容与皮肤管理",
+      "count": 17
+    },
+    {
+      "id": "food",
+      "name": "美食与饮食文化",
+      "count": 10
+    },
+    {
+      "id": "home",
+      "name": "家居与日常生活",
+      "count": 10
+    },
+    {
+      "id": "sports",
+      "name": "体育与运动文化",
+      "count": 11
+    },
+    {
+      "id": "games",
+      "name": "游戏与互动娱乐",
+      "count": 10
+    }
+  ],
+  "notPublishReason": "草案联合验收后仍需正式发布步骤及iPhone真机验收；不得将草案直接导入用户缓存。"
+}

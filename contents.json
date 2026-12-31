@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.1.0",
+  "release": "1.2.0",
   "updatedAt": "2026-12-31",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -33,8 +33,10 @@
         "evidenceUrl": "https://neal.fun/zh/deep-sea/",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "flexible"
     },
     {
       "id": "c-otters",
@@ -66,8 +68,10 @@
         "evidenceUrl": "https://www.yixi.tv/h5/speech/1219/",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
     },
     {
       "id": "c-art-trip-intro",
@@ -89,8 +93,8 @@
       "description": "了解从博物馆和美术馆展开艺术旅行的方式。",
       "region": "CN",
       "resourceId": null,
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "appreciation",
         "reviewedAt": "2026-12-31",
@@ -99,8 +103,10 @@
         "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/668ce4ae8fcadceb900cbfb0",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "c-art-trip-chendanqing",
@@ -122,8 +128,8 @@
       "description": "艺术游历、创作和美术馆建设的故事。",
       "region": "CN",
       "resourceId": null,
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "appreciation",
         "reviewedAt": "2026-12-31",
@@ -132,8 +138,10 @@
         "evidenceUrl": "https://xiaoyuzhoufm.com/episode/68311ed641ef875a12ef25ea",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "c-archaeology-china",
@@ -155,8 +163,8 @@
       "description": "听考古与早期中国文明的谈话。",
       "region": "CN",
       "resourceId": "r-huzuo",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "knowledge",
         "reviewedAt": "2026-12-31",
@@ -165,8 +173,10 @@
         "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/61c057b8751c0724dbe59dfd",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "c-bronze-city",
@@ -220,8 +230,10 @@
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-03-31",
         "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "version": "Runway Gen-4.5；不同模型可能变化"
-      }
+        "version": "Runway Gen-4.5；不同模型可能变化",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
     },
     {
       "id": "c-architecture-portfolio",
@@ -302,8 +314,10 @@
         "evidenceUrl": "https://www.gia.edu/CN/ruby",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
     },
     {
       "id": "c-royal-ruby",
@@ -360,7 +374,303 @@
         "evidenceUrl": "https://www.gia.edu/CN/gia-gem-corundum",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "content"
+      },
+      "sessionMode": "flexible"
+    },
+    {
+      "id": "c-qianli-jiangshan",
+      "title": "王希孟《千里江山图》卷",
+      "url": "https://minghuaji.dpm.org.cn/paint/detail?id=b0a15b3767a5c12089ec45563741112b",
+      "publisher": "故宫博物院·名画记 / 王希孟",
+      "categoryIds": [
+        "art",
+        "history",
+        "photo"
+      ],
+      "format": "collection",
+      "language": "zh",
+      "access": "free",
+      "description": "从六段山水构图、青绿色彩和长卷叙事欣赏宋代绘画。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 5,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "flexible",
+      "resourceId": "r-digital-palace",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "经典长卷，将色彩、构图与艺术史联结。",
+        "scope": "已读官方作品介绍及构图论述；未验证手机高清缩放。",
+        "evidenceUrl": "https://minghuaji.dpm.org.cn/paint/detail?id=b0a15b3767a5c12089ec45563741112b",
+        "fit": "自主兴趣探索；不要求产出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content",
+        "featured": true,
+        "featureReason": "北宋传世青绿山水长卷，兼具色彩、构图与古典审美的独特观察价值。"
+      }
+    },
+    {
+      "id": "c-han-xizai",
+      "title": "顾闳中《韩熙载夜宴图》卷",
+      "url": "https://www.dpm.org.cn/collection/paint/228200.html",
+      "publisher": "故宫博物院",
+      "categoryIds": [
+        "art",
+        "history"
+      ],
+      "format": "collection",
+      "language": "zh",
+      "access": "free",
+      "description": "借长卷中的夜宴场景观察人物、空间安排与叙事。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 5,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "flexible",
+      "resourceId": "r-digital-palace",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "馆藏官方说明可用于认识人物画的叙事与构图。",
+        "scope": "已读故宫馆藏页的文字和作品资料；未测试高清图浏览，不代替实物观看。",
+        "evidenceUrl": "https://www.dpm.org.cn/collection/paint/228200.html",
+        "fit": "自主兴趣探索；不要求产出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-yixi-architecture-walk",
+      "title": "一席｜冯果川：建筑漫步",
+      "url": "https://www.yixi.tv/h5/speech/471/",
+      "publisher": "一席 / 冯果川",
+      "categoryIds": [
+        "architecture",
+        "art",
+        "interview",
+        "reading"
+      ],
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "description": "从公共空间和自由漫步思考建筑如何影响生活。网页有讲稿。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 29,
+        "max": 30,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": "r-yixi",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "建筑师以城市漫步和空间设计讨论自由及生活体验。",
+        "scope": "已读实质讲稿；未播放视频；时长为节目资料约数，历史举例及观点不作为独立学术定论。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/471/",
+        "fit": "自主兴趣探索；不要求产出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-yixi-building-code",
+      "title": "一席｜王南：营造密码",
+      "url": "https://www.yixi.tv/h5/speech/624/",
+      "publisher": "一席 / 王南",
+      "categoryIds": [
+        "architecture",
+        "history",
+        "art",
+        "interview"
+      ],
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "description": "了解中国古建筑的营造法式、尺度与空间；网页有讲稿。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 44,
+        "max": 45,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": "r-yixi",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2026-12-31",
+        "reason": "讲者从古建筑研究切入，联系历史文本与建筑观察。",
+        "scope": "已读公开讲稿（页面标44分30秒，按45分上限估计），未播放视频；为2018年演讲。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/624/",
+        "fit": "自主兴趣探索；不要求产出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-yixi-insects",
+      "title": "一席｜杨小峰：啊哈！昆虫",
+      "url": "https://www.yixi.tv/h5/speech/1331/",
+      "publisher": "一席 / 杨小峰",
+      "categoryIds": [
+        "science",
+        "photo",
+        "art",
+        "interview"
+      ],
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "description": "从微距照片与观察者的故事发现身边昆虫之美；网页有讲稿。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 27,
+        "max": 28,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": "r-yixi",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2026-12-31",
+        "reason": "通过微距观察和真实兴趣转变连接自然、视觉和好奇心。",
+        "scope": "已读公开讲稿（页面标27分36秒），未播放；为2025年面向青少年演讲，不替代专业物种资料，不建议接触未知昆虫。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/1331/",
+        "fit": "自主兴趣探索；不要求产出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content",
+        "featured": true,
+        "featureReason": "从害怕昆虫到主动观察的真实经历，让自然兴趣与微距视觉创作产生具体连接。"
+      }
+    },
+    {
+      "id": "c-yixi-spices",
+      "title": "一席｜上官法智：我的香料魔法",
+      "url": "https://www.yixi.tv/h5/speech/1140/",
+      "publisher": "一席 / 上官法智",
+      "categoryIds": [
+        "food",
+        "science",
+        "interview"
+      ],
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "description": "跟随香料爱好者认识香气、植物与饮食文化；网页有讲稿。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 24,
+        "max": 25,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": "r-yixi",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "真实的香料探索经验，提供生活美学与饮食文化视角。",
+        "scope": "已读公开讲稿（页面标24分56秒），未播放；为2022年个人体验分享，不是食用安全、采集或医疗指南，不据此食用未知植物。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/1140/",
+        "fit": "自主兴趣探索；不要求产出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-emerald",
+      "title": "GIA｜祖母绿",
+      "url": "https://www.gia.edu/CN/emerald",
+      "publisher": "GIA",
+      "categoryIds": [
+        "art",
+        "science",
+        "style"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "description": "了解祖母绿的颜色、矿物种类与相关文化。",
+      "region": "overseas",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 5,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": "r-gia",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "专业机构的中文图文，适合作为宝石欣赏入门。",
+        "scope": "已读中文正文；仅用于知识与欣赏，不作鉴定、估价、购买或投资判断。",
+        "evidenceUrl": "https://www.gia.edu/CN/emerald",
+        "fit": "自主兴趣探索；不要求产出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-sapphire-colors",
+      "title": "GIA｜蓝宝石的质量要素",
+      "url": "https://www.gia.edu/CN/sapphire-quality-factor",
+      "publisher": "GIA",
+      "categoryIds": [
+        "art",
+        "science",
+        "style"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "description": "认识蓝宝石的多种颜色与外观特征。",
+      "region": "overseas",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 10,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": "r-gia",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "专业机构的中文图文提供颜色与矿物性质的实质解释。",
+        "scope": "已读中文正文；价值表述有商业背景，仅选取知识与欣赏部分，不作鉴定或购买依据。",
+        "evidenceUrl": "https://www.gia.edu/CN/sapphire-quality-factor",
+        "fit": "自主兴趣探索；不要求产出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content"
       }
     }
   ]

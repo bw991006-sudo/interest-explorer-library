@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.5.2",
+  "release": "1.6.0",
   "updatedAt": "2027-01-01",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -36,7 +36,8 @@
         "recheckReason": "到期后由维护者复核入口、内容与适用条件",
         "depth": "content"
       },
-      "sessionMode": "flexible"
+      "sessionMode": "flexible",
+      "primaryCategoryId": "science"
     },
     {
       "id": "c-otters",
@@ -44,8 +45,7 @@
       "url": "https://www.yixi.tv/h5/speech/1219/",
       "publisher": "一席／韩雪松",
       "categoryIds": [
-        "science",
-        "interview"
+        "science"
       ],
       "format": "video",
       "language": "zh",
@@ -71,7 +71,14 @@
         "recheckReason": "到期后由维护者复核入口、内容与适用条件",
         "depth": "content"
       },
-      "sessionMode": "segment"
+      "sessionMode": "segment",
+      "primaryCategoryId": "science",
+      "legacyCategoryIds": [
+        "interview"
+      ],
+      "formTags": [
+        "lecture"
+      ]
     },
     {
       "id": "c-runway-motion",
@@ -107,7 +114,8 @@
         "version": "Runway Gen-4.5；不同模型可能变化",
         "depth": "content"
       },
-      "sessionMode": "segment"
+      "sessionMode": "segment",
+      "primaryCategoryId": "ai"
     },
     {
       "id": "c-ruby",
@@ -143,7 +151,8 @@
         "recheckReason": "到期后由维护者复核入口、内容与适用条件",
         "depth": "content"
       },
-      "sessionMode": "segment"
+      "sessionMode": "segment",
+      "primaryCategoryId": "art"
     },
     {
       "id": "c-corundum",
@@ -178,7 +187,8 @@
         "recheckReason": "到期后由维护者复核入口、内容与适用条件",
         "depth": "content"
       },
-      "sessionMode": "flexible"
+      "sessionMode": "flexible",
+      "primaryCategoryId": "science"
     },
     {
       "id": "c-qianli-jiangshan",
@@ -187,8 +197,7 @@
       "publisher": "故宫博物院·名画记 / 王希孟",
       "categoryIds": [
         "art",
-        "history",
-        "photo"
+        "history"
       ],
       "format": "collection",
       "language": "zh",
@@ -216,7 +225,8 @@
         "depth": "content",
         "featured": true,
         "featureReason": "北宋传世青绿山水长卷，兼具色彩、构图与古典审美的独特观察价值。"
-      }
+      },
+      "primaryCategoryId": "art"
     },
     {
       "id": "c-han-xizai",
@@ -251,7 +261,8 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "维护者复核链接、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "art"
     },
     {
       "id": "c-yixi-architecture-walk",
@@ -260,9 +271,7 @@
       "publisher": "一席 / 冯果川",
       "categoryIds": [
         "architecture",
-        "art",
-        "interview",
-        "reading"
+        "art"
       ],
       "format": "video",
       "language": "zh",
@@ -288,7 +297,15 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "维护者复核链接、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "architecture",
+      "legacyCategoryIds": [
+        "interview",
+        "reading"
+      ],
+      "formTags": [
+        "lecture"
+      ]
     },
     {
       "id": "c-yixi-building-code",
@@ -297,9 +314,7 @@
       "publisher": "一席 / 王南",
       "categoryIds": [
         "architecture",
-        "history",
-        "art",
-        "interview"
+        "history"
       ],
       "format": "video",
       "language": "zh",
@@ -325,7 +340,14 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "维护者复核链接、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "architecture",
+      "legacyCategoryIds": [
+        "interview"
+      ],
+      "formTags": [
+        "lecture"
+      ]
     },
     {
       "id": "c-yixi-insects",
@@ -334,9 +356,7 @@
       "publisher": "一席 / 杨小峰",
       "categoryIds": [
         "science",
-        "photo",
-        "art",
-        "interview"
+        "photo"
       ],
       "format": "video",
       "language": "zh",
@@ -364,7 +384,14 @@
         "depth": "content",
         "featured": true,
         "featureReason": "从害怕昆虫到主动观察的真实经历，让自然兴趣与微距视觉创作产生具体连接。"
-      }
+      },
+      "primaryCategoryId": "science",
+      "legacyCategoryIds": [
+        "interview"
+      ],
+      "formTags": [
+        "lecture"
+      ]
     },
     {
       "id": "c-yixi-spices",
@@ -373,8 +400,7 @@
       "publisher": "一席 / 上官法智",
       "categoryIds": [
         "food",
-        "science",
-        "interview"
+        "science"
       ],
       "format": "video",
       "language": "zh",
@@ -400,7 +426,14 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "维护者复核链接、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "food",
+      "legacyCategoryIds": [
+        "interview"
+      ],
+      "formTags": [
+        "lecture"
+      ]
     },
     {
       "id": "c-emerald",
@@ -436,7 +469,8 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "维护者复核链接、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "art"
     },
     {
       "id": "c-sapphire-colors",
@@ -472,7 +506,8 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "维护者复核链接、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "art"
     },
     {
       "id": "c-music-debussy-impression",
@@ -481,8 +516,7 @@
       "publisher": "光明日报 / 王纪宴（中国作家网转载）",
       "categoryIds": [
         "music",
-        "art",
-        "reading"
+        "art"
       ],
       "format": "article",
       "language": "zh",
@@ -508,7 +542,11 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核原文访问及内容适用性；经典音乐作品不因年代淘汰",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "music",
+      "legacyCategoryIds": [
+        "reading"
+      ]
     },
     {
       "id": "c-music-beethoven-five",
@@ -544,7 +582,8 @@
         "recheckReason": "复核原文访问及内容适用性；经典音乐作品不因年代淘汰",
         "depth": "content"
       },
-      "legacySourceId": "r-ncpa-classical"
+      "legacySourceId": "r-ncpa-classical",
+      "primaryCategoryId": "music"
     },
     {
       "id": "c-music-yixi-tartu",
@@ -553,8 +592,8 @@
       "publisher": "一席 / 叶尔波利、热依达",
       "categoryIds": [
         "music",
-        "history",
-        "interview"
+        "people",
+        "geography"
       ],
       "format": "article",
       "language": "zh",
@@ -580,7 +619,11 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核原文访问及内容适用性；经典音乐作品不因年代淘汰",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "music",
+      "legacyCategoryIds": [
+        "interview"
+      ]
     },
     {
       "id": "c-law-online-consumption-2025",
@@ -615,7 +658,8 @@
         "recheckReason": "复核来源及现行法律与适用条件",
         "depth": "content",
         "basis": "中国大陆；最高人民法院2025-06-16发布；《消费者权益保护法》第25条、第55条、《民法典》第498条及《个人信息保护法》第15、16条等原文所引依据；实际适用须核对现行法和个案事实。"
-      }
+      },
+      "primaryCategoryId": "law"
     },
     {
       "id": "c-law-property-service-2026",
@@ -650,7 +694,8 @@
         "recheckReason": "复核来源及现行法律与适用条件",
         "depth": "content",
         "basis": "中国大陆；2026-12-04官方典型案例；《民法典》第278、280、942、946条及相关物业服务司法解释等原文所引依据。适用时另核现行规则及合同、事实。"
-      }
+      },
+      "primaryCategoryId": "law"
     },
     {
       "id": "c-psych-nostalgia",
@@ -684,7 +729,8 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核链接、实质内容与适用范围",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "psychology"
     },
     {
       "id": "c-psych-social-attention",
@@ -718,7 +764,8 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核链接、实质内容与适用范围",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "psychology"
     },
     {
       "id": "c-craft-paper-cutting",
@@ -753,7 +800,8 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核链接、实质内容与适用范围",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "craft"
     },
     {
       "id": "c-craft-space-tie-dye",
@@ -788,7 +836,8 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核链接、实质内容与适用范围",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "craft"
     },
     {
       "id": "c-nfb-cat-came-back",
@@ -839,7 +888,8 @@
             "reason": "节目时长资料"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "film"
     },
     {
       "id": "c-nfb-neighbours",
@@ -891,7 +941,8 @@
             "reason": "片长与非语言表演的放映信息"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "film"
     },
     {
       "id": "c-nfb-boat-people",
@@ -900,9 +951,8 @@
       "publisher": "National Film Board of Canada / Thao Lam、Kjell Boersma",
       "categoryIds": [
         "film",
-        "documentary",
         "art",
-        "photo"
+        "society"
       ],
       "format": "video",
       "language": "en",
@@ -945,7 +995,14 @@
             "reason": "有针对本片视觉风格、叙事与公开渠道的评价"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "film",
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-cctv-aerial-shanghai",
@@ -953,12 +1010,10 @@
       "url": "https://tv.cctv.com/2018/10/08/VIDEr8Z3GWuAcfefCoqizc5A181008.shtml",
       "publisher": "央视网",
       "categoryIds": [
-        "documentary",
-        "film",
+        "geography",
         "architecture",
         "history",
-        "photo",
-        "geography"
+        "photo"
       ],
       "format": "video",
       "language": "zh",
@@ -992,7 +1047,14 @@
             "reason": "检索摘要含上海外滩等拍摄场景，作为系列表现辅助证据，不代替观看"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "geography",
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-chopin-nocturne-op9-1",
@@ -1038,7 +1100,8 @@
             "reason": "作品调性、曲式与旋律特点"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "music"
     },
     {
       "id": "c-debussy-prelude-moonlit-terrace",
@@ -1089,7 +1152,8 @@
             "reason": "具体前奏曲的氛围与音乐发展分析"
           }
         ]
-      }
+      },
+      "primaryCategoryId": "music"
     },
     {
       "id": "c-yixi-design-studio-hexian",
@@ -1098,10 +1162,9 @@
       "publisher": "一席 / 何鲜",
       "categoryIds": [
         "business",
-        "craft",
         "art",
-        "interview",
-        "reading"
+        "craft",
+        "people"
       ],
       "format": "article",
       "language": "zh",
@@ -1127,7 +1190,12 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核资源及公开入口",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "business",
+      "legacyCategoryIds": [
+        "interview",
+        "reading"
+      ]
     },
     {
       "id": "c-yixi-shangguan-zhe",
@@ -1135,10 +1203,10 @@
       "url": "https://www.yixi.tv/h5/speech/534/",
       "publisher": "一席 / 上官喆",
       "categoryIds": [
-        "business",
         "style",
+        "business",
         "art",
-        "interview"
+        "people"
       ],
       "format": "article",
       "language": "zh",
@@ -1164,7 +1232,11 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核资源及公开入口",
         "depth": "content"
-      }
+      },
+      "primaryCategoryId": "style",
+      "legacyCategoryIds": [
+        "interview"
+      ]
     },
     {
       "id": "c-lisa-natural-makeup-video",
@@ -1207,7 +1279,8 @@
           }
         ],
         "version": "2024自然淡妆示范；按个人肤色与已有产品调整，不需特定品牌"
-      }
+      },
+      "primaryCategoryId": "makeup"
     },
     {
       "id": "c-vogue-natural-makeup-tips",
@@ -1242,7 +1315,8 @@
         "recheckReason": "复核资源及公开入口",
         "depth": "content",
         "version": "2025年自然妆技巧；按个人情况调整，非医疗护肤建议"
-      }
+      },
+      "primaryCategoryId": "makeup"
     },
     {
       "id": "c-skin-barrier-gscdc",
@@ -1250,7 +1324,7 @@
       "url": "https://mobile.gscdc.cn/html/news/peixunshipin/peixunshipin-show-10513.html",
       "publisher": "甘肃省疾病预防控制中心 / 国家卫生健康委新闻发布会",
       "categoryIds": [
-        "skincare"
+        "makeup"
       ],
       "format": "article",
       "language": "zh",
@@ -1277,7 +1351,12 @@
         "recheckReason": "复核专业证据、适用条件、时效与链接",
         "depth": "content",
         "basis": "甘肃疾控2026-04-24发布，来源国家卫生健康委新闻发布会，发言者北京大学第一医院主任医师吴艳；仅日常温和护理一般信息，持续或明显症状就医。"
-      }
+      },
+      "primaryCategoryId": "makeup",
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-skin-sun-protection-liaoning",
@@ -1285,7 +1364,7 @@
       "url": "https://wsjk.ln.gov.cn/wsjk/ztzl/qlzhxxgzbdfyyqfkgz/fkzs/2024072515471399337/index.shtml",
       "publisher": "辽宁省卫生健康委 / 中国医科大学附属第一医院",
       "categoryIds": [
-        "skincare"
+        "makeup"
       ],
       "format": "article",
       "language": "zh",
@@ -1312,7 +1391,12 @@
         "recheckReason": "复核专业证据、适用条件、时效与链接",
         "depth": "content",
         "basis": "辽宁省卫健委2024-07-25转载中国医科大学附属第一医院文章；AAD专业公众防晒说明 https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/choosing-right-sunscreen 辅助核对。一般科普，敏感或患病皮肤需专业评估。"
-      }
+      },
+      "primaryCategoryId": "makeup",
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-yixi-shang-archaeology",
@@ -1320,8 +1404,7 @@
       "url": "https://www.yixi.tv/h5/speech/480/",
       "publisher": "一席／唐际根",
       "categoryIds": [
-        "history",
-        "interview"
+        "history"
       ],
       "primaryCategoryId": "history",
       "format": "article",
@@ -1348,7 +1431,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容与版本",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "interview"
+      ]
     },
     {
       "id": "c-neal-space-scale",
@@ -1605,8 +1691,8 @@
       "publisher": "National Film Board of Canada",
       "categoryIds": [
         "film",
-        "history",
-        "sports"
+        "sports",
+        "society"
       ],
       "primaryCategoryId": "film",
       "format": "video",
@@ -1681,8 +1767,7 @@
       "publisher": "BDFM",
       "categoryIds": [
         "photo",
-        "film",
-        "interview"
+        "film"
       ],
       "primaryCategoryId": "photo",
       "format": "podcast",
@@ -1716,7 +1801,13 @@
             "reason": "实际节目时间轴含剪辑工作流和电影创作话题"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "interview"
+      ],
+      "formTags": [
+        "interview"
+      ]
     },
     {
       "id": "c-pod-donghua-ai-fashion",
@@ -1808,8 +1899,7 @@
       "publisher": "嗨咻／你好竹子",
       "categoryIds": [
         "style",
-        "art",
-        "interview"
+        "art"
       ],
       "primaryCategoryId": "style",
       "format": "podcast",
@@ -1843,7 +1933,13 @@
             "reason": "具体风格主题、设计师品牌经历、听众评论与商业合作说明"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "interview"
+      ],
+      "formTags": [
+        "interview"
+      ]
     },
     {
       "id": "c-aad-oily-skin",
@@ -1851,9 +1947,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare"
+        "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -1879,7 +1975,11 @@
         "recheckReason": "核对专业依据、时效、适用范围及入口",
         "depth": "content",
         "basis": "American Academy of Dermatology 公开专业科普；2027-01-01读取。刺激、持续症状或皮肤疾病需专业评估；产品选择按当地实际条件。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-origami-crane",
@@ -1960,10 +2060,9 @@
       "url": "https://www.gutenberg.org/ebooks/1342",
       "publisher": "Jane Austen／Project Gutenberg",
       "categoryIds": [
-        "reading",
-        "history"
+        "literature"
       ],
-      "primaryCategoryId": "reading",
+      "primaryCategoryId": "literature",
       "format": "book",
       "language": "en",
       "region": "overseas",
@@ -1991,7 +2090,10 @@
             "reason": "作者、作品及原文阅读入口"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "reading"
+      ]
     },
     {
       "id": "c-nfb-ryan",
@@ -1999,11 +2101,11 @@
       "url": "https://www.nfb.ca/film/ryan/",
       "publisher": "National Film Board of Canada／Chris Landreth",
       "categoryIds": [
-        "documentary",
+        "people",
         "film",
         "art"
       ],
-      "primaryCategoryId": "documentary",
+      "primaryCategoryId": "people",
       "format": "video",
       "language": "en",
       "region": "overseas",
@@ -2031,7 +2133,13 @@
             "reason": "具体真实采访背景、动画形式及内容提醒"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-pod-so-zhuoxiang",
@@ -2039,11 +2147,11 @@
       "url": "https://www.xiaoyuzhoufm.com/episode/6712157c0d2f24f2890db311",
       "publisher": "SO影视男女／木子",
       "categoryIds": [
-        "interview",
-        "documentary",
-        "photo"
+        "photo",
+        "film",
+        "people"
       ],
-      "primaryCategoryId": "interview",
+      "primaryCategoryId": "photo",
       "format": "podcast",
       "language": "zh",
       "region": "CN",
@@ -2075,7 +2183,14 @@
             "reason": "节目时长、具体嘉宾和纪录片创作话题"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "interview",
+        "documentary"
+      ],
+      "formTags": [
+        "interview"
+      ]
     },
     {
       "id": "c-ifixit-iphone17pro-video",
@@ -2084,8 +2199,7 @@
       "publisher": "iFixit",
       "categoryIds": [
         "tech",
-        "science",
-        "engineering"
+        "science"
       ],
       "primaryCategoryId": "tech",
       "format": "video",
@@ -2120,7 +2234,10 @@
             "reason": "直接阅读材料、均热板和维修结构分析"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-law-labor-cases-2026",
@@ -2227,7 +2344,7 @@
         "scope": "读取中文模块实际正文、学习目标、45分钟官方估计与词元示例；另核英文对应页和Transformer章节。部分内容需要机器学习基础，未运行全部练习。",
         "evidenceUrl": "https://developers.google.com/machine-learning/crash-course/llm?hl=zh-cn",
         "reviewedAt": "2027-01-01",
-        "fit": "自主兴趣探索，不强制成果或购买",
+        "fit": "适合有相关机器学习基础或愿意了解模型原理者；可按内容分段，无需完成整套课程。",
         "recheckAfter": "2027-06-30",
         "recheckReason": "按技能课程条件复核 Google 官方模块、先修要求、内容及入口。",
         "depth": "content",
@@ -2280,8 +2397,7 @@
       "publisher": "IIHS 美国公路安全保险协会",
       "categoryIds": [
         "tech",
-        "science",
-        "engineering"
+        "science"
       ],
       "primaryCategoryId": "tech",
       "format": "article",
@@ -2308,7 +2424,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核原始入口、内容及适用范围",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-ifixit-headphone-repairability-2026",
@@ -2316,8 +2435,7 @@
       "url": "https://www.ifixit.com/News/117206/were-now-scoring-wireless-headphones-for-repairability",
       "publisher": "iFixit／Carsten Frauenheim",
       "categoryIds": [
-        "tech",
-        "engineering"
+        "tech"
       ],
       "primaryCategoryId": "tech",
       "format": "article",
@@ -2344,7 +2462,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核原始入口、内容及适用范围",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-pod-fiction-industrial-design-chair",
@@ -2352,14 +2473,12 @@
       "url": "https://www.xiaoyuzhoufm.com/episode/6443665aa79cc8147027d706",
       "publisher": "纯属叙构／贝望录／陈旻",
       "categoryIds": [
-        "tech",
         "art",
+        "tech",
         "craft",
-        "business",
-        "interview",
-        "engineering"
+        "business"
       ],
-      "primaryCategoryId": "tech",
+      "primaryCategoryId": "art",
       "format": "podcast",
       "language": "zh",
       "region": "CN",
@@ -2391,7 +2510,14 @@
             "reason": "公开节目内容范围、主创、嘉宾、时长及两条涉及节目内容的评论。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "interview",
+        "engineering"
+      ],
+      "formTags": [
+        "interview"
+      ]
     },
     {
       "id": "c-woks-velvet-chicken-video",
@@ -2481,7 +2607,7 @@
       "categoryIds": [
         "geography",
         "history",
-        "engineering"
+        "tech"
       ],
       "primaryCategoryId": "geography",
       "format": "article",
@@ -2508,7 +2634,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-geo-cappadocia",
@@ -2666,7 +2795,8 @@
       "url": "https://www.gapminder.org/dollar-street",
       "publisher": "Gapminder",
       "categoryIds": [
-        "geography"
+        "geography",
+        "society"
       ],
       "primaryCategoryId": "geography",
       "format": "interactive",
@@ -2705,7 +2835,7 @@
       "publisher": "The True Size Of",
       "categoryIds": [
         "geography",
-        "science"
+        "math"
       ],
       "primaryCategoryId": "geography",
       "format": "interactive",
@@ -2781,7 +2911,7 @@
       "publisher": "如此城市 CityTells",
       "categoryIds": [
         "geography",
-        "interview"
+        "society"
       ],
       "primaryCategoryId": "geography",
       "format": "podcast",
@@ -2815,7 +2945,10 @@
             "reason": "核对小宇宙具体节目页、嘉宾主题和59分钟时长；个人观察不是普遍社会结论，未完整试听。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "interview"
+      ]
     },
     {
       "id": "c-geo-danxia-cctv",
@@ -2824,7 +2957,6 @@
       "publisher": "央视网",
       "categoryIds": [
         "geography",
-        "documentary",
         "science"
       ],
       "primaryCategoryId": "geography",
@@ -2855,7 +2987,13 @@
             "reason": "核对具体节目页中的考察地点与地貌主题；未播放，准确总时长未知，旧片不作为现行旅行信息。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-geo-iceland-pod",
@@ -2905,9 +3043,7 @@
       "url": "https://yixi.tv/h5/speech/1399/",
       "publisher": "一席／孙周兴",
       "categoryIds": [
-        "philosophy",
-        "interview",
-        "reading"
+        "philosophy"
       ],
       "primaryCategoryId": "philosophy",
       "format": "video",
@@ -2930,7 +3066,11 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "interview",
+        "reading"
+      ]
     },
     {
       "id": "c-phil-yixi-highschool",
@@ -2938,8 +3078,7 @@
       "url": "https://www.yixi.tv/h5/speech/1404/",
       "publisher": "一席／徐甲彬",
       "categoryIds": [
-        "philosophy",
-        "interview"
+        "philosophy"
       ],
       "primaryCategoryId": "philosophy",
       "format": "video",
@@ -2962,7 +3101,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "interview"
+      ]
     },
     {
       "id": "c-phil-yixi-kindness",
@@ -2970,8 +3112,7 @@
       "url": "https://www.yixi.tv/h5/speech/1387/",
       "publisher": "一席／程乐松",
       "categoryIds": [
-        "philosophy",
-        "interview"
+        "philosophy"
       ],
       "primaryCategoryId": "philosophy",
       "format": "video",
@@ -2994,7 +3135,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "interview"
+      ]
     },
     {
       "id": "c-phil-stoicism",
@@ -3002,8 +3146,7 @@
       "url": "https://iep.utm.edu/stoicism/",
       "publisher": "Internet Encyclopedia of Philosophy",
       "categoryIds": [
-        "philosophy",
-        "reading"
+        "philosophy"
       ],
       "primaryCategoryId": "philosophy",
       "format": "article",
@@ -3022,11 +3165,14 @@
         "scope": "核对百科正文中伦理、逻辑、自然哲学及无差别物概念；长篇文章可分段阅读。",
         "evidenceUrl": "https://iep.utm.edu/stoicism/",
         "reviewedAt": "2027-01-01",
-        "fit": "自主兴趣探索；不要求成果或消费",
+        "fit": "深度参考阅读；可直接选择伦理学小节，理解德性和外在得失的关系，不要求通读。",
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "reading"
+      ]
     },
     {
       "id": "c-phil-confucius",
@@ -3036,7 +3182,7 @@
       "categoryIds": [
         "philosophy",
         "history",
-        "reading"
+        "politics"
       ],
       "primaryCategoryId": "philosophy",
       "format": "article",
@@ -3055,11 +3201,14 @@
         "scope": "核对具体条目关于思想文本、礼仪及政治伦理的讨论；并非把现代价值判断强加给古代思想。",
         "evidenceUrl": "https://plato.stanford.edu/entries/confucius/",
         "reviewedAt": "2027-01-01",
-        "fit": "自主兴趣探索；不要求成果或消费",
+        "fit": "深度哲学百科；先选礼、德性或社会政治思想的一节，不要求通读。",
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "reading"
+      ]
     },
     {
       "id": "c-phil-sandel-justice-1",
@@ -3176,7 +3325,7 @@
       "publisher": "1000-Word Philosophy",
       "categoryIds": [
         "philosophy",
-        "reading"
+        "math"
       ],
       "primaryCategoryId": "philosophy",
       "format": "article",
@@ -3203,7 +3352,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "reading"
+      ]
     },
     {
       "id": "c-phil-pod-socrates",
@@ -3253,11 +3405,10 @@
       "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
       "publisher": "ASML",
       "categoryIds": [
-        "engineering",
         "tech",
         "science"
       ],
-      "primaryCategoryId": "engineering",
+      "primaryCategoryId": "tech",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -3282,7 +3433,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-eng-bridges-move",
@@ -3290,11 +3444,11 @@
       "url": "https://practical.engineering/blog/2018/8/1/why-do-bridges-move",
       "publisher": "Practical Engineering／Grady Hillhouse",
       "categoryIds": [
-        "engineering",
+        "tech",
         "science",
         "architecture"
       ],
-      "primaryCategoryId": "engineering",
+      "primaryCategoryId": "tech",
       "format": "video",
       "language": "en",
       "region": "overseas",
@@ -3315,7 +3469,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-eng-water-towers",
@@ -3323,10 +3480,10 @@
       "url": "https://practical.engineering/blog/2019/3/9/how-water-towers-work",
       "publisher": "Practical Engineering／Grady Hillhouse",
       "categoryIds": [
-        "engineering",
+        "tech",
         "science"
       ],
-      "primaryCategoryId": "engineering",
+      "primaryCategoryId": "tech",
       "format": "video",
       "language": "en",
       "region": "overseas",
@@ -3347,7 +3504,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-eng-float-glass",
@@ -3355,9 +3515,9 @@
       "url": "https://thekidshouldseethis.com/post/how-is-glass-made",
       "publisher": "Maddie Moate／The Kid Should See This",
       "categoryIds": [
-        "engineering"
+        "tech"
       ],
-      "primaryCategoryId": "engineering",
+      "primaryCategoryId": "tech",
       "format": "video",
       "language": "en",
       "region": "overseas",
@@ -3385,7 +3545,10 @@
             "reason": "核对具体视频介绍中熔炉、液态金属浮法及切割步骤；未播放，不作为高温工艺操作教程。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-eng-pencil-factory",
@@ -3393,10 +3556,10 @@
       "url": "https://thekidshouldseethis.com/post/mass-producing-pencils-at-the-hokusei-pencil-company",
       "publisher": "Process X／The Kid Should See This",
       "categoryIds": [
-        "engineering",
+        "tech",
         "craft"
       ],
-      "primaryCategoryId": "engineering",
+      "primaryCategoryId": "tech",
       "format": "video",
       "language": "en",
       "region": "overseas",
@@ -3424,7 +3587,10 @@
             "reason": "核对具体视频介绍的北星铅笔工厂及加工流程；未播放。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-eng-glass-pitcher",
@@ -3432,11 +3598,11 @@
       "url": "https://thekidshouldseethis.com/post/hand-blown-glass-pitcher-video-mexico",
       "publisher": "The Kid Should See This",
       "categoryIds": [
-        "engineering",
+        "tech",
         "craft",
         "art"
       ],
-      "primaryCategoryId": "engineering",
+      "primaryCategoryId": "tech",
       "format": "video",
       "language": "en",
       "region": "overseas",
@@ -3464,7 +3630,10 @@
             "reason": "核对具体作品介绍及玻璃吹制过程说明；未播放，高温作业不建议自行模仿。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-eng-console-repair",
@@ -3472,10 +3641,9 @@
       "url": "https://www.ifixit.com/repairability/handheld-game-console-repairability-scores",
       "publisher": "iFixit",
       "categoryIds": [
-        "engineering",
         "tech"
       ],
-      "primaryCategoryId": "engineering",
+      "primaryCategoryId": "tech",
       "format": "collection",
       "language": "en",
       "region": "overseas",
@@ -3496,7 +3664,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容及适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-sport-curling",
@@ -3574,8 +3745,7 @@
       "url": "https://www.xiaoyuzhoufm.com/episode/696c9e6def1cf272a7059082",
       "publisher": "正面连接",
       "categoryIds": [
-        "sports",
-        "interview"
+        "sports"
       ],
       "primaryCategoryId": "sports",
       "format": "podcast",
@@ -3609,7 +3779,10 @@
             "reason": "核对具体节目简介、时间轴和90分钟时长；嘉宾经验不代替运动安全指导，未试听全文。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "interview"
+      ]
     },
     {
       "id": "c-sport-tennis-pod",
@@ -3745,8 +3918,7 @@
       "url": "https://www.nfb.ca/film/what-are-you-running-for/",
       "publisher": "National Film Board of Canada",
       "categoryIds": [
-        "sports",
-        "documentary"
+        "sports"
       ],
       "primaryCategoryId": "sports",
       "format": "video",
@@ -3776,7 +3948,13 @@
             "reason": "核对具体影片原页关于67公里接力及影像表现方式的介绍；未播放，地区及片长未知。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-sport-judoka-nfb",
@@ -3785,7 +3963,7 @@
       "publisher": "National Film Board of Canada",
       "categoryIds": [
         "sports",
-        "documentary"
+        "people"
       ],
       "primaryCategoryId": "sports",
       "format": "video",
@@ -3815,7 +3993,13 @@
             "reason": "核对具体影片原页的运动员和日本训练经历介绍；未观看，非实操指导。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-sport-ice-breakers",
@@ -3824,8 +4008,9 @@
       "publisher": "National Film Board of Canada",
       "categoryIds": [
         "sports",
-        "documentary",
-        "history"
+        "history",
+        "society",
+        "people"
       ],
       "primaryCategoryId": "sports",
       "format": "video",
@@ -3855,7 +4040,13 @@
             "reason": "核对具体纪录片简介所述人物及历史主题；未观看，不假定当地免费观看。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-sport-going-distance",
@@ -3864,7 +4055,7 @@
       "publisher": "National Film Board of Canada",
       "categoryIds": [
         "sports",
-        "documentary",
+        "people",
         "film"
       ],
       "primaryCategoryId": "sports",
@@ -3904,7 +4095,13 @@
             "reason": "历史赛事背景、片长及运动员主题"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-game-evolution-trust",
@@ -3913,7 +4110,8 @@
       "publisher": "Nicky Case",
       "categoryIds": [
         "games",
-        "psychology"
+        "psychology",
+        "math"
       ],
       "primaryCategoryId": "games",
       "format": "interactive",
@@ -3957,7 +4155,8 @@
       "publisher": "Vi Hart／Nicky Case",
       "categoryIds": [
         "games",
-        "psychology"
+        "society",
+        "math"
       ],
       "primaryCategoryId": "games",
       "format": "interactive",
@@ -3989,7 +4188,8 @@
       "publisher": "Nicky Case",
       "categoryIds": [
         "games",
-        "psychology"
+        "psychology",
+        "society"
       ],
       "primaryCategoryId": "games",
       "format": "interactive",
@@ -4322,7 +4522,7 @@
       "sessionMode": "segment",
       "description": "观察新手眼妆的分步骤示范，选择适合自己的眼部色彩与手法。",
       "resourceId": null,
-      "status": "active",
+      "status": "pending_review",
       "review": "verified",
       "quality": {
         "profile": "skill",
@@ -4342,7 +4542,8 @@
           }
         ],
         "version": "按视频中的实际工具与个人眼部情况调整；不以外貌焦虑为目标。"
-      }
+      },
+      "reviewReason": "原证据主要为标题、作者及系列介绍，未见足以判断实际示范质量的样本；本次直接读取受限，暂不进入推荐，保留原ID和已有审核历史。不是断言链接永久失效。"
     },
     {
       "id": "c-makeup-bili-basic-series",
@@ -4481,17 +4682,17 @@
         "estimated": true
       },
       "sessionMode": "segment",
-      "description": "从司法解释认识消费者预付费用与经营者提供服务的法律关系。",
+      "description": "先读最高法发布会对预付消费制度的背景与说明，再选读感兴趣的条文。理解健身、美容、培训充值为什么容易发生纠纷；不要求通读司法解释。",
       "resourceId": null,
       "status": "active",
       "review": "verified",
       "quality": {
         "profile": "professional",
         "reason": "从司法解释认识消费者预付费用与经营者提供服务的法律关系。",
-        "scope": "核对最高法公布的解释文本及第一条关于多次或持续提供商品服务的适用范围。",
+        "scope": "核对最高法公布的解释文本及第一条关于多次或持续提供商品服务的适用范围。 本轮重新核对发布会说明及2025-03-14同日公开典型案例（https://www.court.gov.cn/zixun/xiangqing/459331.html）；具体法律结论须按实际事实核对。",
         "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/459321.html",
         "reviewedAt": "2027-01-01",
-        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "fit": "中国大陆法律制度探索；可先读发布会说明，典型案例另见同日发布资料；不是个案意见。",
         "recheckAfter": "2027-06-30",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
@@ -4686,9 +4887,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare"
+        "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -4714,7 +4915,11 @@
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
         "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-skin-aad-brush-cleaning",
@@ -4722,10 +4927,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/clean-your-makeup-brushes",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare",
         "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -4751,7 +4955,11 @@
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
         "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-skin-aad-remove-makeup",
@@ -4759,10 +4967,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/how-to-remove-makeup",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare",
         "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -4788,7 +4995,11 @@
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
         "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-skin-aad-product-testing",
@@ -4796,9 +5007,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare"
+        "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -4824,7 +5035,11 @@
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
         "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-skin-aad-exfoliation",
@@ -4832,9 +5047,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare"
+        "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -4860,7 +5075,11 @@
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
         "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-skin-aad-retinoids",
@@ -4868,9 +5087,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare"
+        "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -4896,7 +5115,11 @@
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
         "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-skin-aad-lips",
@@ -4904,9 +5127,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare"
+        "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -4932,7 +5155,11 @@
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
         "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-skin-aad-makeup-expiry",
@@ -4940,10 +5167,9 @@
       "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen?pp=1",
       "publisher": "American Academy of Dermatology",
       "categoryIds": [
-        "skincare",
         "makeup"
       ],
-      "primaryCategoryId": "skincare",
+      "primaryCategoryId": "makeup",
       "format": "article",
       "language": "en",
       "region": "overseas",
@@ -4969,7 +5195,11 @@
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
         "basis": "美国皮肤科学会皮肤科医生公众科普；2027-01-01核对原文。一般皮肤护理信息，非个体诊疗；持续症状或特殊情况咨询专业医生。"
-      }
+      },
+      "legacyCategoryIds": [
+        "skincare"
+      ],
+      "professionalRequired": true
     },
     {
       "id": "c-psych-memory-perception",
@@ -5001,7 +5231,7 @@
         "scope": "核对研究机构介绍的记忆与感知问题及颅内刺激研究方法；不将研究结果用于个人诊断。",
         "evidenceUrl": "https://psych.cas.cn/news/kyjz/202508/t20250820_7907681.html",
         "reviewedAt": "2027-01-01",
-        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "fit": "有挑战的认知神经科学研究报道；先读研究问题和现象，实验与样本限制不可忽略。",
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content"
@@ -5073,7 +5303,7 @@
         "scope": "核对研究机构正文的任务难度、走神及相位同步指标；不把研究应用为自我诊断。",
         "evidenceUrl": "https://www.psych.cas.cn/news/kyjz/202506/t20250617_7870890.html",
         "reviewedAt": "2027-01-01",
-        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "fit": "由日常走神现象进入；后半研究方法较深入，可按兴趣读，不要求理解所有神经指标。",
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content"
@@ -5104,7 +5334,7 @@
         "scope": "核对中文模块中的嵌入向量介绍及食物推荐例子，可按章节选读。",
         "evidenceUrl": "https://developers.google.com/machine-learning/crash-course/embeddings?hl=zh-cn",
         "reviewedAt": "2027-01-01",
-        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "fit": "从食物推荐例子进入向量表示；可进一步读公式及模型内容，不要求完成练习。",
         "recheckAfter": "2027-06-30",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
@@ -5136,7 +5366,7 @@
         "scope": "核对中文具体课程页及代码示例；未运行代码，软件环境及模型版本可能变化。",
         "evidenceUrl": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/3",
         "reviewedAt": "2027-01-01",
-        "fit": "自主兴趣探索；不要求购买或完成学习任务",
+        "fit": "有编程/机器学习基础时更易深入；可先看文本任务示例，运行代码自愿。",
         "recheckAfter": "2027-06-30",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content",
@@ -5845,7 +6075,6 @@
       "publisher": "National Film Board of Canada",
       "categoryIds": [
         "film",
-        "documentary",
         "art"
       ],
       "primaryCategoryId": "film",
@@ -5876,7 +6105,13 @@
             "reason": "核对具体影片原页关于Norman McLaren、针幕设备及演示的介绍；未观看，不假定免费。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "documentary"
+      ],
+      "formTags": [
+        "documentary"
+      ]
     },
     {
       "id": "c-arch-shanghai-jiaotong-library",
@@ -5885,7 +6120,7 @@
       "publisher": "ArchDaily / 奥默默工作室",
       "categoryIds": [
         "architecture",
-        "engineering"
+        "tech"
       ],
       "primaryCategoryId": "architecture",
       "format": "article",
@@ -5912,7 +6147,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-business-pod-pmf-growth",
@@ -5958,8 +6196,7 @@
       "url": "https://www.xiaoyuzhoufm.com/episode/673df83d8d1233fb0dbf1eff",
       "publisher": "商业就是这样",
       "categoryIds": [
-        "business",
-        "interview"
+        "business"
       ],
       "primaryCategoryId": "business",
       "format": "podcast",
@@ -5993,7 +6230,13 @@
             "reason": "核对2024年节目页的嘉宾、约93分钟时长与商业化讨论主题；为当时观点，未试听。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "interview"
+      ],
+      "formTags": [
+        "interview"
+      ]
     },
     {
       "id": "c-tech-ifixit-laptop-scores",
@@ -6001,8 +6244,7 @@
       "url": "https://www.ifixit.com/repairability/laptop-repairability-scores",
       "publisher": "iFixit",
       "categoryIds": [
-        "tech",
-        "engineering"
+        "tech"
       ],
       "primaryCategoryId": "tech",
       "format": "collection",
@@ -6025,7 +6267,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-tech-ifixit-iphone18-camera",
@@ -6033,8 +6278,7 @@
       "url": "https://www.ifixit.com/News/119329/inside-the-tiny-unfixable-eye-iphone-18-pro-and-pro-max-teardown",
       "publisher": "iFixit",
       "categoryIds": [
-        "tech",
-        "engineering"
+        "tech"
       ],
       "primaryCategoryId": "tech",
       "format": "article",
@@ -6061,7 +6305,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-tech-imi-regenerative-braking",
@@ -6070,7 +6317,6 @@
       "publisher": "Institute of the Motor Industry / Tom Denton",
       "categoryIds": [
         "tech",
-        "engineering",
         "science"
       ],
       "primaryCategoryId": "tech",
@@ -6098,7 +6344,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "engineering"
+      ]
     },
     {
       "id": "c-reading-alice",
@@ -6106,9 +6355,9 @@
       "url": "https://www.gutenberg.org/ebooks/11",
       "publisher": "Lewis Carroll / Project Gutenberg",
       "categoryIds": [
-        "reading"
+        "literature"
       ],
-      "primaryCategoryId": "reading",
+      "primaryCategoryId": "literature",
       "format": "book",
       "language": "en",
       "region": "overseas",
@@ -6136,7 +6385,10 @@
             "reason": "核对具体作品、作者、在线阅读及电子书入口；未通读全部版本，地区版权及设备访问条件以当地为准。"
           }
         ]
-      }
+      },
+      "legacyCategoryIds": [
+        "reading"
+      ]
     },
     {
       "id": "c-reading-taohua",
@@ -6144,10 +6396,10 @@
       "url": "https://zh.wikisource.org/wiki/%E6%A1%83%E8%8A%B1%E6%BA%90%E8%A8%98",
       "publisher": "陶渊明 / 维基文库",
       "categoryIds": [
-        "reading",
+        "literature",
         "history"
       ],
-      "primaryCategoryId": "reading",
+      "primaryCategoryId": "literature",
       "format": "article",
       "language": "zh",
       "region": "CN",
@@ -6172,7 +6424,10 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核实际入口、内容与适用条件",
         "depth": "content"
-      }
+      },
+      "legacyCategoryIds": [
+        "reading"
+      ]
     }
   ]
 }

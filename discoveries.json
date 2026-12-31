@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "release": "1.2.1",
-  "updatedAt": "2026-12-31",
+  "release": "1.2.2",
+  "updatedAt": "2027-01-01",
   "description": "未知兴趣主题；ready=false 是待补充的主题，不参与默认直达盲盒。",
   "items": [
     {
@@ -286,12 +286,15 @@
       "categoryIds": [
         "craft"
       ],
-      "contentIds": [],
+      "contentIds": [
+        "c-craft-paper-cutting",
+        "c-craft-space-tie-dye"
+      ],
       "resourceIds": [
         "r-ich"
       ],
       "status": "active",
-      "ready": false
+      "ready": true
     },
     {
       "id": "d-ornaments",

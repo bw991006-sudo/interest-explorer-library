@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.4.1",
+  "release": "1.5.0",
   "updatedAt": "2027-01-01",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -957,7 +957,8 @@
         "film",
         "architecture",
         "history",
-        "photo"
+        "photo",
+        "geography"
       ],
       "format": "video",
       "language": "zh",
@@ -1604,7 +1605,8 @@
       "publisher": "National Film Board of Canada",
       "categoryIds": [
         "film",
-        "history"
+        "history",
+        "sports"
       ],
       "primaryCategoryId": "film",
       "format": "video",
@@ -2082,7 +2084,8 @@
       "publisher": "iFixit",
       "categoryIds": [
         "tech",
-        "science"
+        "science",
+        "engineering"
       ],
       "primaryCategoryId": "tech",
       "format": "video",
@@ -2276,7 +2279,8 @@
       "publisher": "IIHS 美国公路安全保险协会",
       "categoryIds": [
         "tech",
-        "science"
+        "science",
+        "engineering"
       ],
       "primaryCategoryId": "tech",
       "format": "article",
@@ -2311,7 +2315,8 @@
       "url": "https://www.ifixit.com/News/117206/were-now-scoring-wireless-headphones-for-repairability",
       "publisher": "iFixit／Carsten Frauenheim",
       "categoryIds": [
-        "tech"
+        "tech",
+        "engineering"
       ],
       "primaryCategoryId": "tech",
       "format": "article",
@@ -2350,7 +2355,8 @@
         "art",
         "craft",
         "business",
-        "interview"
+        "interview",
+        "engineering"
       ],
       "primaryCategoryId": "tech",
       "format": "podcast",
@@ -2464,6 +2470,1994 @@
         "recheckReason": "复核材料、工具、访问及适用条件",
         "depth": "content",
         "version": "2025年图文食谱；普通平底锅或蛋卷锅，食材及火候按实际调整。"
+      }
+    },
+    {
+      "id": "c-geo-hani-terraces",
+      "title": "红河哈尼梯田：森林、水系与稻田共同形成的景观",
+      "url": "https://whc.unesco.org/en/list/1111/",
+      "publisher": "UNESCO",
+      "categoryIds": [
+        "geography",
+        "history",
+        "engineering"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "读世界遗产档案，观察森林、村落、梯田和灌溉水网怎样连接起来。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "读世界遗产档案，观察森林、村落、梯田和灌溉水网怎样连接起来。",
+        "scope": "核对UNESCO正文所述水源分配、山地村落和稻作系统；不是旅游预约或当前出行攻略。",
+        "evidenceUrl": "https://whc.unesco.org/en/list/1111/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-geo-cappadocia",
+      "title": "卡帕多奇亚：火山岩中的洞穴城市",
+      "url": "https://whc.unesco.org/en/list/357/",
+      "publisher": "UNESCO",
+      "categoryIds": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "认识侵蚀地貌、岩凿建筑、地下聚落与拜占庭文化的联系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "认识侵蚀地貌、岩凿建筑、地下聚落与拜占庭文化的联系。",
+        "scope": "核对英文遗产说明中的地质景观、岩凿圣所及地下居民点；不依赖未核准的自动译文。",
+        "evidenceUrl": "https://whc.unesco.org/en/list/357/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-geo-venice",
+      "title": "威尼斯及其潟湖：海上的城市如何形成",
+      "url": "https://whc.unesco.org/en/list/394/",
+      "publisher": "UNESCO",
+      "categoryIds": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从潟湖、岛屿、贸易和建筑理解威尼斯独特的城市空间。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从潟湖、岛屿、贸易和建筑理解威尼斯独特的城市空间。",
+        "scope": "核对世界遗产正文中的岛屿聚落、海洋文明及城市建筑关系。",
+        "evidenceUrl": "https://whc.unesco.org/en/list/394/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-geo-kyoto",
+      "title": "古京都的历史遗迹：寺院、木构与庭园",
+      "url": "https://whc.unesco.org/en/list/688/",
+      "publisher": "UNESCO",
+      "categoryIds": [
+        "geography",
+        "architecture",
+        "history",
+        "art"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "探索日本古都的城市文化、木结构建筑与园林传统。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "探索日本古都的城市文化、木结构建筑与园林传统。",
+        "scope": "核对UNESCO对京都历史、建筑与庭园的具体遗产说明；不据此推断今天开放时间。",
+        "evidenceUrl": "https://whc.unesco.org/en/list/688/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-geo-times-square",
+      "title": "EarthCam｜在纽约时代广场观察城市日常",
+      "url": "https://www.earthcam.com/usa/newyork/timessquare/",
+      "publisher": "EarthCam",
+      "categoryIds": [
+        "geography"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "通过公开城市摄像机观察不同时段的行人与街景。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "通过公开城市摄像机观察不同时段的行人与街景。",
+        "scope": "核对具体时代广场页面、街景相机与预览信息；实时流可能受网络、时段和设备限制，未实测播放。",
+        "evidenceUrl": "https://www.earthcam.com/usa/newyork/timessquare/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.earthcam.com/usa/newyork/timessquare/",
+            "reason": "核对具体时代广场页面、街景相机与预览信息；实时流可能受网络、时段和设备限制，未实测播放。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-geo-dollar-street",
+      "title": "Dollar Street｜不同国家家庭的日常生活",
+      "url": "https://www.gapminder.org/dollar-street",
+      "publisher": "Gapminder",
+      "categoryIds": [
+        "geography"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "按国家和收入查看家庭日用品照片，比较生活方式的相似和差异。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "按国家和收入查看家庭日用品照片，比较生活方式的相似和差异。",
+        "scope": "核对具体项目的家庭照片、收入筛选及比较说明；样本并非国家人口的代表性调查，未实测交互。",
+        "evidenceUrl": "https://www.gapminder.org/dollar-street",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.gapminder.org/dollar-street",
+            "reason": "核对具体项目的家庭照片、收入筛选及比较说明；样本并非国家人口的代表性调查，未实测交互。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-geo-true-size",
+      "title": "The True Size Of｜拖动地图比较国家真实大小",
+      "url": "https://thetruesize.com/",
+      "publisher": "The True Size Of",
+      "categoryIds": [
+        "geography",
+        "science"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "改变国家在地图上的位置，理解墨卡托投影为什么会夸大高纬地区面积。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "改变国家在地图上的位置，理解墨卡托投影为什么会夸大高纬地区面积。",
+        "scope": "核对该交互项目的拖动、比较和投影说明；未实测手机操作。",
+        "evidenceUrl": "https://thetruesize.com/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://thetruesize.com/",
+            "reason": "核对该交互项目的拖动、比较和投影说明；未实测手机操作。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-geo-machu-picchu",
+      "title": "Smarthistory｜走进马丘比丘的城市空间",
+      "url": "https://artsandculture.google.com/story/vAURmhrr6y8TIg?hl=en",
+      "publisher": "Smarthistory / Google Arts & Culture",
+      "categoryIds": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "collection",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "借图文导览认识安第斯山中的古城布局、住宅和工坊。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "借图文导览认识安第斯山中的古城布局、住宅和工坊。",
+        "scope": "核对具体在线图文故事中的遗址布局及建筑功能；未实测移动端图片加载。",
+        "evidenceUrl": "https://artsandculture.google.com/story/vAURmhrr6y8TIg?hl=en",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-geo-japan-islands-pod",
+      "title": "如此城市｜在日本离岛重新理解地方生活",
+      "url": "https://www.xiaoyuzhoufm.com/episode/66f623702adfe48b83c84fb0",
+      "publisher": "如此城市 CityTells",
+      "categoryIds": [
+        "geography",
+        "interview"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 59,
+        "max": 59,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "description": "听嘉宾讲述日本不同离岛的访问经历、社区与生活方式。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "听嘉宾讲述日本不同离岛的访问经历、社区与生活方式。",
+        "scope": "核对小宇宙具体节目页、嘉宾主题和59分钟时长；个人观察不是普遍社会结论，未完整试听。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/66f623702adfe48b83c84fb0",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/66f623702adfe48b83c84fb0",
+            "reason": "核对小宇宙具体节目页、嘉宾主题和59分钟时长；个人观察不是普遍社会结论，未完整试听。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-geo-danxia-cctv",
+      "title": "央视纪录片｜碧水丹山",
+      "url": "https://tv.cctv.com/2012/01/29/VIDE1355509526962380.shtml",
+      "publisher": "央视网",
+      "categoryIds": [
+        "geography",
+        "documentary",
+        "science"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "跟随地质调查认识赤水、泰宁的丹霞景观及形成背景。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "跟随地质调查认识赤水、泰宁的丹霞景观及形成背景。",
+        "scope": "核对具体节目页中的考察地点与地貌主题；未播放，准确总时长未知，旧片不作为现行旅行信息。",
+        "evidenceUrl": "https://tv.cctv.com/2012/01/29/VIDE1355509526962380.shtml",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://tv.cctv.com/2012/01/29/VIDE1355509526962380.shtml",
+            "reason": "核对具体节目页中的考察地点与地貌主题；未播放，准确总时长未知，旧片不作为现行旅行信息。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-geo-iceland-pod",
+      "title": "泡泡星球｜冰岛环岛旅行的地理与生活观察",
+      "url": "https://www.xiaoyuzhoufm.com/episode/67a6d5a7d74435e4a3ccfb3b",
+      "publisher": "泡泡星球",
+      "categoryIds": [
+        "geography"
+      ],
+      "primaryCategoryId": "geography",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 71,
+        "max": 71,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "description": "通过旅行叙事接触冰川、环岛路线及当地风景与生活体验。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "通过旅行叙事接触冰川、环岛路线及当地风景与生活体验。",
+        "scope": "核对具体节目页和71分钟时间轴；为个人旅行经验，非实时交通、安全或天气建议，未试听全文。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/67a6d5a7d74435e4a3ccfb3b",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/67a6d5a7d74435e4a3ccfb3b",
+            "reason": "核对具体节目页和71分钟时间轴；为个人旅行经验，非实时交通、安全或天气建议，未试听全文。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-phil-yixi-happiness",
+      "title": "孙周兴｜快乐的哲学",
+      "url": "https://yixi.tv/h5/speech/1399/",
+      "publisher": "一席／孙周兴",
+      "categoryIds": [
+        "philosophy",
+        "interview",
+        "reading"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "理解技术时代的生活变化与哲学家对快乐的追问。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "理解技术时代的生活变化与哲学家对快乐的追问。",
+        "scope": "读取具体演讲页可读讲稿中关于技术与快乐的论述；哲学观点不视为已证实的普遍事实，未观看完整视频。",
+        "evidenceUrl": "https://yixi.tv/h5/speech/1399/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-phil-yixi-highschool",
+      "title": "徐甲彬｜我在高中教哲学",
+      "url": "https://www.yixi.tv/h5/speech/1404/",
+      "publisher": "一席／徐甲彬",
+      "categoryIds": [
+        "philosophy",
+        "interview"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "通过海顿与牡蛎的思想实验接触哲学课堂，想一想什么样的生活值得过。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "通过海顿与牡蛎的思想实验接触哲学课堂，想一想什么样的生活值得过。",
+        "scope": "核对演讲页可读内容及具体思想实验；未播放完整视频。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/1404/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-phil-yixi-kindness",
+      "title": "程乐松｜善待自己是一剂药方（不保证有效）",
+      "url": "https://www.yixi.tv/h5/speech/1387/",
+      "publisher": "一席／程乐松",
+      "categoryIds": [
+        "philosophy",
+        "interview"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "从道家思想观察对快乐、痛苦与平静的不同理解。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从道家思想观察对快乐、痛苦与平静的不同理解。",
+        "scope": "核对可读演讲内容中对追求快乐及安顿自身的讨论；是哲学观点，不作医疗或心理治疗建议；未播放。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/1387/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-phil-stoicism",
+      "title": "斯多葛哲学：德性、外在得失与生活选择",
+      "url": "https://iep.utm.edu/stoicism/",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "categoryIds": [
+        "philosophy",
+        "reading"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "从伦理学部分理解斯多葛学派为何区分德性与外在得失，并认识其更完整的思想系统。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从伦理学部分理解斯多葛学派为何区分德性与外在得失，并认识其更完整的思想系统。",
+        "scope": "核对百科正文中伦理、逻辑、自然哲学及无差别物概念；长篇文章可分段阅读。",
+        "evidenceUrl": "https://iep.utm.edu/stoicism/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-phil-confucius",
+      "title": "斯坦福哲学百科｜孔子思想",
+      "url": "https://plato.stanford.edu/entries/confucius/",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "categoryIds": [
+        "philosophy",
+        "history",
+        "reading"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "阅读礼、德性、家庭与政治的联系，并比较不同诠释。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "阅读礼、德性、家庭与政治的联系，并比较不同诠释。",
+        "scope": "核对具体条目关于思想文本、礼仪及政治伦理的讨论；并非把现代价值判断强加给古代思想。",
+        "evidenceUrl": "https://plato.stanford.edu/entries/confucius/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-phil-sandel-justice-1",
+      "title": "哈佛公开课《公正》第一讲：道德两难",
+      "url": "https://justiceharvard.org/themoralsideofmurder/",
+      "publisher": "Harvard Justice／Michael Sandel",
+      "categoryIds": [
+        "philosophy"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "借电车难题等道德情境比较结果、责任与原则的不同判断方法。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "借电车难题等道德情境比较结果、责任与原则的不同判断方法。",
+        "scope": "核对具体课程讲次页面及案例阅读材料；未完整观看，不把哲学讨论当作中国法律意见。",
+        "evidenceUrl": "https://justiceharvard.org/themoralsideofmurder/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://justiceharvard.org/themoralsideofmurder/",
+            "reason": "核对具体课程讲次页面及案例阅读材料；未完整观看，不把哲学讨论当作中国法律意见。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-phil-theseus",
+      "title": "忒修斯之船：所有零件换掉后还是原来的吗？",
+      "url": "https://1000wordphilosophy.com/2026/10/06/ship-of-theseus/",
+      "publisher": "1000-Word Philosophy",
+      "categoryIds": [
+        "philosophy"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "借更换船板的思想实验理解身份同一性与变化。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "借更换船板的思想实验理解身份同一性与变化。",
+        "scope": "核对文章中换板情境和身份问题的具体论述；英文篇幅约千词，时间为估算。",
+        "evidenceUrl": "https://1000wordphilosophy.com/2026/10/06/ship-of-theseus/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-phil-manipulation",
+      "title": "操控、自由选择与道德责任",
+      "url": "https://1000wordphilosophy.com/2019/02/05/manipulation-and-moral-responsibility/",
+      "publisher": "1000-Word Philosophy",
+      "categoryIds": [
+        "philosophy"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "读自由意志与责任的争论，观察选择受到操控时责任如何判断。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "读自由意志与责任的争论，观察选择受到操控时责任如何判断。",
+        "scope": "核对正文中兼容论、理由响应及操控情境的论证；非对具体个人进行心理判断。",
+        "evidenceUrl": "https://1000wordphilosophy.com/2019/02/05/manipulation-and-moral-responsibility/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-phil-reading-arguments",
+      "title": "如何阅读哲学：理解观点、论证与反对意见",
+      "url": "https://1000wordphilosophy.com/teaching/reading/",
+      "publisher": "1000-Word Philosophy",
+      "categoryIds": [
+        "philosophy",
+        "reading"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 8,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "学习区分作者主张与支持理由，并尝试善意理解反方论证。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "学习区分作者主张与支持理由，并尝试善意理解反方论证。",
+        "scope": "核对具体阅读指南的论证辨识和阅读方法；不要求完成作业。",
+        "evidenceUrl": "https://1000wordphilosophy.com/teaching/reading/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-phil-pod-socrates",
+      "title": "无用酒馆｜从苏格拉底开始的哲学闲谈",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6a305bf54233e62bc54a74da",
+      "publisher": "无用酒馆",
+      "categoryIds": [
+        "philosophy"
+      ],
+      "primaryCategoryId": "philosophy",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 73,
+        "max": 73,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "description": "听普通爱好者讨论苏格拉底式追问及自身理解，作为进入哲学的轻松入口。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "听普通爱好者讨论苏格拉底式追问及自身理解，作为进入哲学的轻松入口。",
+        "scope": "核对具体节目简介、时间轴及73分钟时长；节目属于个人理解和讨论，不作为严谨古希腊史教材，未试听全文。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/6a305bf54233e62bc54a74da",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6a305bf54233e62bc54a74da",
+            "reason": "核对具体节目简介、时间轴及73分钟时长；节目属于个人理解和讨论，不作为严谨古希腊史教材，未试听全文。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-eng-asml-chips",
+      "title": "ASML｜一块微芯片是如何制造出来的",
+      "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+      "publisher": "ASML",
+      "categoryIds": [
+        "engineering",
+        "tech",
+        "science"
+      ],
+      "primaryCategoryId": "engineering",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "沿着晶圆加工、光刻、分层与检查理解芯片制造的基本流程。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "沿着晶圆加工、光刻、分层与检查理解芯片制造的基本流程。",
+        "scope": "核对企业技术说明的具体制造步骤；为企业原始技术科普，不作为独立商业评价。",
+        "evidenceUrl": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-eng-bridges-move",
+      "title": "Practical Engineering｜桥梁为什么需要移动？",
+      "url": "https://practical.engineering/blog/2018/8/1/why-do-bridges-move",
+      "publisher": "Practical Engineering／Grady Hillhouse",
+      "categoryIds": [
+        "engineering",
+        "science",
+        "architecture"
+      ],
+      "primaryCategoryId": "engineering",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "观察热胀冷缩实验与桥梁伸缩缝的设计作用。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "观察热胀冷缩实验与桥梁伸缩缝的设计作用。",
+        "scope": "核对具体节目页的可读讲稿与模型说明；未观看视频，非实际工程施工指导。",
+        "evidenceUrl": "https://practical.engineering/blog/2018/8/1/why-do-bridges-move",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-eng-water-towers",
+      "title": "Practical Engineering｜水塔如何工作",
+      "url": "https://practical.engineering/blog/2019/3/9/how-water-towers-work",
+      "publisher": "Practical Engineering／Grady Hillhouse",
+      "categoryIds": [
+        "engineering",
+        "science"
+      ],
+      "primaryCategoryId": "engineering",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "理解城市用水需求变化、储水高度、压力与泵的配合。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "理解城市用水需求变化、储水高度、压力与泵的配合。",
+        "scope": "核对具体节目页讲稿中供水压力与储水模型；未观看视频。",
+        "evidenceUrl": "https://practical.engineering/blog/2019/3/9/how-water-towers-work",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-eng-float-glass",
+      "title": "一块平板玻璃是怎样制成的？",
+      "url": "https://thekidshouldseethis.com/post/how-is-glass-made",
+      "publisher": "Maddie Moate／The Kid Should See This",
+      "categoryIds": [
+        "engineering"
+      ],
+      "primaryCategoryId": "engineering",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "观察玻璃原料进入熔炉、浮法成形与切割的工厂流程。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "观察玻璃原料进入熔炉、浮法成形与切割的工厂流程。",
+        "scope": "核对具体视频介绍中熔炉、液态金属浮法及切割步骤；未播放，不作为高温工艺操作教程。",
+        "evidenceUrl": "https://thekidshouldseethis.com/post/how-is-glass-made",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://thekidshouldseethis.com/post/how-is-glass-made",
+            "reason": "核对具体视频介绍中熔炉、液态金属浮法及切割步骤；未播放，不作为高温工艺操作教程。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-eng-pencil-factory",
+      "title": "Process X｜走进日本铅笔制造工厂",
+      "url": "https://thekidshouldseethis.com/post/mass-producing-pencils-at-the-hokusei-pencil-company",
+      "publisher": "Process X／The Kid Should See This",
+      "categoryIds": [
+        "engineering",
+        "craft"
+      ],
+      "primaryCategoryId": "engineering",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "观察木板开槽、放入笔芯、粘合、铣削与检查，理解日用品的精细制造。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "观察木板开槽、放入笔芯、粘合、铣削与检查，理解日用品的精细制造。",
+        "scope": "核对具体视频介绍的北星铅笔工厂及加工流程；未播放。",
+        "evidenceUrl": "https://thekidshouldseethis.com/post/mass-producing-pencils-at-the-hokusei-pencil-company",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://thekidshouldseethis.com/post/mass-producing-pencils-at-the-hokusei-pencil-company",
+            "reason": "核对具体视频介绍的北星铅笔工厂及加工流程；未播放。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-eng-glass-pitcher",
+      "title": "墨西哥手工玻璃壶：再生玻璃的成形过程",
+      "url": "https://thekidshouldseethis.com/post/hand-blown-glass-pitcher-video-mexico",
+      "publisher": "The Kid Should See This",
+      "categoryIds": [
+        "engineering",
+        "craft",
+        "art"
+      ],
+      "primaryCategoryId": "engineering",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "欣赏工匠如何将再生玻璃吹制成器皿，认识材料与手工工艺。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "欣赏工匠如何将再生玻璃吹制成器皿，认识材料与手工工艺。",
+        "scope": "核对具体作品介绍及玻璃吹制过程说明；未播放，高温作业不建议自行模仿。",
+        "evidenceUrl": "https://thekidshouldseethis.com/post/hand-blown-glass-pitcher-video-mexico",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://thekidshouldseethis.com/post/hand-blown-glass-pitcher-video-mexico",
+            "reason": "核对具体作品介绍及玻璃吹制过程说明；未播放，高温作业不建议自行模仿。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-eng-console-repair",
+      "title": "iFixit｜掌上游戏机的可维修性比较",
+      "url": "https://www.ifixit.com/repairability/handheld-game-console-repairability-scores",
+      "publisher": "iFixit",
+      "categoryIds": [
+        "engineering",
+        "tech"
+      ],
+      "primaryCategoryId": "engineering",
+      "format": "collection",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "观察不同掌机的零件更换难度和维修设计，理解产品结构取舍。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "观察不同掌机的零件更换难度和维修设计，理解产品结构取舍。",
+        "scope": "核对具体可维修性评分页面与比较说明；动态机型和评分以访问时为准，并非完整性能测评。",
+        "evidenceUrl": "https://www.ifixit.com/repairability/handheld-game-console-repairability-scores",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-sport-curling",
+      "title": "World Curling｜认识冰壶比赛",
+      "url": "https://worldcurling.org/about/curling/",
+      "publisher": "World Curling",
+      "categoryIds": [
+        "sports"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "理解冰壶队员角色、投壶、擦冰和计分，看比赛时知道双方在争什么。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "理解冰壶队员角色、投壶、擦冰和计分，看比赛时知道双方在争什么。",
+        "scope": "核对国际冰壶组织具体规则介绍，赛事细节以当届规则为准。",
+        "evidenceUrl": "https://worldcurling.org/about/curling/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-sport-target-archery",
+      "title": "World Archery｜靶场射箭项目如何比赛",
+      "url": "https://www.worldarchery.sport/sport/disciplines/target-archery",
+      "publisher": "World Archery",
+      "categoryIds": [
+        "sports"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "认识反曲弓和复合弓项目的比赛形式、靶面及计分，作为观赛入门。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "认识反曲弓和复合弓项目的比赛形式、靶面及计分，作为观赛入门。",
+        "scope": "核对国际射箭组织公开的项目介绍和比赛规则范围；不提供器材购买或射击操作指导。",
+        "evidenceUrl": "https://www.worldarchery.sport/sport/disciplines/target-archery",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-sport-climbing-pod",
+      "title": "正面连接｜攀岩的身体体验与运动文化",
+      "url": "https://www.xiaoyuzhoufm.com/episode/696c9e6def1cf272a7059082",
+      "publisher": "正面连接",
+      "categoryIds": [
+        "sports",
+        "interview"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 90,
+        "max": 90,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "description": "从攀岩者与行业观察接触攀岩的文化、参与方式和生活感受。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从攀岩者与行业观察接触攀岩的文化、参与方式和生活感受。",
+        "scope": "核对具体节目简介、时间轴和90分钟时长；嘉宾经验不代替运动安全指导，未试听全文。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/696c9e6def1cf272a7059082",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/696c9e6def1cf272a7059082",
+            "reason": "核对具体节目简介、时间轴和90分钟时长；嘉宾经验不代替运动安全指导，未试听全文。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-sport-tennis-pod",
+      "title": "得意忘形｜网球（上）",
+      "url": "https://www.xiaoyuzhoufm.com/episode/5e74543a418a84a046c4e5a9",
+      "publisher": "得意忘形",
+      "categoryIds": [
+        "sports"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 64,
+        "max": 64,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "description": "从网球规则、比赛结构和球员的独处体验理解这一运动。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从网球规则、比赛结构和球员的独处体验理解这一运动。",
+        "scope": "核对具体节目页中的主题与64分钟时长；历史节目中的观点不等于当前赛事规则，未试听全文。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/5e74543a418a84a046c4e5a9",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/5e74543a418a84a046c4e5a9",
+            "reason": "核对具体节目页中的主题与64分钟时长；历史节目中的观点不等于当前赛事规则，未试听全文。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-sport-outdoor-flow",
+      "title": "Talk三联｜户外运动中的心流体验",
+      "url": "https://www.xiaoyuzhoufm.com/episode/69bd371e3c625cc5ae53d561",
+      "publisher": "Talk三联",
+      "categoryIds": [
+        "sports",
+        "psychology"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 75,
+        "max": 75,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "description": "听户外运动和专注体验的讨论，理解运动吸引人的不同原因。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "听户外运动和专注体验的讨论，理解运动吸引人的不同原因。",
+        "scope": "核对节目页、75分钟时长及户外体验主题；这是对经验的讨论，不是临床诊疗或因果证明，未完整试听。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/69bd371e3c625cc5ae53d561",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/69bd371e3c625cc5ae53d561",
+            "reason": "核对节目页、75分钟时长及户外体验主题；这是对经验的讨论，不是临床诊疗或因果证明，未完整试听。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-sport-ancient-olympics",
+      "title": "嚼一嚼｜从斗兽场到奥运会",
+      "url": "https://www.xiaoyuzhoufm.com/episode/662a1a9bff598d65f22c7f66",
+      "publisher": "嚼一嚼",
+      "categoryIds": [
+        "sports",
+        "history"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": {
+        "min": 76,
+        "max": 76,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "description": "从古代竞技、现代运动会与社会变化探索体育文化。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从古代竞技、现代运动会与社会变化探索体育文化。",
+        "scope": "核对节目主题、时间轴及76分钟时长；历史解释属于节目观点，具体事实仍需按需查证，未试听。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/662a1a9bff598d65f22c7f66",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/662a1a9bff598d65f22c7f66",
+            "reason": "核对节目主题、时间轴及76分钟时长；历史解释属于节目观点，具体事实仍需按需查证，未试听。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-sport-running-nfb",
+      "title": "NFB｜What Are You Running For? 跑步的意义",
+      "url": "https://www.nfb.ca/film/what-are-you-running-for/",
+      "publisher": "National Film Board of Canada",
+      "categoryIds": [
+        "sports",
+        "documentary"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "欣赏历史接力长跑纪录影像，观察耐力运动的过程和群体氛围。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "欣赏历史接力长跑纪录影像，观察耐力运动的过程和群体氛围。",
+        "scope": "核对具体影片原页关于67公里接力及影像表现方式的介绍；未播放，地区及片长未知。",
+        "evidenceUrl": "https://www.nfb.ca/film/what-are-you-running-for/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.nfb.ca/film/what-are-you-running-for/",
+            "reason": "核对具体影片原页关于67公里接力及影像表现方式的介绍；未播放，地区及片长未知。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-sport-judoka-nfb",
+      "title": "NFB｜Judoka 柔道运动员的训练与生活",
+      "url": "https://www.nfb.ca/film/judoka/",
+      "publisher": "National Film Board of Canada",
+      "categoryIds": [
+        "sports",
+        "documentary"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "跟随纪录短片认识一名加拿大运动员在日本的柔道训练与生活。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "跟随纪录短片认识一名加拿大运动员在日本的柔道训练与生活。",
+        "scope": "核对具体影片原页的运动员和日本训练经历介绍；未观看，非实操指导。",
+        "evidenceUrl": "https://www.nfb.ca/film/judoka/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.nfb.ca/film/judoka/",
+            "reason": "核对具体影片原页的运动员和日本训练经历介绍；未观看，非实操指导。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-sport-ice-breakers",
+      "title": "NFB｜Ice Breakers 冰球与被忽略的体育历史",
+      "url": "https://www.nfb.ca/film/ice-breakers/",
+      "publisher": "National Film Board of Canada",
+      "categoryIds": [
+        "sports",
+        "documentary",
+        "history"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "从年轻冰球运动员的经历探索黑人冰球历史与身份文化。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从年轻冰球运动员的经历探索黑人冰球历史与身份文化。",
+        "scope": "核对具体纪录片简介所述人物及历史主题；未观看，不假定当地免费观看。",
+        "evidenceUrl": "https://www.nfb.ca/film/ice-breakers/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.nfb.ca/film/ice-breakers/",
+            "reason": "核对具体纪录片简介所述人物及历史主题；未观看，不假定当地免费观看。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-sport-going-distance",
+      "title": "NFB｜Going the Distance 竞技运动员群像",
+      "url": "https://www.nfb.ca/film/going-distance/",
+      "publisher": "National Film Board of Canada",
+      "categoryIds": [
+        "sports",
+        "documentary",
+        "film"
+      ],
+      "primaryCategoryId": "sports",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": {
+        "min": 89,
+        "max": 90,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "借1978年英联邦运动会纪录片观察不同运动员的竞争、准备与坚持。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "借1978年英联邦运动会纪录片观察不同运动员的竞争、准备与坚持。",
+        "scope": "核对NFB具体影片原页及馆藏介绍（约89分钟、八位运动员）；未观看，播放条件未知。",
+        "evidenceUrl": "https://www.nfb.ca/film/going-distance/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.nfb.ca/film/going-distance/",
+            "reason": "核对NFB具体影片原页及馆藏介绍（约89分钟、八位运动员）；未观看，播放条件未知。"
+          },
+          {
+            "title": "NFB馆藏具体影片",
+            "url": "https://collection.nfb.ca/film/going-distance",
+            "reason": "历史赛事背景、片长及运动员主题"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-evolution-trust",
+      "title": "The Evolution of Trust｜信任的演化",
+      "url": "https://ncase.me/trust/",
+      "publisher": "Nicky Case",
+      "categoryIds": [
+        "games",
+        "psychology"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "通过可操作的重复博弈观察合作、欺骗、策略与信任的关系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "通过可操作的重复博弈观察合作、欺骗、策略与信任的关系。",
+        "scope": "核对创作者项目目录与具体互动作品入口；模型是简化的博弈情境，不是对现实人际关系的确定规律，未实测手机交互。",
+        "evidenceUrl": "https://ncase.me/trust/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://ncase.me/trust/",
+            "reason": "核对创作者项目目录与具体互动作品入口；模型是简化的博弈情境，不是对现实人际关系的确定规律，未实测手机交互。"
+          },
+          {
+            "title": "创作者作品目录",
+            "url": "https://ncase.me/",
+            "reason": "具体互动博弈作品及主题"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-polygons",
+      "title": "Parable of the Polygons｜小多边形的社会实验",
+      "url": "https://ncase.me/polygons/",
+      "publisher": "Vi Hart／Nicky Case",
+      "categoryIds": [
+        "games",
+        "psychology"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "拖动图形观察个体的局部偏好如何影响群体空间分布。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "拖动图形观察个体的局部偏好如何影响群体空间分布。",
+        "scope": "读取互动作品的可读规则与模型解释；模型为启发性示例，不将其直接视作现实社会的实证结论，未实测交互。",
+        "evidenceUrl": "https://ncase.me/polygons/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-game-wbwwb",
+      "title": "We Become What We Behold｜媒体镜头与群体反应",
+      "url": "https://ncase.itch.io/wbwwb",
+      "publisher": "Nicky Case",
+      "categoryIds": [
+        "games",
+        "psychology"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "体验短篇叙事游戏，观察选取画面如何改变游戏人物的反馈。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "体验短篇叙事游戏，观察选取画面如何改变游戏人物的反馈。",
+        "scope": "核对创作者具体作品页所述短时媒体主题；含较阴暗叙事，未实际游玩，非现实心理规律。",
+        "evidenceUrl": "https://ncase.itch.io/wbwwb",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://ncase.itch.io/wbwwb",
+            "reason": "核对创作者具体作品页所述短时媒体主题；含较阴暗叙事，未实际游玩，非现实心理规律。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-quickdraw",
+      "title": "Quick, Draw!｜让AI猜你的涂鸦",
+      "url": "https://quickdraw.withgoogle.com/",
+      "publisher": "Google Creative Lab",
+      "categoryIds": [
+        "games",
+        "ai"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "在限定时间画出物体，看模型怎样识别图形，也可观察识别失败。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "在限定时间画出物体，看模型怎样识别图形，也可观察识别失败。",
+        "scope": "核对实际游戏页中20秒绘画、机器猜测及公开数据说明；不要绘制私人信息，未实测手机交互。",
+        "evidenceUrl": "https://quickdraw.withgoogle.com/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://quickdraw.withgoogle.com/",
+            "reason": "核对实际游戏页中20秒绘画、机器猜测及公开数据说明；不要绘制私人信息，未实测手机交互。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-dark-room",
+      "title": "A Dark Room｜从一间黑暗房间开始的文字冒险",
+      "url": "https://adarkroom.doublespeakgames.com/",
+      "publisher": "Doublespeak Games",
+      "categoryIds": [
+        "games"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "体验极简文字叙事与逐渐展开的游戏机制，不需要先阅读剧透。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "体验极简文字叙事与逐渐展开的游戏机制，不需要先阅读剧透。",
+        "scope": "核对开发者新闻资料及开源项目关于浏览器版本、文字冒险机制的说明；未实测实际运行。",
+        "evidenceUrl": "https://adarkroom.doublespeakgames.com/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://adarkroom.doublespeakgames.com/",
+            "reason": "核对开发者新闻资料及开源项目关于浏览器版本、文字冒险机制的说明；未实测实际运行。"
+          },
+          {
+            "title": "开发者媒体资料",
+            "url": "https://press.doublespeakgames.com/adr/index.html",
+            "reason": "玩法、故事与网页版本介绍"
+          },
+          {
+            "title": "开源项目",
+            "url": "https://github.com/doublespeakgames/adarkroom",
+            "reason": "浏览器游戏源码与项目说明"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-sandspiel",
+      "title": "Sandspiel｜用虚拟沙子、水与植物创造世界",
+      "url": "https://sandspiel.club/",
+      "publisher": "Max Bittker",
+      "categoryIds": [
+        "games"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "自由排列虚拟材料，看元素如何相互作用，体验创作式沙盒。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "自由排列虚拟材料，看元素如何相互作用，体验创作式沙盒。",
+        "scope": "核对实际作品入口及作者制作文章，虚拟规则不是精确物理模拟；未实际操作。",
+        "evidenceUrl": "https://sandspiel.club/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://sandspiel.club/",
+            "reason": "核对实际作品入口及作者制作文章，虚拟规则不是精确物理模拟；未实际操作。"
+          },
+          {
+            "title": "作者制作文章",
+            "url": "https://maxbittker.com/making-sandspiel/?linkId=87668037",
+            "reason": "虚拟材料沙盒、互动设计及实现背景"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-champion-island",
+      "title": "Google Doodle｜冠军岛运动会",
+      "url": "https://www.doodles.google/doodle/doodle-champion-island-games-july-25/",
+      "publisher": "Google Doodles／STUDIO 4°C",
+      "categoryIds": [
+        "games"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "在日本动画风格的虚拟岛屿中体验运动小游戏与探索任务。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "在日本动画风格的虚拟岛屿中体验运动小游戏与探索任务。",
+        "scope": "核对Google原始作品页对七项小游戏、角色和动画制作的具体介绍；未测试触控或播放。",
+        "evidenceUrl": "https://www.doodles.google/doodle/doodle-champion-island-games-july-25/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.doodles.google/doodle/doodle-champion-island-games-july-25/",
+            "reason": "核对Google原始作品页对七项小游戏、角色和动画制作的具体介绍；未测试触控或播放。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-infinite-craft",
+      "title": "Infinite Craft｜元素组合的创意沙盒",
+      "url": "https://neal.fun/infinite-craft/",
+      "publisher": "Neal Agarwal",
+      "categoryIds": [
+        "games"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "从水、火、土、风开始组合概念，自由发现意想不到的结果。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "从水、火、土、风开始组合概念，自由发现意想不到的结果。",
+        "scope": "核对具体网页作品及PC Gamer实际玩法报道；生成结果属于游戏内容，不能当事实知识，可能有意外词汇；未实测。",
+        "evidenceUrl": "https://neal.fun/infinite-craft/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://neal.fun/infinite-craft/",
+            "reason": "核对具体网页作品及PC Gamer实际玩法报道；生成结果属于游戏内容，不能当事实知识，可能有意外词汇；未实测。"
+          },
+          {
+            "title": "PC Gamer 具体玩法报道",
+            "url": "https://www.pcgamer.com/this-browser-based-endless-crafting-game-starts-you-off-with-fire-and-water-but-it-quickly-escalates-to-god-the-big-bang-and-yin-yoda/",
+            "reason": "元素拖放与新组合玩法"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-pacman-doodle",
+      "title": "Google Doodle｜PAC-MAN 三十周年经典迷宫",
+      "url": "https://doodles.google/doodle/30th-anniversary-of-pac-man/?hl=pt-BR",
+      "publisher": "Google Doodles",
+      "categoryIds": [
+        "games"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "直接体验经典吃豆人玩法，观察简洁规则如何产生有趣挑战。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "直接体验经典吃豆人玩法，观察简洁规则如何产生有趣挑战。",
+        "scope": "核对Google作品页中的可玩说明、原版逻辑、迷宫及操控方式；页面语言可能为葡语，游戏手机操作未测试。",
+        "evidenceUrl": "https://doodles.google/doodle/30th-anniversary-of-pac-man/?hl=pt-BR",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://doodles.google/doodle/30th-anniversary-of-pac-man/?hl=pt-BR",
+            "reason": "核对Google作品页中的可玩说明、原版逻辑、迷宫及操控方式；页面语言可能为葡语，游戏手机操作未测试。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-game-loopy",
+      "title": "LOOPY｜画一个会动的反馈系统",
+      "url": "https://ncase.me/loopy/?trk=public_post-text",
+      "publisher": "Nicky Case",
+      "categoryIds": [
+        "games"
+      ],
+      "primaryCategoryId": "games",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "description": "用圆圈和箭头创建互动模拟，试着改变关系看看系统如何变化。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reason": "用圆圈和箭头创建互动模拟，试着改变关系看看系统如何变化。",
+        "scope": "核对作者具体页面的模拟例子和圆圈箭头建模说明；可作互动创作体验，不是定量预测工具，未实测。",
+        "evidenceUrl": "https://ncase.me/loopy/?trk=public_post-text",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-makeup-bili-eye-nana",
+      "title": "nana羊羊羊｜眼妆入门示范",
+      "url": "https://www.bilibili.com/video/BV18F4m1V7TZ",
+      "publisher": "nana羊羊羊",
+      "categoryIds": [
+        "makeup"
+      ],
+      "primaryCategoryId": "makeup",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "观察新手眼妆的分步骤示范，选择适合自己的眼部色彩与手法。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "观察新手眼妆的分步骤示范，选择适合自己的眼部色彩与手法。",
+        "scope": "核对B站具体视频的标题、作者及系列内容介绍；未完整观看，片长与权益未知；不要求购买指定产品。",
+        "evidenceUrl": "https://www.bilibili.com/video/BV18F4m1V7TZ",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.bilibili.com/video/BV18F4m1V7TZ",
+            "reason": "核对B站具体视频的标题、作者及系列内容介绍；未完整观看，片长与权益未知；不要求购买指定产品。"
+          }
+        ],
+        "version": "按视频中的实际工具与个人眼部情况调整；不以外貌焦虑为目标。"
+      }
+    },
+    {
+      "id": "c-makeup-bili-basic-series",
+      "title": "B站｜新手化妆分步骤系列",
+      "url": "https://www.bilibili.com/video/BV1qa411o7MT/",
+      "publisher": "哔哩哔哩原视频作者",
+      "categoryIds": [
+        "makeup"
+      ],
+      "primaryCategoryId": "makeup",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "按目录选择底妆、眉毛、鼻部、眼妆或唇妆分段探索，不要求完成全系列。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "按目录选择底妆、眉毛、鼻部、眼妆或唇妆分段探索，不要求完成全系列。",
+        "scope": "核对B站具体视频的多分P章节、第一段时长14:33及各部位示范主题；整套时长和作者详情未核实，未播放。",
+        "evidenceUrl": "https://www.bilibili.com/video/BV1qa411o7MT/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.bilibili.com/video/BV1qa411o7MT/",
+            "reason": "核对B站具体视频的多分P章节、第一段时长14:33及各部位示范主题；整套时长和作者详情未核实，未播放。"
+          }
+        ],
+        "version": "以页面具体分P为准；工具与色彩按本人情况调整。"
+      }
+    },
+    {
+      "id": "c-makeup-douyin-natural",
+      "title": "抖音｜自然原生感妆容示范",
+      "url": "https://www.douyin.com/video/7397731373156535590?source=OAI-SearchBot",
+      "publisher": "抖音原视频作者",
+      "categoryIds": [
+        "makeup"
+      ],
+      "primaryCategoryId": "makeup",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "观察轻薄底妆、眉部与颜色过渡，借鉴自然妆面思路。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "观察轻薄底妆、眉部与颜色过渡，借鉴自然妆面思路。",
+        "scope": "核对具体视频页可读自动转录中关于底妆、眉毛和色彩的步骤；未播放，不保证字幕准确或当前访问。",
+        "evidenceUrl": "https://www.douyin.com/video/7397731373156535590?source=OAI-SearchBot",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.douyin.com/video/7397731373156535590?source=OAI-SearchBot",
+            "reason": "核对具体视频页可读自动转录中关于底妆、眉毛和色彩的步骤；未播放，不保证字幕准确或当前访问。"
+          }
+        ],
+        "version": "按个人肤质和现有产品适配；非护肤治疗建议。"
+      }
+    },
+    {
+      "id": "c-makeup-douyin-quick-daily",
+      "title": "抖音｜十分钟日常妆容思路",
+      "url": "https://www.douyin.com/video/7405184504433757477?source=OAI-SearchBot",
+      "publisher": "抖音原视频作者",
+      "categoryIds": [
+        "makeup"
+      ],
+      "primaryCategoryId": "makeup",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "探索日常快速化妆时如何取舍眉眼、面颊与整体妆面。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "探索日常快速化妆时如何取舍眉眼、面颊与整体妆面。",
+        "scope": "核对具体视频可读转录中的眉、眼、颊步骤；十分钟是妆容建议并非视频片长，未播放。",
+        "evidenceUrl": "https://www.douyin.com/video/7405184504433757477?source=OAI-SearchBot",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不要求成果或消费",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容及适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体资源原页",
+            "url": "https://www.douyin.com/video/7405184504433757477?source=OAI-SearchBot",
+            "reason": "核对具体视频可读转录中的眉、眼、颊步骤；十分钟是妆容建议并非视频片长，未播放。"
+          }
+        ],
+        "version": "以本人时间、肤质、工具与妆容需求为准。"
       }
     }
   ]

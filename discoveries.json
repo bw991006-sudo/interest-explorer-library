@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.0.0",
+  "release": "1.1.0",
   "updatedAt": "2026-12-31",
   "description": "未知兴趣主题；ready=false 是待补充的主题，不参与默认直达盲盒。",
   "items": [
@@ -188,7 +188,7 @@
         "r-gooood"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-symphony",
@@ -214,7 +214,7 @@
         "r-film-mooc"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-visual-ai",
@@ -243,7 +243,7 @@
         "r-court-cases"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-science-history",
@@ -256,7 +256,7 @@
         "r-science-history"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-cognitive-bias",
@@ -269,7 +269,7 @@
         "r-cas-psychology"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-traditional-craft",
@@ -282,7 +282,7 @@
         "r-ich"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-ornaments",
@@ -310,7 +310,7 @@
         "r-nasa-apod"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-physics",
@@ -567,7 +567,7 @@
         "r-style-color"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-aviation",
@@ -712,7 +712,7 @@
         "r-guokr"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-sound-art",
@@ -802,7 +802,7 @@
         "r-neal"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-leather",

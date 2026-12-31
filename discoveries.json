@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.2.2",
+  "release": "1.3.0",
   "updatedAt": "2027-01-01",
   "description": "未知兴趣主题；ready=false 是待补充的主题，不参与默认直达盲盒。",
   "items": [
@@ -836,6 +836,50 @@
       "resourceIds": [],
       "status": "active",
       "ready": false
+    },
+    {
+      "id": "d-animation-story",
+      "title": "用动画讲故事",
+      "categoryIds": [
+        "film"
+      ],
+      "resourceIds": [],
+      "contentIds": [
+        "c-nfb-cat-came-back",
+        "c-nfb-neighbours",
+        "c-nfb-boat-people"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-aerial-perspective",
+      "title": "从空中看城市",
+      "categoryIds": [
+        "photo",
+        "architecture",
+        "documentary"
+      ],
+      "resourceIds": [],
+      "contentIds": [
+        "c-cctv-aerial-shanghai"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-piano-night",
+      "title": "钢琴里的夜色",
+      "categoryIds": [
+        "music"
+      ],
+      "resourceIds": [],
+      "contentIds": [
+        "c-chopin-nocturne-op9-1",
+        "c-debussy-prelude-moonlit-terrace"
+      ],
+      "status": "active",
+      "ready": true
     }
   ]
 }

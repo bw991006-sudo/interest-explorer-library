@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "release": "1.0.0",
+  "release": "1.1.0",
   "updatedAt": "2026-12-31",
   "libraryId": "interest-explorer-library",
   "title": "兴趣探索器公共资源库",
-  "releaseType": "initial",
+  "releaseType": "quality-review",
   "files": [
     {
       "path": "resources.json",
@@ -22,12 +22,12 @@
   "counts": {
     "categories": 20,
     "resources": 43,
-    "activeResources": 41,
+    "activeResources": 11,
     "contents": 12,
     "discoveries": 66,
-    "readyDiscoveries": 30
+    "readyDiscoveries": 20
   },
-  "reviewScope": "公开页面及来源初筛。entry_only 不代表已实际播放或在中国大陆真机访问。pending_review 不参与默认推荐。费用、登录、课程开放和网络条件以实际访问为准。",
+  "reviewScope": "2026-12-31 人工筛选：公开正文、目录、课程/设备官方说明或节目详情的限定范围审核；未核验的条目保留并退出默认推荐。音视频实际播放、登录/付费权益及中国大陆真机访问不作保证。",
   "syncPolicy": {
     "publishManifestLast": true,
     "requireSameRelease": true,
@@ -43,6 +43,7 @@
     "公共资源库只保存链接和原创简介，不存储个人记录或账户信息。",
     "未关联资源的未知主题不参与默认直达盲盒。",
     "更新时稳定ID不变，合并重复条目应提供别名映射。",
-    "读书训练营等个人资源由客户端单独补充。"
+    "读书训练营等个人资源由客户端单独补充。",
+    "v1.1.0：质量状态不等于个人偏好；未核验条目与原主题关联全部保留，已筛选条目记录具体审核依据与复核期限。"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.2.2",
+  "release": "1.3.0",
   "updatedAt": "2027-01-01",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -986,6 +986,529 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核链接、实质内容与适用范围",
         "depth": "content"
+      }
+    },
+    {
+      "id": "c-nfb-cat-came-back",
+      "title": "The Cat Came Back｜猫咪又回来了",
+      "url": "https://www.nfb.ca/film/the-cat-came-back/",
+      "publisher": "National Film Board of Canada / Cordell Barker",
+      "categoryIds": [
+        "film"
+      ],
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": {
+        "min": 7,
+        "max": 8,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "欣赏用反复笑料、节奏和动作讲故事的经典动画短片。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "民谣改编的夸张喜剧；动画导演及具体作品获1989年奥斯卡动画短片提名，有明确的视觉叙事特色。",
+        "scope": "查阅NFB作品介绍、署名、放映资料及电影学院提名记录，未完整观看；约7–8分钟为估计，实际播放、字幕、当地费用/权限未知。",
+        "evidenceUrl": "https://www.nfb.ca/film/the-cat-came-back/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "NFB 原片入口",
+            "url": "https://www.nfb.ca/film/the-cat-came-back/",
+            "reason": "具体作品、创作团队、民谣改编与叙事主题"
+          },
+          {
+            "title": "美国电影艺术与科学学院1989年档案",
+            "url": "https://www.oscars.org/oscars/ceremonies/1989/P--T",
+            "reason": "具体作品的动画短片提名记录"
+          },
+          {
+            "title": "NFB动画放映安排",
+            "url": "https://events.nfb.ca/film-screenings/animation-for-all/",
+            "reason": "节目时长资料"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-nfb-neighbours",
+      "title": "Neighbours｜邻居",
+      "url": "https://www.nfb.ca/film/neighbours_voisins/?ed_en=feature_1",
+      "publisher": "National Film Board of Canada / Norman McLaren",
+      "categoryIds": [
+        "film",
+        "photo"
+      ],
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": {
+        "min": 8,
+        "max": 9,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "真人逐格动画呈现争夺一朵花的寓言；含暴力场面，可自由跳过。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "真人逐格的媒介实验与鲜明视觉叙事值得直接欣赏；学院历史档案有具体获奖记录。",
+        "scope": "查阅NFB片介、创作技法与内容提醒、放映资料，以及1953年学院档案；未完整观看，移动端播放、费用和字幕未知。",
+        "evidenceUrl": "https://www.nfb.ca/film/neighbours_voisins/?ed_en=feature_1",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "NFB原片入口",
+            "url": "https://www.nfb.ca/film/neighbours_voisins/?ed_en=feature_1",
+            "reason": "真人逐格技法、寓言及暴力内容提醒"
+          },
+          {
+            "title": "美国电影艺术与科学学院1953年档案",
+            "url": "https://www.oscars.org/oscars/ceremonies/1953",
+            "reason": "历史获奖记录"
+          },
+          {
+            "title": "NFB放映资料",
+            "url": "https://events.nfb.ca/events/hello-film-free-screenings-at-the-nfb/",
+            "reason": "片长与非语言表演的放映信息"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-nfb-boat-people",
+      "title": "Boat People｜船民（动画纪录短片）",
+      "url": "https://vimeo.com/1030020459",
+      "publisher": "National Film Board of Canada / Thao Lam、Kjell Boersma",
+      "categoryIds": [
+        "film",
+        "documentary",
+        "art",
+        "photo"
+      ],
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": {
+        "min": 10,
+        "max": 10,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "用纸张质感、动画和家庭记忆呈现迁徙故事，关注视觉隐喻。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "具体作品结合手绘、定格与3D，Vimeo Staff Pick策展评价强调童书式视觉和情感叙事的反差。",
+        "scope": "核对原片页、2023年制作资料（9分59秒）及2024年发布报道中的Vimeo策展评价；未播放验证，当前中国大陆访问、字幕及权益未知。",
+        "evidenceUrl": "https://vimeo.com/1030020459",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "NFB官方Vimeo原片",
+            "url": "https://vimeo.com/1030020459",
+            "reason": "确认为具体动画纪录短片"
+          },
+          {
+            "title": "NFB制作资料",
+            "url": "https://mediaspace.nfb.ca/epk/boat-people-2/",
+            "reason": "导演、具体动画技法与片长"
+          },
+          {
+            "title": "NFB发布资料及Vimeo Staff Pick策展评价",
+            "url": "https://mediaspace.nfb.ca/comm/boat-people-vimeo-staff-pick-2024/",
+            "reason": "有针对本片视觉风格、叙事与公开渠道的评价"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-cctv-aerial-shanghai",
+      "title": "《航拍中国》上海（2018年精编版）",
+      "url": "https://tv.cctv.com/2018/10/08/VIDEr8Z3GWuAcfefCoqizc5A181008.shtml",
+      "publisher": "央视网",
+      "categoryIds": [
+        "documentary",
+        "film",
+        "architecture",
+        "history",
+        "photo"
+      ],
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "从空中观察上海的河流、城市轮廓及空间关系；历史影像不代表当前城市状况。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "官方具体影集呈现城市地理与航拍视觉；独立报道举出上海城市镜头及系列制作特色，值得联系日常熟悉的环境观察。",
+        "scope": "查看央视2018精编版具体节目页、人民日报媒体频道关于系列与上海画面的公开报道。报道为检索可读摘要，原文再次打开失败；未完整观看，精编版准确总时长和播放权限未知。",
+        "evidenceUrl": "https://tv.cctv.com/2018/10/08/VIDEr8Z3GWuAcfefCoqizc5A181008.shtml",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "央视网具体节目",
+            "url": "https://tv.cctv.com/2018/10/08/VIDEr8Z3GWuAcfefCoqizc5A181008.shtml",
+            "reason": "明确上海篇与黄浦江航线"
+          },
+          {
+            "title": "人民网媒体频道报道",
+            "url": "https://media.people.com.cn/n1/2017/0314/c40606-29143235.html",
+            "reason": "检索摘要含上海外滩等拍摄场景，作为系列表现辅助证据，不代替观看"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-chopin-nocturne-op9-1",
+      "title": "肖邦｜降B小调夜曲 Op.9 No.1",
+      "url": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_No._1_in_B_Flat_Minor,_Op._9.ogg",
+      "publisher": "Musopen / Wikimedia Commons",
+      "categoryIds": [
+        "music"
+      ],
+      "format": "audio",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 7,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "直接聆听钢琴夜曲，感受歌唱性旋律与伴奏之间的关系，不必先学乐理。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "有明确作品、录音来源及6分37秒音频资料；Musopen提供作品及夜曲风格说明。",
+        "scope": "核对可公开访问的录音页面、文件时长及CC0信息，未实际试听，演绎评价与本机播放仍未知。",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_No._1_in_B_Flat_Minor,_Op._9.ogg",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "Wikimedia Commons录音文件",
+            "url": "https://commons.wikimedia.org/wiki/File:Chopin,_Nocturne_No._1_in_B_Flat_Minor,_Op._9.ogg",
+            "reason": "曲目、公开录音来源和时长"
+          },
+          {
+            "title": "Musopen作品资料",
+            "url": "https://musopen.org/music/108-3-op-9/",
+            "reason": "作品调性、曲式与旋律特点"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-debussy-prelude-moonlit-terrace",
+      "title": "德彪西｜月光照耀的露台（前奏曲第二册第7首）",
+      "url": "https://commons.wikimedia.org/wiki/File:Debussy-_Pr%C3%A9ludes,_Book_2-_VII._La_Terrasse_Des_Audiences_Du_Clair_De_Lune.oga",
+      "publisher": "Wikimedia Commons / Giorgi Latsabidze",
+      "categoryIds": [
+        "music"
+      ],
+      "format": "audio",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "minutes": {
+        "min": 3,
+        "max": 5,
+        "estimated": true
+      },
+      "sessionMode": "complete",
+      "description": "直接聆听一首较少见的德彪西钢琴前奏曲，体会音色和层次的变化。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "具体钢琴录音与专业钢琴百科对月光主题、音响层次的分析相互支持；曲目本身适合短时欣赏。",
+        "scope": "核对录音文件页面及PTNA作品分析、AllMusic评论；没有实际试听或验证手机播放，时长为约数。",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Debussy-_Pr%C3%A9ludes,_Book_2-_VII._La_Terrasse_Des_Audiences_Du_Clair_De_Lune.oga",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "Wikimedia Commons录音",
+            "url": "https://commons.wikimedia.org/wiki/File:Debussy-_Pr%C3%A9ludes,_Book_2-_VII._La_Terrasse_Des_Audiences_Du_Clair_De_Lune.oga",
+            "reason": "指定作品及录音来源"
+          },
+          {
+            "title": "PTNA钢琴百科",
+            "url": "https://enc.piano.or.jp/en/musics/22382",
+            "reason": "具体作品、钢琴编制、约4分钟及主题分析"
+          },
+          {
+            "title": "AllMusic作品评论",
+            "url": "https://www.allmusic.com/composition/mc0002503962",
+            "reason": "具体前奏曲的氛围与音乐发展分析"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-yixi-design-studio-hexian",
+      "title": "何鲜｜一起开一间设计公司吧！",
+      "url": "https://yixi.tv/h5/speech/1212/",
+      "publisher": "一席 / 何鲜",
+      "categoryIds": [
+        "business",
+        "craft",
+        "art",
+        "interview",
+        "reading"
+      ],
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 12,
+        "max": 25,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "看产品设计师怎样从样品、用户、供应商与材料研究逐渐形成自己的实践。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "具体讲稿记录制作样品、接触客户和材料调研等真实经验，能引发商业机会与创作实践的思考。",
+        "scope": "阅读公开讲稿实际案例；讲者2023年个人自述，不代表普遍商业成效，未播放视频；阅读时间估算。",
+        "evidenceUrl": "https://yixi.tv/h5/speech/1212/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-yixi-shangguan-zhe",
+      "title": "上官喆｜机缘巧合",
+      "url": "https://www.yixi.tv/h5/speech/534/",
+      "publisher": "一席 / 上官喆",
+      "categoryIds": [
+        "business",
+        "style",
+        "art",
+        "interview"
+      ],
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 10,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "从原创服装设计、创意市集到品牌探索，看兴趣如何发展成事业。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "公开讲稿包含从手工制品、市场到品牌建立的具体经历，也有服饰与跨界创意内容。",
+        "scope": "阅读一席公开讲稿具体内容；是讲者当时个人经历，不以其推断当前企业经营或一般创业成功概率。未播放视频，阅读时长估算。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/534/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-lisa-natural-makeup-video",
+      "title": "Lisa Eldridge｜No Makeup Makeup 2.0 自然淡妆",
+      "url": "https://us.lisaeldridge.com/blogs/videos/no-makeup-makeup-2-0",
+      "publisher": "Lisa Eldridge",
+      "categoryIds": [
+        "makeup"
+      ],
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": null,
+      "sessionMode": "segment",
+      "description": "从专业化妆师的自然淡妆示范观察底妆、局部遮瑕和色彩过渡；使用自己已有的化妆品即可。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "具体教学页强调技法且列出实用工具；独立Vogue采访包含同一化妆师对自然妆、局部遮瑕等方法的具体解释。",
+        "scope": "查阅2024年官方教程页及嵌入视频入口、产品信息，核对2025年Vogue独立采访中的教学要点；未实际播放或核验完整示范、片长、字幕及权益，官方页面含品牌销售链接，不建议跟随购买。",
+        "evidenceUrl": "https://us.lisaeldridge.com/blogs/videos/no-makeup-makeup-2-0",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "Lisa Eldridge具体教程页",
+            "url": "https://us.lisaeldridge.com/blogs/videos/no-makeup-makeup-2-0",
+            "reason": "确认为2024年自然淡妆示范，具体工具与技法定位"
+          },
+          {
+            "title": "British Vogue 2025年采访",
+            "url": "https://www.vogue.co.uk/article/natural-makeup",
+            "reason": "独立采访提供实际自然妆技法，作为对教程主题和教学者的交叉证据"
+          }
+        ],
+        "version": "2024自然淡妆示范；按个人肤色与已有产品调整，不需特定品牌"
+      }
+    },
+    {
+      "id": "c-vogue-natural-makeup-tips",
+      "title": "Vogue｜Lisa Eldridge 的自然妆技巧",
+      "url": "https://www.vogue.co.uk/article/natural-makeup",
+      "publisher": "British Vogue / Lisa Eldridge",
+      "categoryIds": [
+        "makeup"
+      ],
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "阅读自然淡妆的具体技巧，重点理解少量底妆和局部遮瑕；可用手头产品自行试验。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reason": "文章有实际采访和分项技法，不只是产品清单；适合按需尝试。",
+        "scope": "阅读2025-11-19文章实际技法部分；含产品推荐和商业链接，不要求购买。英文，阅读时间估算；权限与链接当前本机可用性未知。",
+        "evidenceUrl": "https://www.vogue.co.uk/article/natural-makeup",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content",
+        "version": "2025年自然妆技巧；按个人情况调整，非医疗护肤建议"
+      }
+    },
+    {
+      "id": "c-skin-barrier-gscdc",
+      "title": "皮肤屏障与温和清洁｜疾控科普",
+      "url": "https://mobile.gscdc.cn/html/news/peixunshipin/peixunshipin-show-10513.html",
+      "publisher": "甘肃省疾病预防控制中心 / 国家卫生健康委新闻发布会",
+      "categoryIds": [
+        "skincare"
+      ],
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 3,
+        "max": 6,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "认识皮肤干燥与皮肤屏障的关系，以及温和清洁、及时保湿的基本思路。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "国家卫生健康委发布会专家说明由省疾控转载，有具体专业依据及基础护理适用范围。",
+        "scope": "直接阅读2026-04-24正文和医生署名，涉及普通皮肤干燥科普，不作为个体诊断或具体产品疗效判断；视频未实测。",
+        "evidenceUrl": "https://mobile.gscdc.cn/html/news/peixunshipin/peixunshipin-show-10513.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核专业证据、适用条件、时效与链接",
+        "depth": "content",
+        "basis": "甘肃疾控2026-04-24发布，来源国家卫生健康委新闻发布会，发言者北京大学第一医院主任医师吴艳；仅日常温和护理一般信息，持续或明显症状就医。"
+      }
+    },
+    {
+      "id": "c-skin-sun-protection-liaoning",
+      "title": "如何做好防晒｜中国医科大学附属第一医院",
+      "url": "https://wsjk.ln.gov.cn/wsjk/ztzl/qlzhxxgzbdfyyqfkgz/fkzs/2024072515471399337/index.shtml",
+      "publisher": "辽宁省卫生健康委 / 中国医科大学附属第一医院",
+      "categoryIds": [
+        "skincare"
+      ],
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "description": "了解UVA、UVB、SPF/PA以及衣物遮阳和涂抹补涂的日常原则。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reason": "医院原始科普由省卫健委发布，包含具体防晒指标、场景与操作；可与AAD专业科普核对通用原则。",
+        "scope": "直接核查2024-07-25正文，另对照AAD公开防晒科普的通用方向。不同地区指标体系与具体肤质情况有差异；不将文中每项产品选择或个别热老化表述视为统一医学结论。",
+        "evidenceUrl": "https://wsjk.ln.gov.cn/wsjk/ztzl/qlzhxxgzbdfyyqfkgz/fkzs/2024072515471399337/index.shtml",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索，不要求掌握或输出",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核专业证据、适用条件、时效与链接",
+        "depth": "content",
+        "basis": "辽宁省卫健委2024-07-25转载中国医科大学附属第一医院文章；AAD专业公众防晒说明 https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/choosing-right-sunscreen 辅助核对。一般科普，敏感或患病皮肤需专业评估。"
       }
     }
   ]

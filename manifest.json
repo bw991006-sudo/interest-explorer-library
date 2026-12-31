@@ -4,7 +4,7 @@
   "updatedAt": "2027-01-01",
   "libraryId": "interest-explorer-library",
   "title": "兴趣探索器公共资源库",
-  "releaseType": "draft-not-for-publish",
+  "releaseType": "stable",
   "files": [
     {
       "path": "resources.json",
@@ -30,7 +30,7 @@
     "directDiscoveries": 20,
     "featured": 2
   },
-  "reviewScope": "V1.6.0最终审核草案：74条新增资源逐项尝试重开，60条取得原页面内容、14条以原机构正文索引或官方节目资料核对；162条旧内容与6条入口保留原有审核历史，重点重查。30方向库存达标；待真机与正式发布，禁止直接导入草案。",
+  "reviewScope": "V1.6.0正式发布：30个公共一级兴趣、235条有效L2、6条L1；原162条L2全部保留ID，其中1条暂停推荐。新增74条已复核入口（60条原页内容、14条原站索引或官方节目资料）；RC6.2同逻辑V2.8.0通过真实数据联合验收。未实测iPhone、国内完整播放及真实个人数据。",
   "syncPolicy": {
     "publishManifestLast": true,
     "requireSameRelease": true,
@@ -101,7 +101,8 @@
     "V1.4.1：独立手动建设批次7条；渠道地图另维护，不进入客户端包；初期储备仍未完成。",
     "V1.5.0：新增 geography、philosophy、engineering、sports、games；既有分类ID、资源ID、退役ID与主题保持不变，不改变客户端或个人权益。此为手动初期建设，不计自动周维护完成。",
     "V1.5.1：初期建设第二批，保留全部旧ID及分类。个人读书训练营不计入公共库存。按真实相关性跨分类统计储备，独立新增仅计一次；非每周自动维护完成量。",
-    "V1.5.2：修复 Google 大语言模型简介课程缺少适用条件字段；按实际 V2.6.0 客户端完整校验规则预检真实全包。保持所有分类、资源ID、内容数量与主题关联，不计新增。"
+    "V1.5.2：修复 Google 大语言模型简介课程缺少适用条件字段；按实际 V2.6.0 客户端完整校验规则预检真实全包。保持所有分类、资源ID、内容数量与主题关联，不计新增。",
+    "V1.6.0：30个公共一级兴趣；一级方向等概率抽取、全库去重具体内容盲盒；旧细分主题仅兼容历史，不作为推荐资格门槛。新增74条独立资源；1条旧条目暂停，历史ID及关联保留。最低客户端2.8.0；本批建设不计周维护新增。"
   ],
   "minClientVersion": "2.8.0",
   "taxonomy28": {
@@ -235,7 +236,7 @@
       "clientVersion": "2.6.0"
     }
   },
-  "draftReview": {
+  "preReleaseReview": {
     "sourceShas": {
       "manifest.json": "cc95286e23dbc05ce4adf7cd1796b60321936bdd",
       "resources.json": "c9417966d7866cb07bf78f4945877abf4a66c638",
@@ -449,5 +450,98 @@
       "devicePlayback": "未测试国内访问、完整音视频播放及iPhone真机；不将网页可读当作可观看。",
       "publishReady": false
     }
+  },
+  "curationSummary": {
+    "newConcrete": 74,
+    "normalPublicCategories": 30,
+    "stockByCategory": {
+      "history": 18,
+      "geography": 14,
+      "politics": 10,
+      "law": 10,
+      "society": 10,
+      "economics": 12,
+      "business": 12,
+      "psychology": 10,
+      "philosophy": 10,
+      "people": 10,
+      "language": 10,
+      "science": 21,
+      "math": 10,
+      "health": 10,
+      "tech": 17,
+      "ai": 10,
+      "literature": 10,
+      "art": 26,
+      "music": 10,
+      "film": 10,
+      "stage": 10,
+      "architecture": 10,
+      "photo": 10,
+      "craft": 11,
+      "style": 10,
+      "makeup": 17,
+      "food": 10,
+      "home": 10,
+      "sports": 11,
+      "games": 10
+    },
+    "primaryNewByCategory": {
+      "history": 0,
+      "geography": 0,
+      "politics": 9,
+      "law": 0,
+      "society": 0,
+      "economics": 10,
+      "business": 0,
+      "psychology": 0,
+      "philosophy": 0,
+      "people": 1,
+      "language": 10,
+      "science": 0,
+      "math": 5,
+      "health": 10,
+      "tech": 0,
+      "ai": 0,
+      "literature": 7,
+      "art": 0,
+      "music": 0,
+      "film": 0,
+      "stage": 10,
+      "architecture": 0,
+      "photo": 2,
+      "craft": 0,
+      "style": 0,
+      "makeup": 0,
+      "food": 0,
+      "home": 10,
+      "sports": 0,
+      "games": 0
+    },
+    "initialMinPerCategory": 10,
+    "initialStockDeficit": {},
+    "initialBuildComplete": true,
+    "note": "本次为初期重构建设，不计正常周维护新增。按真实关联计库存，按单一主要方向计周新增。"
+  },
+  "releaseAcceptance": {
+    "clientVersion": "2.8.0",
+    "build": "正式版（RC6.2同逻辑）",
+    "reviewCommit": "dd63a6ec7f98d727cb8ffde459280e5d636be352",
+    "previousMainCommit": "03651a7ef6f1ce819938687f3a19547ea8e5a863",
+    "validatorPath": "VALIDATE_BUNDLE_2_8_0.js",
+    "validatorBlobSha": "65fcc4f32ab4aaf1a9193305e423a8b97caef232",
+    "realBundleTests": {
+      "initial": 27,
+      "final": 14,
+      "failed": 0
+    },
+    "releaseLabelRegression": {
+      "logic": 84,
+      "nativeMock": 10,
+      "failed": 0
+    },
+    "deviceAcceptance": "pending",
+    "weeklyMaintenanceRunVerified": false,
+    "reviewLimitations": "未实测手机、国内完整播放、真实网络同步与真实个人档案；历史169项未全部重跑。"
   }
 }

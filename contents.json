@@ -7266,6 +7266,751 @@
         ]
       },
       "sessionMode": "segment"
+    },
+    {
+      "id": "c-sleep-stages",
+      "title": "睡眠中的不同阶段：深睡与快速眼动",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "publisher": "NIH / NHLBI",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "了解睡眠并非静止状态，而是多个阶段循环，及其与年龄、梦境的联系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "了解睡眠并非静止状态，而是多个阶段循环，及其与年龄、梦境的联系。",
+        "scope": "核对研究所原文的睡眠分期、测量依据及年龄变化。",
+        "evidenceUrl": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "basis": "NIH / NHLBI专业原始公开资料；核对所述机制和适用范围，非个体诊疗。"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-anesthesia",
+      "title": "麻醉是怎样让人失去疼痛感的",
+      "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia",
+      "publisher": "NIH / NIGMS",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "了解局部、区域和全身麻醉的区别，以及研究者对麻醉作用机制的认识。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "了解局部、区域和全身麻醉的区别，以及研究者对麻醉作用机制的认识。",
+        "scope": "核对官方科普正文的分类与科学研究部分；不提供药物、剂量或操作建议。",
+        "evidenceUrl": "https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "basis": "NIH / NIGMS专业原始公开资料；核对所述机制和适用范围，非个体诊疗。"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-wound-healing",
+      "title": "伤口修复的四个阶段",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535406/",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从止血、炎症、增殖和重塑理解身体组织怎样修复损伤，适合深入选读。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "从止血、炎症、增殖和重塑理解身体组织怎样修复损伤，适合深入选读。",
+        "scope": "核对2025-04-04更新的专业原文索引，包括四阶段和细胞机制；直接页面触发验证，未读完全文。",
+        "evidenceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK535406/",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "basis": "StatPearls / NCBI Bookshelf专业原始公开资料；核对所述机制和适用范围，非个体诊疗。",
+        "evidenceSources": [
+          {
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK535406/",
+            "title": "伤口修复的四个阶段",
+            "reason": "核对2025-04-04更新的专业原文索引，包括四阶段和细胞机制；直接页面触发验证，未读完全文。"
+          }
+        ],
+        "professionalChecked26": true,
+        "primarySources26": [
+          {
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK535406/",
+            "title": "伤口修复的四个阶段",
+            "reason": "核对原机构专业正文索引和具体机制；直接访问受限，不声称通读。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-taste-sense",
+      "title": "为什么鼻塞时食物会变得没有味道",
+      "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+      "publisher": "NIH / NIDCD",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "选读味觉机制部分，认识味觉、嗅觉、温度和口腔触感如何共同形成风味。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "选读味觉机制部分，认识味觉、嗅觉、温度和口腔触感如何共同形成风味。",
+        "scope": "已核对官方正文；仅选感觉原理，不用于自诊或治疗味觉异常。",
+        "evidenceUrl": "https://www.nidcd.nih.gov/health/taste-disorders",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "basis": "NIH / NIDCD专业原始公开资料；核对所述机制和适用范围，非个体诊疗。"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-hearing-sense",
+      "title": "声音进入耳朵之后发生了什么",
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "publisher": "NIH / NIDCD",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过耳部图示了解声波、鼓膜、耳蜗毛细胞和神经信号。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过耳部图示了解声波、鼓膜、耳蜗毛细胞和神经信号。",
+        "scope": "核对官方逐步机制及解剖图；另有动画入口，未完整播放。",
+        "evidenceUrl": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "basis": "NIH / NIDCD专业原始公开资料；核对所述机制和适用范围，非个体诊疗。"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-digestive-system",
+      "title": "一口食物在人体里的旅程",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "publisher": "NIH / NIDDK",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "沿消化道认识食物运输、消化液、营养吸收和神经调节。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "沿消化道认识食物运输、消化液、营养吸收和神经调节。",
+        "scope": "已读专业机构公开正文及器官、营养和消化过程表。",
+        "evidenceUrl": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "basis": "NIH / NIDDK专业原始公开资料；核对所述机制和适用范围，非个体诊疗。"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-heart-works",
+      "title": "心脏为什么能持续推动血液",
+      "url": "https://www.nhlbi.nih.gov/health/heart",
+      "publisher": "NIH / NHLBI",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "认识循环系统、心脏瓣膜和心跳的电活动，按需阅读相关小节。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "认识循环系统、心脏瓣膜和心跳的电活动，按需阅读相关小节。",
+        "scope": "核对研究所原页及其心脏泵血、瓣膜、节律说明。",
+        "evidenceUrl": "https://www.nhlbi.nih.gov/health/heart",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "basis": "NIH / NHLBI专业原始公开资料；核对所述机制和适用范围，非个体诊疗。"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-vaccine-principle",
+      "title": "疫苗如何发挥作用",
+      "url": "https://www.who.int/zh/news-room/feature-stories/detail/how-do-vaccines-work",
+      "publisher": "世界卫生组织",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过抗原、抗体和免疫记忆认识疫苗的预防机制。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过抗原、抗体和免疫记忆认识疫苗的预防机制。",
+        "scope": "已读WHO 2025-02-25中文原文；一般公共卫生科普，不用于具体接种决定或当前病例统计。",
+        "evidenceUrl": "https://www.who.int/zh/news-room/feature-stories/detail/how-do-vaccines-work",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "content",
+        "basis": "世界卫生组织专业原始公开资料；核对所述机制和适用范围，非个体诊疗。"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-bone-remodeling",
+      "title": "骨骼不是固定不变的：骨重塑",
+      "url": "https://www.niams.nih.gov/health-topics/what-bone",
+      "publisher": "NIH / NIAMS",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "理解骨组织由矿物质与胶原组成，以及不同骨细胞怎样参与持续更新。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "理解骨组织由矿物质与胶原组成，以及不同骨细胞怎样参与持续更新。",
+        "scope": "核对NIAMS原文索引的骨组成、骨细胞和重塑章节；直接打开受限。",
+        "evidenceUrl": "https://www.niams.nih.gov/health-topics/what-bone",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "basis": "NIH / NIAMS专业原始公开资料；核对所述机制和适用范围，非个体诊疗。",
+        "evidenceSources": [
+          {
+            "url": "https://www.niams.nih.gov/health-topics/what-bone",
+            "title": "骨骼不是固定不变的：骨重塑",
+            "reason": "核对NIAMS原文索引的骨组成、骨细胞和重塑章节；直接打开受限。"
+          }
+        ],
+        "professionalChecked26": true,
+        "primarySources26": [
+          {
+            "url": "https://www.niams.nih.gov/health-topics/what-bone",
+            "title": "骨骼不是固定不变的：骨重塑",
+            "reason": "核对原机构专业正文索引和具体机制；直接访问受限，不声称通读。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-lung-gas-exchange",
+      "title": "呼吸时氧气怎样进入血液",
+      "url": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+      "publisher": "NIH / NHLBI",
+      "categoryIds": [
+        "health"
+      ],
+      "primaryCategoryId": "health",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从膈肌活动和肺泡气体交换认识呼吸与循环系统的合作。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "professional",
+        "reviewedAt": "2027-01-01",
+        "reason": "从膈肌活动和肺泡气体交换认识呼吸与循环系统的合作。",
+        "scope": "核对2025-06-27更新的官方正文索引，包括吸气、肺泡交换和呼气原理；不提供训练处方。",
+        "evidenceUrl": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+        "fit": "医学知识探索，不替代个人诊疗",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "basis": "NIH / NHLBI专业原始公开资料；核对所述机制和适用范围，非个体诊疗。",
+        "evidenceSources": [
+          {
+            "url": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+            "title": "呼吸时氧气怎样进入血液",
+            "reason": "核对2025-06-27更新的官方正文索引，包括吸气、肺泡交换和呼气原理；不提供训练处方。"
+          }
+        ],
+        "professionalChecked26": true,
+        "primarySources26": [
+          {
+            "url": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+            "title": "呼吸时氧气怎样进入血液",
+            "reason": "核对原机构专业正文索引和具体机制；直接访问受限，不声称通读。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-kunqu-peony",
+      "title": "昆曲《牡丹亭·游园惊梦》：梅兰芳、俞振飞录音配像",
+      "url": "https://tv.cctv.com/2017/08/12/VIDERIoaLKwOAoOgffbIAI9s170812.shtml",
+      "publisher": "央视网 / 中国京剧音配像精粹",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "region": "CN",
+      "minutes": null,
+      "description": "欣赏昆曲唱腔、身段和杜丽娘的情绪表达，认识历史录音与后来配像的艺术记录。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "欣赏昆曲唱腔、身段和杜丽娘的情绪表达，认识历史录音与后来配像的艺术记录。",
+        "scope": "核对2017-08-12具体节目、1959年录音来源、录音和配像演员；未完整观看。",
+        "evidenceUrl": "https://tv.cctv.com/2017/08/12/VIDERIoaLKwOAoOgffbIAI9s170812.shtml",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://tv.cctv.com/2017/08/12/VIDERIoaLKwOAoOgffbIAI9s170812.shtml",
+            "title": "昆曲《牡丹亭·游园惊梦》：梅兰芳、俞振飞录音配像",
+            "reason": "核对2017-08-12具体节目、1959年录音来源、录音和配像演员；未完整观看。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-peking-drunken",
+      "title": "京剧《贵妃醉酒》：经典音配像",
+      "url": "https://tv.cctv.com/2011/01/12/VIDEA6scVa6g2eW7zYbBMFRD110112.shtml",
+      "publisher": "央视网 / 九州大戏台",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "region": "CN",
+      "minutes": null,
+      "description": "通过杨玉环唱段欣赏梅派唱腔、程式动作与人物塑造。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过杨玉环唱段欣赏梅派唱腔、程式动作与人物塑造。",
+        "scope": "核对具体节目及梅兰芳录音、李胜素配像等演员说明；未完整观看。",
+        "evidenceUrl": "https://tv.cctv.com/2011/01/12/VIDEA6scVa6g2eW7zYbBMFRD110112.shtml",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://tv.cctv.com/2011/01/12/VIDEA6scVa6g2eW7zYbBMFRD110112.shtml",
+            "title": "京剧《贵妃醉酒》：经典音配像",
+            "reason": "核对具体节目及梅兰芳录音、李胜素配像等演员说明；未完整观看。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-only-green",
+      "title": "舞蹈诗剧《只此青绿》：舞绘千里江山图",
+      "url": "https://tv.cctv.com/2026/03/08/VIDE3vdxxzpvxvunTmW0bZyD260308.shtml",
+      "publisher": "央视网 / 中国文艺",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "region": "CN",
+      "minutes": null,
+      "description": "观察舞台调度、舞者动作和青绿色彩如何转化中国山水画的意境。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "观察舞台调度、舞者动作和青绿色彩如何转化中国山水画的意境。",
+        "scope": "核对2026-03-07舞台精品专题节目简介及创作主题；不是完整原剧的保证，未完整观看。",
+        "evidenceUrl": "https://tv.cctv.com/2026/03/08/VIDE3vdxxzpvxvunTmW0bZyD260308.shtml",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://tv.cctv.com/2026/03/08/VIDE3vdxxzpvxvunTmW0bZyD260308.shtml",
+            "title": "舞蹈诗剧《只此青绿》：舞绘千里江山图",
+            "reason": "核对2026-03-07舞台精品专题节目简介及创作主题；不是完整原剧的保证，未完整观看。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-swan-corps",
+      "title": "《天鹅湖》幕后：群舞演员如何配合",
+      "url": "https://www.youtube.com/watch?v=TkCijrMgeM8",
+      "publisher": "Royal Ballet and Opera",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从皇家芭蕾舞团舞者的讲述认识群舞同步、古典编舞和舞台空间。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "从皇家芭蕾舞团舞者的讲述认识群舞同步、古典编舞和舞台空间。",
+        "scope": "核对2012-10-24官方视频说明、舞团身份及编舞与群舞内容；未完整观看，地区访问未知。",
+        "evidenceUrl": "https://www.youtube.com/watch?v=TkCijrMgeM8",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.youtube.com/watch?v=TkCijrMgeM8",
+            "title": "《天鹅湖》幕后：群舞演员如何配合",
+            "reason": "核对2012-10-24官方视频说明、舞团身份及编舞与群舞内容；未完整观看，地区访问未知。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-les-mis-one-day",
+      "title": "《悲惨世界》音乐剧：One Day More 现场合唱",
+      "url": "https://www.youtube.com/watch?v=_SMkjLk2TAw",
+      "publisher": "Official London Theatre",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "欣赏音乐剧群像合唱中不同角色与音乐线索的交织。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "欣赏音乐剧群像合唱中不同角色与音乐线索的交织。",
+        "scope": "核对West End LIVE 2024具体现场演出视频和官方发布者；未完整观看，地区访问未知。",
+        "evidenceUrl": "https://www.youtube.com/watch?v=_SMkjLk2TAw",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.youtube.com/watch?v=_SMkjLk2TAw",
+            "title": "《悲惨世界》音乐剧：One Day More 现场合唱",
+            "reason": "核对West End LIVE 2024具体现场演出视频和官方发布者；未完整观看，地区访问未知。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-war-horse-puppetry",
+      "title": "《战马》幕后：真人大小的马偶怎样成为舞台角色",
+      "url": "https://www.youtube.com/watch?v=4ETWLt5eUeM",
+      "publisher": "National Theatre",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "认识舞台木偶制作、动作设计及表演协作如何塑造动物角色。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "认识舞台木偶制作、动作设计及表演协作如何塑造动物角色。",
+        "scope": "核对2026-07-26剧院官方制作视频、创作团队及道具背景；未完整观看，地区访问未知。",
+        "evidenceUrl": "https://www.youtube.com/watch?v=4ETWLt5eUeM",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.youtube.com/watch?v=4ETWLt5eUeM",
+            "title": "《战马》幕后：真人大小的马偶怎样成为舞台角色",
+            "reason": "核对2026-07-26剧院官方制作视频、创作团队及道具背景；未完整观看，地区访问未知。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-boheme-duet",
+      "title": "普契尼《波希米亚人》：第一幕二重唱",
+      "url": "https://www.metopera.org/discover/video/?videoId=5145339555001&videoName=la-boheme-o-soave-fanciulla-popov-perez",
+      "publisher": "Metropolitan Opera",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "it",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "欣赏歌剧中两个人物以声音与音乐表达初遇的情感。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "欣赏歌剧中两个人物以声音与音乐表达初遇的情感。",
+        "scope": "核对Met具体排练片段、Dmytro Popov与Ailyn Pérez、2016–17演季及制作人员；未完整观看。",
+        "evidenceUrl": "https://www.metopera.org/discover/video/?videoId=5145339555001&videoName=la-boheme-o-soave-fanciulla-popov-perez",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.metopera.org/discover/video/?videoId=5145339555001&videoName=la-boheme-o-soave-fanciulla-popov-perez",
+            "title": "普契尼《波希米亚人》：第一幕二重唱",
+            "reason": "核对Met具体排练片段、Dmytro Popov与Ailyn Pérez、2016–17演季及制作人员；未完整观看。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-mcgregor-choreo",
+      "title": "编舞家的现场创作过程",
+      "url": "https://www.ted.com/talks/wayne_mcgregor_a_choreographer_s_creative_process_in_real_time",
+      "publisher": "TED / Wayne McGregor",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "观察编舞家如何将想法转化为舞者动作，并现场构建舞蹈片段。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "观察编舞家如何将想法转化为舞者动作，并现场构建舞蹈片段。",
+        "scope": "核对TEDGlobal 2012演讲原页、舞者共同即兴创作的具体描述；未完整观看。",
+        "evidenceUrl": "https://www.ted.com/talks/wayne_mcgregor_a_choreographer_s_creative_process_in_real_time",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.ted.com/talks/wayne_mcgregor_a_choreographer_s_creative_process_in_real_time",
+            "title": "编舞家的现场创作过程",
+            "reason": "核对TEDGlobal 2012演讲原页、舞者共同即兴创作的具体描述；未完整观看。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-ja-movement",
+      "title": "JA Collective：动作与视觉艺术的舞台实验",
+      "url": "https://www.ted.com/talks/ja_collective_a_hypnotic_exploration_of_movement",
+      "publisher": "TED / JA Collective",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "video",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "欣赏当代舞中急促与流畅动作、紧张与梦幻氛围的切换。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "欣赏当代舞中急促与流畅动作、紧张与梦幻氛围的切换。",
+        "scope": "核对TED2024具体演出原页及两位编舞家署名；未完整观看。",
+        "evidenceUrl": "https://www.ted.com/talks/ja_collective_a_hypnotic_exploration_of_movement",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.ted.com/talks/ja_collective_a_hypnotic_exploration_of_movement",
+            "title": "JA Collective：动作与视觉艺术的舞台实验",
+            "reason": "核对TED2024具体演出原页及两位编舞家署名；未完整观看。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-kabuki-art",
+      "title": "歌舞伎：日本传统戏剧的舞台语言",
+      "url": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "publisher": "UNESCO",
+      "categoryIds": [
+        "stage"
+      ],
+      "primaryCategoryId": "stage",
+      "format": "article",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "认识歌舞伎的角色类型、花道、舞台机械与定式动作。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2027-01-01",
+        "reason": "认识歌舞伎的角色类型、花道、舞台机械与定式动作。",
+        "scope": "核对UNESCO具体非遗项目原文索引及艺术特征；直接访问需验证，视频未播放。",
+        "evidenceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+        "fit": "自主兴趣欣赏；不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核公开入口及内容适用条件",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+            "title": "歌舞伎：日本传统戏剧的舞台语言",
+            "reason": "核对UNESCO具体非遗项目原文索引及艺术特征；直接访问需验证，视频未播放。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
     }
   ]
 }

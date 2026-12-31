@@ -1,0 +1,110 @@
+{
+  "date": "2027-01-01",
+  "scope": "RC6.2完整源码执行，真实正式库与最终审核分支数据，模拟文件系统、网络响应及个人档案；未实测真实网络、手机WKWebView或真实个人数据。测试用内存副本仅改变releaseType，原始草案仍由生产入口拒绝。",
+  "sourceFile": "Interest_Explorer_2_8_RC6_2.txt",
+  "sourceFingerprint": "3c0761d3",
+  "baseFiles": {
+    "manifest.json": "cc95286e23dbc05ce4adf7cd1796b60321936bdd",
+    "resources.json": "c9417966d7866cb07bf78f4945877abf4a66c638",
+    "contents.json": "345ab3a52917bd8461ce7358ed87f7098d54fda3",
+    "discoveries.json": "5ef0f9882af1628adf20d41b388a359dc65e3f9c"
+  },
+  "draftFiles": {
+    "manifest.json": "479ff42122c7785e1def50d7eeaed26e63a342e9",
+    "resources.json": "d8d64d3960d5375d5cd0e5914e8748903ffb82da",
+    "contents.json": "eb8043426e54ba90730cb7fef800e734de1db1b4",
+    "discoveries.json": "af569fc5f2cfaf74160d7daf746e598c050f1370"
+  },
+  "tests": {
+    "sourceVersion": "2.8.0",
+    "build": "RC6.2",
+    "results": [
+      {
+        "name": "最终GitHub读回数据使用完整客户端校验",
+        "ok": true
+      },
+      {
+        "name": "正式客户端拒绝原样审核草案且不写数据",
+        "ok": true
+      },
+      {
+        "name": "网络失败保留旧资源缓存与个人档案",
+        "ok": true,
+        "result": "未更新，继续使用 1.5.2（模拟网络断开）"
+      },
+      {
+        "name": "云端发布中版本变化拒绝混合包",
+        "ok": true,
+        "result": "未更新，继续使用 1.5.2（更新正在发布，请下次重试）"
+      },
+      {
+        "name": "真实checkSync读取最终数据并调用实际迁移、写双快照",
+        "ok": true,
+        "result": "已更新至 1.6.0"
+      },
+      {
+        "name": "旧锁定、笔记、专题、个人课程和权益原样保留",
+        "ok": true
+      },
+      {
+        "name": "旧状态、断点、评价及导出保留",
+        "ok": true
+      },
+      {
+        "name": "合并设置与现有正式方向正确迁移",
+        "ok": true
+      },
+      {
+        "name": "更新后重复同步不重置数据",
+        "ok": true
+      },
+      {
+        "name": "重新载入双快照仍取最新资源及状态",
+        "ok": true
+      },
+      {
+        "name": "最终30方向的实际客户端候选库存均达标",
+        "ok": true,
+        "result": {
+          "directions": 30,
+          "min": 10,
+          "associations": 359
+        }
+      },
+      {
+        "name": "最终一级方向均匀抽取",
+        "ok": true
+      },
+      {
+        "name": "最终盲盒无重复及均匀候选区间",
+        "ok": true,
+        "result": {
+          "total": 237,
+          "public": 235
+        }
+      },
+      {
+        "name": "真实模型快照及WebView启动脚本可生成",
+        "ok": true,
+        "result": {
+          "items": 244,
+          "modelChars": 416796
+        }
+      }
+    ],
+    "passed": 14,
+    "failed": 0
+  },
+  "previousRealBundleTests": {
+    "passed": 27,
+    "failed": 0,
+    "scope": "初始草案完整迁移及抽取、记录、过滤测试；最终资源入口调整前"
+  },
+  "localRegressions": {
+    "logic84": "84 passed",
+    "native10": "10 passed",
+    "widths5": "5 passed",
+    "scope": "本轮容器重跑既有测试，使用其隔离测试样本；不等同所有历史169项回归"
+  },
+  "publishReady": false
+}

@@ -12,7 +12,7 @@
     },
     {
       "path": "contents.json",
-      "count": 187
+      "count": 207
     },
     {
       "path": "discoveries.json",
@@ -23,14 +23,14 @@
     "categories": 30,
     "resources": 6,
     "activeResources": 6,
-    "contents": 187,
-    "activeContents": 186,
+    "contents": 207,
+    "activeContents": 206,
     "discoveries": 73,
     "readyDiscoveries": 24,
     "directDiscoveries": 20,
     "featured": 2
   },
-  "reviewScope": "V1.6.0独立审核草案：原162条L2及6条L1按既有审核记录复核，重点重查原文；新增25条具体内容，未完成库存及最终客户端验收，禁止正式导入。",
+  "reviewScope": "V1.6.0独立审核草案：原162条L2及6条L1按既有审核记录复核，重点重查原文；新增45条具体内容，未完成库存及最终客户端验收，禁止正式导入。",
   "syncPolicy": {
     "publishManifestLast": true,
     "requireSameRelease": true,
@@ -326,8 +326,8 @@
       {
         "id": "health",
         "name": "人体、医学与健康",
-        "count": 0,
-        "missing": 10
+        "count": 10,
+        "missing": 0
       },
       {
         "id": "tech",
@@ -368,8 +368,8 @@
       {
         "id": "stage",
         "name": "戏剧与舞台艺术",
-        "count": 0,
-        "missing": 10
+        "count": 10,
+        "missing": 0
       },
       {
         "id": "architecture",
@@ -426,7 +426,7 @@
         "missing": 0
       }
     ],
-    "totalMissing": 52,
+    "totalMissing": 32,
     "originalReview": {
       "method": "基于逐条原审核记录与重点原页复查，非每一链接重新观看或重读",
       "l2": 162,
@@ -436,6 +436,6 @@
       ]
     },
     "publishReady": false,
-    "newConcrete": 25
+    "newConcrete": 45
   }
 }

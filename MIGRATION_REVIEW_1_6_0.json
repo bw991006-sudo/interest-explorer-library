@@ -1,0 +1,2504 @@
+{
+  "date": "2027-01-01",
+  "policyVersion": "1.4.12",
+  "baseRelease": "1.5.2",
+  "draftRelease": "1.6.0",
+  "client": "2.8.0 RC6.2",
+  "reviewMethod": "逐项题名、简介、原审核范围和证据分类复核，少量重点原页重新核查；不将原审核日期改成本次，也不称全量重新播放或访问。",
+  "sourceShas": {
+    "manifest.json": "cc95286e23dbc05ce4adf7cd1796b60321936bdd",
+    "resources.json": "c9417966d7866cb07bf78f4945877abf4a66c638",
+    "contents.json": "345ab3a52917bd8461ce7358ed87f7098d54fda3",
+    "discoveries.json": "5ef0f9882af1628adf20d41b388a359dc65e3f9c",
+    "VALIDATE_BUNDLE_2_6_0.js": "20d25cc0645e1e910f1e9c4cca9c0c2f6f1dc045"
+  },
+  "mapping": [
+    {
+      "id": "r-digital-palace",
+      "title": "数字故宫",
+      "before": [
+        "art",
+        "history",
+        "architecture",
+        "craft"
+      ],
+      "after": [
+        "art",
+        "history",
+        "architecture",
+        "craft"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "r-luoxiang",
+      "title": "罗翔说刑法·视频空间",
+      "before": [
+        "law"
+      ],
+      "after": [
+        "law"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "r-archdaily",
+      "title": "ArchDaily 中文版",
+      "before": [
+        "architecture",
+        "art"
+      ],
+      "after": [
+        "architecture",
+        "art"
+      ],
+      "primary": "architecture",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "r-gia",
+      "title": "GIA 宝石百科",
+      "before": [
+        "art",
+        "style",
+        "science"
+      ],
+      "after": [
+        "art",
+        "style",
+        "science"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "r-yixi",
+      "title": "一席",
+      "before": [
+        "interview",
+        "reading",
+        "history",
+        "science"
+      ],
+      "after": [
+        "history",
+        "science",
+        "art",
+        "people"
+      ],
+      "primary": "history",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "r-neal",
+      "title": "Neal.fun",
+      "before": [
+        "science",
+        "art"
+      ],
+      "after": [
+        "science",
+        "art",
+        "games"
+      ],
+      "primary": "science",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-deep-sea",
+      "title": "深海：从海面潜到海底",
+      "before": [
+        "science"
+      ],
+      "after": [
+        "science"
+      ],
+      "primary": "science",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-otters",
+      "title": "一席：有獭 有獭",
+      "before": [
+        "science",
+        "interview"
+      ],
+      "after": [
+        "science"
+      ],
+      "primary": "science",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-runway-motion",
+      "title": "Runway 图生视频提示词指南",
+      "before": [
+        "ai",
+        "photo"
+      ],
+      "after": [
+        "ai",
+        "photo"
+      ],
+      "primary": "ai",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-ruby",
+      "title": "GIA：红宝石",
+      "before": [
+        "art",
+        "science",
+        "style"
+      ],
+      "after": [
+        "art",
+        "science",
+        "style"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-corundum",
+      "title": "GIA 古柏林宝石项目：刚玉",
+      "before": [
+        "science",
+        "art"
+      ],
+      "after": [
+        "science",
+        "art"
+      ],
+      "primary": "science",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-qianli-jiangshan",
+      "title": "王希孟《千里江山图》卷",
+      "before": [
+        "art",
+        "history",
+        "photo"
+      ],
+      "after": [
+        "art",
+        "history"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-han-xizai",
+      "title": "顾闳中《韩熙载夜宴图》卷",
+      "before": [
+        "art",
+        "history"
+      ],
+      "after": [
+        "art",
+        "history"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-yixi-architecture-walk",
+      "title": "一席｜冯果川：建筑漫步",
+      "before": [
+        "architecture",
+        "art",
+        "interview",
+        "reading"
+      ],
+      "after": [
+        "architecture",
+        "art"
+      ],
+      "primary": "architecture",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-yixi-building-code",
+      "title": "一席｜王南：营造密码",
+      "before": [
+        "architecture",
+        "history",
+        "art",
+        "interview"
+      ],
+      "after": [
+        "architecture",
+        "history"
+      ],
+      "primary": "architecture",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-yixi-insects",
+      "title": "一席｜杨小峰：啊哈！昆虫",
+      "before": [
+        "science",
+        "photo",
+        "art",
+        "interview"
+      ],
+      "after": [
+        "science",
+        "photo"
+      ],
+      "primary": "science",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-yixi-spices",
+      "title": "一席｜上官法智：我的香料魔法",
+      "before": [
+        "food",
+        "science",
+        "interview"
+      ],
+      "after": [
+        "food",
+        "science"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-emerald",
+      "title": "GIA｜祖母绿",
+      "before": [
+        "art",
+        "science",
+        "style"
+      ],
+      "after": [
+        "art",
+        "science",
+        "style"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sapphire-colors",
+      "title": "GIA｜蓝宝石的质量要素",
+      "before": [
+        "art",
+        "science",
+        "style"
+      ],
+      "after": [
+        "art",
+        "science",
+        "style"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-music-debussy-impression",
+      "title": "王纪宴｜德彪西的印象派音乐世界",
+      "before": [
+        "music",
+        "art",
+        "reading"
+      ],
+      "after": [
+        "music",
+        "art"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-music-beethoven-five",
+      "title": "夏小汤｜解读贝多芬第五交响曲《命运》",
+      "before": [
+        "music",
+        "art"
+      ],
+      "after": [
+        "music",
+        "art"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-music-yixi-tartu",
+      "title": "一席｜叶尔波利、热依达：塔尔图",
+      "before": [
+        "music",
+        "history",
+        "interview"
+      ],
+      "after": [
+        "music",
+        "people",
+        "geography"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-online-consumption-2025",
+      "title": "最高人民法院｜网络消费民事典型案例",
+      "before": [
+        "law"
+      ],
+      "after": [
+        "law"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-property-service-2026",
+      "title": "最高人民法院｜第二批涉物业纠纷典型案例",
+      "before": [
+        "law"
+      ],
+      "after": [
+        "law"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-psych-nostalgia",
+      "title": "中国科学院心理研究所｜怀旧情绪的神经机制",
+      "before": [
+        "psychology"
+      ],
+      "after": [
+        "psychology"
+      ],
+      "primary": "psychology",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-psych-social-attention",
+      "title": "中国科学院心理研究所｜情绪如何调节社会性注意",
+      "before": [
+        "psychology"
+      ],
+      "after": [
+        "psychology"
+      ],
+      "primary": "psychology",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-craft-paper-cutting",
+      "title": "中国非物质文化遗产网｜一刀一剪，现人间千种温情",
+      "before": [
+        "craft",
+        "art"
+      ],
+      "after": [
+        "craft",
+        "art"
+      ],
+      "primary": "craft",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-craft-space-tie-dye",
+      "title": "王亚平在太空演示非遗扎染",
+      "before": [
+        "craft",
+        "science"
+      ],
+      "after": [
+        "craft",
+        "science"
+      ],
+      "primary": "craft",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-nfb-cat-came-back",
+      "title": "The Cat Came Back｜猫咪又回来了",
+      "before": [
+        "film"
+      ],
+      "after": [
+        "film"
+      ],
+      "primary": "film",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-nfb-neighbours",
+      "title": "Neighbours｜邻居",
+      "before": [
+        "film",
+        "photo"
+      ],
+      "after": [
+        "film",
+        "photo"
+      ],
+      "primary": "film",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-nfb-boat-people",
+      "title": "Boat People｜船民（动画纪录短片）",
+      "before": [
+        "film",
+        "documentary",
+        "art",
+        "photo"
+      ],
+      "after": [
+        "film",
+        "art",
+        "society"
+      ],
+      "primary": "film",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-cctv-aerial-shanghai",
+      "title": "《航拍中国》上海（2018年精编版）",
+      "before": [
+        "documentary",
+        "film",
+        "architecture",
+        "history",
+        "photo",
+        "geography"
+      ],
+      "after": [
+        "geography",
+        "architecture",
+        "history",
+        "photo"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-chopin-nocturne-op9-1",
+      "title": "肖邦｜降B小调夜曲 Op.9 No.1",
+      "before": [
+        "music"
+      ],
+      "after": [
+        "music"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-debussy-prelude-moonlit-terrace",
+      "title": "德彪西｜月光照耀的露台（前奏曲第二册第7首）",
+      "before": [
+        "music"
+      ],
+      "after": [
+        "music"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-yixi-design-studio-hexian",
+      "title": "何鲜｜一起开一间设计公司吧！",
+      "before": [
+        "business",
+        "craft",
+        "art",
+        "interview",
+        "reading"
+      ],
+      "after": [
+        "business",
+        "art",
+        "craft",
+        "people"
+      ],
+      "primary": "business",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-yixi-shangguan-zhe",
+      "title": "上官喆｜机缘巧合",
+      "before": [
+        "business",
+        "style",
+        "art",
+        "interview"
+      ],
+      "after": [
+        "style",
+        "business",
+        "art",
+        "people"
+      ],
+      "primary": "style",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-lisa-natural-makeup-video",
+      "title": "Lisa Eldridge｜No Makeup Makeup 2.0 自然淡妆",
+      "before": [
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-vogue-natural-makeup-tips",
+      "title": "Vogue｜Lisa Eldridge 的自然妆技巧",
+      "before": [
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-barrier-gscdc",
+      "title": "皮肤屏障与温和清洁｜疾控科普",
+      "before": [
+        "skincare"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-sun-protection-liaoning",
+      "title": "如何做好防晒｜中国医科大学附属第一医院",
+      "before": [
+        "skincare"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-yixi-shang-archaeology",
+      "title": "唐际根｜地下有个商王朝",
+      "before": [
+        "history",
+        "interview"
+      ],
+      "after": [
+        "history"
+      ],
+      "primary": "history",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-neal-space-scale",
+      "title": "The Size of Space｜宇宙尺度",
+      "before": [
+        "science"
+      ],
+      "after": [
+        "science"
+      ],
+      "primary": "science",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-psych-sleep-memory-echo",
+      "title": "中国科学院心理研究所｜睡眠中记忆重激活的“回声”",
+      "before": [
+        "psychology",
+        "science"
+      ],
+      "after": [
+        "psychology",
+        "science"
+      ],
+      "primary": "psychology",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-luoxiang-legality-01",
+      "title": "罗翔｜在法律中“名实不符”的危害有多大？罪刑法定（一）",
+      "before": [
+        "law"
+      ],
+      "after": [
+        "law"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-pod-designer-brand-retail",
+      "title": "时尚是怎样｜门店排队，海外打卡，设计师品牌真的“火”了吗？",
+      "before": [
+        "business",
+        "style"
+      ],
+      "after": [
+        "business",
+        "style"
+      ],
+      "primary": "business",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-yixi-ceramic-gui",
+      "title": "郑岩｜陶鬶的故事",
+      "before": [
+        "art",
+        "history",
+        "craft"
+      ],
+      "after": [
+        "art",
+        "history",
+        "craft"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-bach-cello-suite1-prelude",
+      "title": "巴赫｜G大调第一无伴奏大提琴组曲·前奏曲",
+      "before": [
+        "music"
+      ],
+      "after": [
+        "music"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-nfb-the-sweater",
+      "title": "The Sweater｜冰球球衣",
+      "before": [
+        "film",
+        "history",
+        "sports"
+      ],
+      "after": [
+        "film",
+        "sports",
+        "society"
+      ],
+      "primary": "film",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-arch-shanghai-metal-adaptive",
+      "title": "ArchDaily｜上海历史风貌区核心区改造项目",
+      "before": [
+        "architecture",
+        "art"
+      ],
+      "after": [
+        "architecture",
+        "art"
+      ],
+      "primary": "architecture",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-pod-bdfm-film-editing",
+      "title": "BDFM｜独立小楼风满袖：电影导演和剪辑的光影艺术",
+      "before": [
+        "photo",
+        "film",
+        "interview"
+      ],
+      "after": [
+        "photo",
+        "film"
+      ],
+      "primary": "photo",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-pod-donghua-ai-fashion",
+      "title": "东华服装品牌研究中心｜AI如何重塑服装设计的逻辑",
+      "before": [
+        "ai",
+        "style",
+        "business"
+      ],
+      "after": [
+        "ai",
+        "style",
+        "business"
+      ],
+      "primary": "ai",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-douyin-base-makeup-wxy",
+      "title": "王小媛教化妆｜新手底妆巨详细细节",
+      "before": [
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-pod-hishow-fashion-taste",
+      "title": "嗨咻｜聊时尚，品味能被钱堆出来么？",
+      "before": [
+        "style",
+        "art",
+        "interview"
+      ],
+      "after": [
+        "style",
+        "art"
+      ],
+      "primary": "style",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-aad-oily-skin",
+      "title": "美国皮肤科学会｜如何管理油性皮肤",
+      "before": [
+        "skincare"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-origami-crane",
+      "title": "Origami.me｜折一只传统纸鹤",
+      "before": [
+        "craft",
+        "art"
+      ],
+      "after": [
+        "craft",
+        "art"
+      ],
+      "primary": "craft",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-xiachufang-tomato-egg-106879115",
+      "title": "噜噜汩汩｜番茄炒蛋的做法步骤图",
+      "before": [
+        "food"
+      ],
+      "after": [
+        "food"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-gutenberg-pride-prejudice",
+      "title": "Jane Austen｜Pride and Prejudice《傲慢与偏见》",
+      "before": [
+        "reading",
+        "history"
+      ],
+      "after": [
+        "literature"
+      ],
+      "primary": "literature",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-nfb-ryan",
+      "title": "Ryan｜动画纪录短片",
+      "before": [
+        "documentary",
+        "film",
+        "art"
+      ],
+      "after": [
+        "people",
+        "film",
+        "art"
+      ],
+      "primary": "people",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-pod-so-zhuoxiang",
+      "title": "SO影视男女｜他拍出了台前幕后的魂：对话卓翔",
+      "before": [
+        "interview",
+        "documentary",
+        "photo"
+      ],
+      "after": [
+        "photo",
+        "film",
+        "people"
+      ],
+      "primary": "photo",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-ifixit-iphone17pro-video",
+      "title": "iFixit｜iPhone 17 Pro 拆解：散热、材料与可维修性",
+      "before": [
+        "tech",
+        "science",
+        "engineering"
+      ],
+      "after": [
+        "tech",
+        "science"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-labor-cases-2026",
+      "title": "最高人民法院等｜2026年劳动法律监督典型案例",
+      "before": [
+        "law",
+        "business"
+      ],
+      "after": [
+        "law",
+        "business"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-autohome-ev-range-board",
+      "title": "汽车之家实测榜｜纯电续航达成率",
+      "before": [
+        "tech"
+      ],
+      "after": [
+        "tech"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-google-mlcc-llm",
+      "title": "Google 机器学习速成课｜大型语言模型简介",
+      "before": [
+        "ai"
+      ],
+      "after": [
+        "ai"
+      ],
+      "primary": "ai",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-google-teachable-machine",
+      "title": "Teachable Machine｜自己训练一个图像分类模型",
+      "before": [
+        "ai"
+      ],
+      "after": [
+        "ai"
+      ],
+      "primary": "ai",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-iihs-small-overlap-front",
+      "title": "IIHS｜汽车小偏置正面碰撞测试到底在测什么？",
+      "before": [
+        "tech",
+        "science",
+        "engineering"
+      ],
+      "after": [
+        "tech",
+        "science"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-ifixit-headphone-repairability-2026",
+      "title": "iFixit｜14款无线头戴耳机的可维修性比较",
+      "before": [
+        "tech",
+        "engineering"
+      ],
+      "after": [
+        "tech"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-pod-fiction-industrial-design-chair",
+      "title": "纯属叙构 EP38｜不止于设计：每个人都可以做一把椅子",
+      "before": [
+        "tech",
+        "art",
+        "craft",
+        "business",
+        "interview",
+        "engineering"
+      ],
+      "after": [
+        "art",
+        "tech",
+        "craft",
+        "business"
+      ],
+      "primary": "art",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-woks-velvet-chicken-video",
+      "title": "The Woks of Life｜为什么中式炒鸡肉能又嫩又滑？",
+      "before": [
+        "food"
+      ],
+      "after": [
+        "food"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-joc-sweet-tamagoyaki",
+      "title": "Just One Cookbook｜日式厚蛋烧的层叠技巧",
+      "before": [
+        "food"
+      ],
+      "after": [
+        "food"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-hani-terraces",
+      "title": "红河哈尼梯田：森林、水系与稻田共同形成的景观",
+      "before": [
+        "geography",
+        "history",
+        "engineering"
+      ],
+      "after": [
+        "geography",
+        "history",
+        "tech"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-cappadocia",
+      "title": "卡帕多奇亚：火山岩中的洞穴城市",
+      "before": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "after": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-venice",
+      "title": "威尼斯及其潟湖：海上的城市如何形成",
+      "before": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "after": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-kyoto",
+      "title": "古京都的历史遗迹：寺院、木构与庭园",
+      "before": [
+        "geography",
+        "architecture",
+        "history",
+        "art"
+      ],
+      "after": [
+        "geography",
+        "architecture",
+        "history",
+        "art"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-times-square",
+      "title": "EarthCam｜在纽约时代广场观察城市日常",
+      "before": [
+        "geography"
+      ],
+      "after": [
+        "geography"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-dollar-street",
+      "title": "Dollar Street｜不同国家家庭的日常生活",
+      "before": [
+        "geography"
+      ],
+      "after": [
+        "geography",
+        "society"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-true-size",
+      "title": "The True Size Of｜拖动地图比较国家真实大小",
+      "before": [
+        "geography",
+        "science"
+      ],
+      "after": [
+        "geography",
+        "math"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-machu-picchu",
+      "title": "Smarthistory｜走进马丘比丘的城市空间",
+      "before": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "after": [
+        "geography",
+        "architecture",
+        "history"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-japan-islands-pod",
+      "title": "如此城市｜在日本离岛重新理解地方生活",
+      "before": [
+        "geography",
+        "interview"
+      ],
+      "after": [
+        "geography",
+        "society"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-danxia-cctv",
+      "title": "央视纪录片｜碧水丹山",
+      "before": [
+        "geography",
+        "documentary",
+        "science"
+      ],
+      "after": [
+        "geography",
+        "science"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-geo-iceland-pod",
+      "title": "泡泡星球｜冰岛环岛旅行的地理与生活观察",
+      "before": [
+        "geography"
+      ],
+      "after": [
+        "geography"
+      ],
+      "primary": "geography",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-yixi-happiness",
+      "title": "孙周兴｜快乐的哲学",
+      "before": [
+        "philosophy",
+        "interview",
+        "reading"
+      ],
+      "after": [
+        "philosophy"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-yixi-highschool",
+      "title": "徐甲彬｜我在高中教哲学",
+      "before": [
+        "philosophy",
+        "interview"
+      ],
+      "after": [
+        "philosophy"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-yixi-kindness",
+      "title": "程乐松｜善待自己是一剂药方（不保证有效）",
+      "before": [
+        "philosophy",
+        "interview"
+      ],
+      "after": [
+        "philosophy"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-stoicism",
+      "title": "斯多葛哲学：德性、外在得失与生活选择",
+      "before": [
+        "philosophy",
+        "reading"
+      ],
+      "after": [
+        "philosophy"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-confucius",
+      "title": "斯坦福哲学百科｜孔子思想",
+      "before": [
+        "philosophy",
+        "history",
+        "reading"
+      ],
+      "after": [
+        "philosophy",
+        "history",
+        "politics"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-sandel-justice-1",
+      "title": "哈佛公开课《公正》第一讲：道德两难",
+      "before": [
+        "philosophy"
+      ],
+      "after": [
+        "philosophy"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-theseus",
+      "title": "忒修斯之船：所有零件换掉后还是原来的吗？",
+      "before": [
+        "philosophy"
+      ],
+      "after": [
+        "philosophy"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-manipulation",
+      "title": "操控、自由选择与道德责任",
+      "before": [
+        "philosophy"
+      ],
+      "after": [
+        "philosophy"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-reading-arguments",
+      "title": "如何阅读哲学：理解观点、论证与反对意见",
+      "before": [
+        "philosophy",
+        "reading"
+      ],
+      "after": [
+        "philosophy",
+        "math"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-phil-pod-socrates",
+      "title": "无用酒馆｜从苏格拉底开始的哲学闲谈",
+      "before": [
+        "philosophy"
+      ],
+      "after": [
+        "philosophy"
+      ],
+      "primary": "philosophy",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-eng-asml-chips",
+      "title": "ASML｜一块微芯片是如何制造出来的",
+      "before": [
+        "engineering",
+        "tech",
+        "science"
+      ],
+      "after": [
+        "tech",
+        "science"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-eng-bridges-move",
+      "title": "Practical Engineering｜桥梁为什么需要移动？",
+      "before": [
+        "engineering",
+        "science",
+        "architecture"
+      ],
+      "after": [
+        "tech",
+        "science",
+        "architecture"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-eng-water-towers",
+      "title": "Practical Engineering｜水塔如何工作",
+      "before": [
+        "engineering",
+        "science"
+      ],
+      "after": [
+        "tech",
+        "science"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-eng-float-glass",
+      "title": "一块平板玻璃是怎样制成的？",
+      "before": [
+        "engineering"
+      ],
+      "after": [
+        "tech"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-eng-pencil-factory",
+      "title": "Process X｜走进日本铅笔制造工厂",
+      "before": [
+        "engineering",
+        "craft"
+      ],
+      "after": [
+        "tech",
+        "craft"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-eng-glass-pitcher",
+      "title": "墨西哥手工玻璃壶：再生玻璃的成形过程",
+      "before": [
+        "engineering",
+        "craft",
+        "art"
+      ],
+      "after": [
+        "tech",
+        "craft",
+        "art"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-eng-console-repair",
+      "title": "iFixit｜掌上游戏机的可维修性比较",
+      "before": [
+        "engineering",
+        "tech"
+      ],
+      "after": [
+        "tech"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-curling",
+      "title": "World Curling｜认识冰壶比赛",
+      "before": [
+        "sports"
+      ],
+      "after": [
+        "sports"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-target-archery",
+      "title": "World Archery｜靶场射箭项目如何比赛",
+      "before": [
+        "sports"
+      ],
+      "after": [
+        "sports"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-climbing-pod",
+      "title": "正面连接｜攀岩的身体体验与运动文化",
+      "before": [
+        "sports",
+        "interview"
+      ],
+      "after": [
+        "sports"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-tennis-pod",
+      "title": "得意忘形｜网球（上）",
+      "before": [
+        "sports"
+      ],
+      "after": [
+        "sports"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-outdoor-flow",
+      "title": "Talk三联｜户外运动中的心流体验",
+      "before": [
+        "sports",
+        "psychology"
+      ],
+      "after": [
+        "sports",
+        "psychology"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-ancient-olympics",
+      "title": "嚼一嚼｜从斗兽场到奥运会",
+      "before": [
+        "sports",
+        "history"
+      ],
+      "after": [
+        "sports",
+        "history"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-running-nfb",
+      "title": "NFB｜What Are You Running For? 跑步的意义",
+      "before": [
+        "sports",
+        "documentary"
+      ],
+      "after": [
+        "sports"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-judoka-nfb",
+      "title": "NFB｜Judoka 柔道运动员的训练与生活",
+      "before": [
+        "sports",
+        "documentary"
+      ],
+      "after": [
+        "sports",
+        "people"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-ice-breakers",
+      "title": "NFB｜Ice Breakers 冰球与被忽略的体育历史",
+      "before": [
+        "sports",
+        "documentary",
+        "history"
+      ],
+      "after": [
+        "sports",
+        "history",
+        "society",
+        "people"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-sport-going-distance",
+      "title": "NFB｜Going the Distance 竞技运动员群像",
+      "before": [
+        "sports",
+        "documentary",
+        "film"
+      ],
+      "after": [
+        "sports",
+        "people",
+        "film"
+      ],
+      "primary": "sports",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-evolution-trust",
+      "title": "The Evolution of Trust｜信任的演化",
+      "before": [
+        "games",
+        "psychology"
+      ],
+      "after": [
+        "games",
+        "psychology",
+        "math"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-polygons",
+      "title": "Parable of the Polygons｜小多边形的社会实验",
+      "before": [
+        "games",
+        "psychology"
+      ],
+      "after": [
+        "games",
+        "society",
+        "math"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-wbwwb",
+      "title": "We Become What We Behold｜媒体镜头与群体反应",
+      "before": [
+        "games",
+        "psychology"
+      ],
+      "after": [
+        "games",
+        "psychology",
+        "society"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-quickdraw",
+      "title": "Quick, Draw!｜让AI猜你的涂鸦",
+      "before": [
+        "games",
+        "ai"
+      ],
+      "after": [
+        "games",
+        "ai"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-dark-room",
+      "title": "A Dark Room｜从一间黑暗房间开始的文字冒险",
+      "before": [
+        "games"
+      ],
+      "after": [
+        "games"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-sandspiel",
+      "title": "Sandspiel｜用虚拟沙子、水与植物创造世界",
+      "before": [
+        "games"
+      ],
+      "after": [
+        "games"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-champion-island",
+      "title": "Google Doodle｜冠军岛运动会",
+      "before": [
+        "games"
+      ],
+      "after": [
+        "games"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-infinite-craft",
+      "title": "Infinite Craft｜元素组合的创意沙盒",
+      "before": [
+        "games"
+      ],
+      "after": [
+        "games"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-pacman-doodle",
+      "title": "Google Doodle｜PAC-MAN 三十周年经典迷宫",
+      "before": [
+        "games"
+      ],
+      "after": [
+        "games"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-game-loopy",
+      "title": "LOOPY｜画一个会动的反馈系统",
+      "before": [
+        "games"
+      ],
+      "after": [
+        "games"
+      ],
+      "primary": "games",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-makeup-bili-eye-nana",
+      "title": "nana羊羊羊｜眼妆入门示范",
+      "before": [
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "暂停默认推荐：原证据不足且本轮直接读取受限；保留原ID与历史。"
+    },
+    {
+      "id": "c-makeup-bili-basic-series",
+      "title": "B站｜新手化妆分步骤系列",
+      "before": [
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-makeup-douyin-natural",
+      "title": "抖音｜自然原生感妆容示范",
+      "before": [
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-makeup-douyin-quick-daily",
+      "title": "抖音｜十分钟日常妆容思路",
+      "before": [
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-prepaid-2025",
+      "title": "预付式消费纠纷：健身、美容、培训充值如何适用规则",
+      "before": [
+        "law",
+        "business"
+      ],
+      "after": [
+        "law",
+        "business"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-family-cases-2025",
+      "title": "婚姻家庭纠纷典型案例：房产加名、出资与未成年人保护",
+      "before": [
+        "law"
+      ],
+      "after": [
+        "law"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-estate-administrator",
+      "title": "遗产管理人制度：遗产由谁管理、如何处理",
+      "before": [
+        "law"
+      ],
+      "after": [
+        "law"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-ip-trademark-2025cases",
+      "title": "知识产权案例：描述性用语能不能成为商标",
+      "before": [
+        "law",
+        "business"
+      ],
+      "after": [
+        "law",
+        "business"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-ai-online-cases",
+      "title": "网络与AI服务的侵权责任案例",
+      "before": [
+        "law",
+        "ai"
+      ],
+      "after": [
+        "law",
+        "ai"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-law-lease-service-agreement",
+      "title": "合同叫服务协议，实际可能是租赁吗？",
+      "before": [
+        "law"
+      ],
+      "after": [
+        "law"
+      ],
+      "primary": "law",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-aad-facewash",
+      "title": "怎样温和地洗脸",
+      "before": [
+        "skincare"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-aad-brush-cleaning",
+      "title": "化妆刷怎样清洁与保养",
+      "before": [
+        "skincare",
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-aad-remove-makeup",
+      "title": "卸妆：从化妆品残留到温和清洁",
+      "before": [
+        "skincare",
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-aad-product-testing",
+      "title": "新护肤品如何先观察皮肤反应",
+      "before": [
+        "skincare"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-aad-exfoliation",
+      "title": "去角质是否适合每一种皮肤",
+      "before": [
+        "skincare"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-aad-retinoids",
+      "title": "维A类成分与视黄醇：概念、差异及注意事项",
+      "before": [
+        "skincare"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-aad-lips",
+      "title": "嘴唇干裂时常见护理误区",
+      "before": [
+        "skincare"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-skin-aad-makeup-expiry",
+      "title": "化妆品与防晒用品何时应更换",
+      "before": [
+        "skincare",
+        "makeup"
+      ],
+      "after": [
+        "makeup"
+      ],
+      "primary": "makeup",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-psych-memory-perception",
+      "title": "中科院心理所｜记忆如何影响感知",
+      "before": [
+        "psychology",
+        "science"
+      ],
+      "after": [
+        "psychology",
+        "science"
+      ],
+      "primary": "psychology",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-psych-ai-emotion",
+      "title": "人和多模态模型怎样理解面部表情",
+      "before": [
+        "psychology",
+        "ai"
+      ],
+      "after": [
+        "psychology",
+        "ai"
+      ],
+      "primary": "psychology",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-psych-mind-wandering",
+      "title": "任务难度与走神的脑活动研究",
+      "before": [
+        "psychology",
+        "science"
+      ],
+      "after": [
+        "psychology",
+        "science"
+      ],
+      "primary": "psychology",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-ai-google-embeddings",
+      "title": "Google机器学习速成课｜嵌入向量",
+      "before": [
+        "ai"
+      ],
+      "after": [
+        "ai"
+      ],
+      "primary": "ai",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-ai-hf-transformers-pipeline",
+      "title": "Hugging Face 中文课程｜试用 Transformers 的 pipeline",
+      "before": [
+        "ai"
+      ],
+      "after": [
+        "ai"
+      ],
+      "primary": "ai",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-ai-pair-mental-models",
+      "title": "Google PAIR｜让使用者理解AI产品的能力与边界",
+      "before": [
+        "ai",
+        "business"
+      ],
+      "after": [
+        "ai",
+        "business"
+      ],
+      "primary": "ai",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-photo-nikon-focal-length",
+      "title": "尼康｜焦距为何改变画面范围",
+      "before": [
+        "photo"
+      ],
+      "after": [
+        "photo"
+      ],
+      "primary": "photo",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-photo-adobe-thirds",
+      "title": "Adobe｜三分构图法与何时打破它",
+      "before": [
+        "photo"
+      ],
+      "after": [
+        "photo"
+      ],
+      "primary": "photo",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-style-kci-japonism",
+      "title": "京都服饰文化研究财团｜日本美学与西方时尚",
+      "before": [
+        "style",
+        "art",
+        "history"
+      ],
+      "after": [
+        "style",
+        "art",
+        "history"
+      ],
+      "primary": "style",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-style-va-fashion-gallery",
+      "title": "V&A｜从历史服装观察轮廓与社会风格",
+      "before": [
+        "style",
+        "art",
+        "history"
+      ],
+      "after": [
+        "style",
+        "art",
+        "history"
+      ],
+      "primary": "style",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-style-sari-textiles",
+      "title": "印度纱丽：织造技法与穿着文化",
+      "before": [
+        "style",
+        "craft",
+        "art",
+        "geography"
+      ],
+      "after": [
+        "style",
+        "craft",
+        "art",
+        "geography"
+      ],
+      "primary": "style",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-craft-origami-butterfly",
+      "title": "Origami.me｜折一只立体纸蝴蝶",
+      "before": [
+        "craft"
+      ],
+      "after": [
+        "craft"
+      ],
+      "primary": "craft",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-craft-chain-stitch",
+      "title": "链式刺绣针法：让线条像小链条一样延伸",
+      "before": [
+        "craft"
+      ],
+      "after": [
+        "craft"
+      ],
+      "primary": "craft",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-food-cantonese-steamed-fish",
+      "title": "The Woks of Life｜粤式清蒸鱼",
+      "before": [
+        "food"
+      ],
+      "after": [
+        "food"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-food-miso-soup",
+      "title": "Just One Cookbook｜日式味噌汤与出汁",
+      "before": [
+        "food"
+      ],
+      "after": [
+        "food"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-food-seriouseats-potatoes",
+      "title": "Serious Eats｜怎样让烤土豆外脆内软",
+      "before": [
+        "food",
+        "science"
+      ],
+      "after": [
+        "food",
+        "science"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-food-recipetin-chicken",
+      "title": "RecipeTin Eats｜家用烤箱鸡胸肉",
+      "before": [
+        "food"
+      ],
+      "after": [
+        "food"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-food-joc-onigiri",
+      "title": "Just One Cookbook｜日式饭团的形状与馅料",
+      "before": [
+        "food"
+      ],
+      "after": [
+        "food"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-food-woks-mapotofu",
+      "title": "The Woks of Life｜麻婆豆腐的香味层次",
+      "before": [
+        "food"
+      ],
+      "after": [
+        "food"
+      ],
+      "primary": "food",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-music-vivaldi-spring",
+      "title": "维瓦尔第《四季·春》第一乐章",
+      "before": [
+        "music"
+      ],
+      "after": [
+        "music"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-music-satie-gymnopedie",
+      "title": "萨蒂《第一号吉诺佩迪》",
+      "before": [
+        "music"
+      ],
+      "after": [
+        "music"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-music-ravel-bolero",
+      "title": "拉威尔《波莱罗》：历史录音",
+      "before": [
+        "music"
+      ],
+      "after": [
+        "music"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-music-cctv-guoyue-20260831",
+      "title": "央视《风华国乐》｜传统器乐与现代编配",
+      "before": [
+        "music"
+      ],
+      "after": [
+        "music"
+      ],
+      "primary": "music",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-film-nfb-unlaced",
+      "title": "NFB｜Unlaced：纸雕定格动画",
+      "before": [
+        "film",
+        "art"
+      ],
+      "after": [
+        "film",
+        "art"
+      ],
+      "primary": "film",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-film-nfb-pinscreen",
+      "title": "NFB｜Pinscreen：针幕动画如何制作",
+      "before": [
+        "film",
+        "documentary",
+        "art"
+      ],
+      "after": [
+        "film",
+        "art"
+      ],
+      "primary": "film",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-arch-shanghai-jiaotong-library",
+      "title": "上海交大包玉刚图书馆空间改造",
+      "before": [
+        "architecture",
+        "engineering"
+      ],
+      "after": [
+        "architecture",
+        "tech"
+      ],
+      "primary": "architecture",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-business-pod-pmf-growth",
+      "title": "最小单位｜PMF、获客与真正的需求",
+      "before": [
+        "business"
+      ],
+      "after": [
+        "business"
+      ],
+      "primary": "business",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-business-pod-xiaoyuzhou-model",
+      "title": "商业就是这样 Vol.185｜小宇宙就是这样",
+      "before": [
+        "business",
+        "interview"
+      ],
+      "after": [
+        "business"
+      ],
+      "primary": "business",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-tech-ifixit-laptop-scores",
+      "title": "iFixit｜笔记本电脑可维修性比较",
+      "before": [
+        "tech",
+        "engineering"
+      ],
+      "after": [
+        "tech"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-tech-ifixit-iphone18-camera",
+      "title": "iFixit｜手机可变光圈结构拆解",
+      "before": [
+        "tech",
+        "engineering"
+      ],
+      "after": [
+        "tech"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-tech-imi-regenerative-braking",
+      "title": "汽车技术｜电动车怎样回收制动能量",
+      "before": [
+        "tech",
+        "engineering",
+        "science"
+      ],
+      "after": [
+        "tech",
+        "science"
+      ],
+      "primary": "tech",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-reading-alice",
+      "title": "刘易斯·卡罗尔《爱丽丝漫游奇境》",
+      "before": [
+        "reading"
+      ],
+      "after": [
+        "literature"
+      ],
+      "primary": "literature",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    },
+    {
+      "id": "c-reading-taohua",
+      "title": "陶渊明《桃花源记并诗》",
+      "before": [
+        "reading",
+        "history"
+      ],
+      "after": [
+        "literature",
+        "history"
+      ],
+      "primary": "literature",
+      "decision": "按既有实质核验记录复审探索适用性与归属；保留原审核日期/依据，不声称本次逐一重看原作品。"
+    }
+  ],
+  "originalHold": [
+    "c-makeup-bili-eye-nana"
+  ],
+  "stockBeforeNew": [
+    {
+      "id": "history",
+      "name": "历史与文明",
+      "count": 17,
+      "missing": 0
+    },
+    {
+      "id": "geography",
+      "name": "地理与世界文化",
+      "count": 14,
+      "missing": 0
+    },
+    {
+      "id": "politics",
+      "name": "政治与国际关系",
+      "count": 1,
+      "missing": 9
+    },
+    {
+      "id": "law",
+      "name": "法律与社会规则",
+      "count": 10,
+      "missing": 0
+    },
+    {
+      "id": "society",
+      "name": "社会与公共生活",
+      "count": 7,
+      "missing": 3
+    },
+    {
+      "id": "economics",
+      "name": "经济与金融",
+      "count": 0,
+      "missing": 10
+    },
+    {
+      "id": "business",
+      "name": "商业与机会探索",
+      "count": 11,
+      "missing": 0
+    },
+    {
+      "id": "psychology",
+      "name": "心理学与人类行为",
+      "count": 9,
+      "missing": 1
+    },
+    {
+      "id": "philosophy",
+      "name": "哲学与思想",
+      "count": 10,
+      "missing": 0
+    },
+    {
+      "id": "people",
+      "name": "人物与人生探索",
+      "count": 8,
+      "missing": 2
+    },
+    {
+      "id": "language",
+      "name": "语言与文字文化",
+      "count": 0,
+      "missing": 10
+    },
+    {
+      "id": "science",
+      "name": "自然科学",
+      "count": 21,
+      "missing": 0
+    },
+    {
+      "id": "math",
+      "name": "数学与逻辑",
+      "count": 4,
+      "missing": 6
+    },
+    {
+      "id": "health",
+      "name": "人体、医学与健康",
+      "count": 0,
+      "missing": 10
+    },
+    {
+      "id": "tech",
+      "name": "科技与工程",
+      "count": 17,
+      "missing": 0
+    },
+    {
+      "id": "ai",
+      "name": "AI与数字技术",
+      "count": 10,
+      "missing": 0
+    },
+    {
+      "id": "literature",
+      "name": "文学与写作",
+      "count": 3,
+      "missing": 7
+    },
+    {
+      "id": "art",
+      "name": "视觉艺术与设计",
+      "count": 26,
+      "missing": 0
+    },
+    {
+      "id": "music",
+      "name": "音乐与声音艺术",
+      "count": 10,
+      "missing": 0
+    },
+    {
+      "id": "film",
+      "name": "电影与影视艺术",
+      "count": 10,
+      "missing": 0
+    },
+    {
+      "id": "stage",
+      "name": "戏剧与舞台艺术",
+      "count": 0,
+      "missing": 10
+    },
+    {
+      "id": "architecture",
+      "name": "建筑与空间设计",
+      "count": 10,
+      "missing": 0
+    },
+    {
+      "id": "photo",
+      "name": "摄影与影像创作",
+      "count": 8,
+      "missing": 2
+    },
+    {
+      "id": "craft",
+      "name": "手工与创意实践",
+      "count": 11,
+      "missing": 0
+    },
+    {
+      "id": "style",
+      "name": "时尚与个人风格",
+      "count": 10,
+      "missing": 0
+    },
+    {
+      "id": "makeup",
+      "name": "美容与皮肤管理",
+      "count": 17,
+      "missing": 0
+    },
+    {
+      "id": "food",
+      "name": "美食与饮食文化",
+      "count": 10,
+      "missing": 0
+    },
+    {
+      "id": "home",
+      "name": "家居与日常生活",
+      "count": 0,
+      "missing": 10
+    },
+    {
+      "id": "sports",
+      "name": "体育与运动文化",
+      "count": 11,
+      "missing": 0
+    },
+    {
+      "id": "games",
+      "name": "游戏与互动娱乐",
+      "count": 10,
+      "missing": 0
+    }
+  ],
+  "publishReady": false
+}

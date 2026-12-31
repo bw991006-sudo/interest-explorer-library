@@ -6428,6 +6428,844 @@
       "legacyCategoryIds": [
         "reading"
       ]
+    },
+    {
+      "id": "c-un-bodies",
+      "title": "联合国的六个主要机构分别做什么",
+      "url": "https://www.un.org/en/about-us/main-bodies",
+      "publisher": "United Nations",
+      "categoryIds": [
+        "politics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从大会、安理会到国际法院，理解国际组织内不同机构的分工。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从大会、安理会到国际法院，理解国际组织内不同机构的分工。",
+        "scope": "原站索引正文明确列出机构、代表机制与主要职责；直接打开另一语言路径受限，以同源正文索引复核。",
+        "evidenceUrl": "https://www.un.org/en/about-us/main-bodies",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.un.org/en/about-us/main-bodies",
+            "title": "联合国的六个主要机构分别做什么",
+            "reason": "原站索引正文明确列出机构、代表机制与主要职责；直接打开另一语言路径受限，以同源正文索引复核。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-schengen",
+      "title": "申根区为什么可以跨境而少设内部边检",
+      "url": "https://www.consilium.europa.eu/en/policies/schengen-area/",
+      "publisher": "Council of the European Union",
+      "categoryIds": [
+        "politics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从申根制度理解国家间人员流动、共同外部边境和内部边检例外。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从申根制度理解国家间人员流动、共同外部边境和内部边检例外。",
+        "scope": "已查阅官方专题正文及具体章节；不是实时签证或通关建议。",
+        "evidenceUrl": "https://www.consilium.europa.eu/en/policies/schengen-area/",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-asean-timor",
+      "title": "东帝汶加入东盟：从申请到正式成员",
+      "url": "https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/",
+      "publisher": "ASEAN",
+      "categoryIds": [
+        "politics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "以真实扩员案例观察区域组织的准入和协商过程。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "以真实扩员案例观察区域组织的准入和协商过程。",
+        "scope": "官方2025-10-26事件正文索引载有2011年申请、2022年观察员资格及2023年路线图；直接打开受限。",
+        "evidenceUrl": "https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/",
+            "title": "东帝汶加入东盟：从申请到正式成员",
+            "reason": "官方2025-10-26事件正文索引载有2011年申请、2022年观察员资格及2023年路线图；直接打开受限。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-un-peacekeeping",
+      "title": "联合国维和行动是什么",
+      "url": "https://peacekeeping.un.org/zh/node/132245",
+      "publisher": "联合国维持和平行动",
+      "categoryIds": [
+        "politics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "了解维和任务的基本原则、政治协调与保护平民等职责。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "了解维和任务的基本原则、政治协调与保护平民等职责。",
+        "scope": "核对中文官方页面正文索引中的原则和职责，不把页面任务数量视为最新统计。",
+        "evidenceUrl": "https://peacekeeping.un.org/zh/node/132245",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://peacekeeping.un.org/zh/node/132245",
+            "title": "联合国维和行动是什么",
+            "reason": "核对中文官方页面正文索引中的原则和职责，不把页面任务数量视为最新统计。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-swiss-initiative",
+      "title": "瑞士直接民主：联邦公民倡议",
+      "url": "https://www.ch.ch/en/political-system/political-rights/initiatives/what-is-a-federal-popular-initiative/",
+      "publisher": "Swiss Confederation",
+      "categoryIds": [
+        "politics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过宪法倡议的历史和制度，了解不同政治参与形式。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过宪法倡议的历史和制度，了解不同政治参与形式。",
+        "scope": "已读瑞士官方解释中的制度性质、历史及宪法层级；不涉及个人投票指导。",
+        "evidenceUrl": "https://www.ch.ch/en/political-system/political-rights/initiatives/what-is-a-federal-popular-initiative/",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-paris-agreement",
+      "title": "巴黎协定如何组织国际气候合作",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+      "publisher": "UNFCCC",
+      "categoryIds": [
+        "politics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "观察国际协定、各国自主贡献与定期评估机制如何相互连接。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "观察国际协定、各国自主贡献与定期评估机制如何相互连接。",
+        "scope": "已读公约秘书处解释，区分2015年通过与2016年生效；不以旧页面成员数作为实时消息。",
+        "evidenceUrl": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-wto-explained",
+      "title": "世界贸易组织究竟做什么",
+      "url": "https://www.wto.org/English/thewto_e/whatis_e/whatis_e.htm",
+      "publisher": "World Trade Organization",
+      "categoryIds": [
+        "politics",
+        "economics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "理解国际贸易规则、谈判与成员间协调机制。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "理解国际贸易规则、谈判与成员间协调机制。",
+        "scope": "已读官方说明；机构自身对宗旨的表述，非对具体争端的独立评价。",
+        "evidenceUrl": "https://www.wto.org/English/thewto_e/whatis_e/whatis_e.htm",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-uk-bill",
+      "title": "一项英国议会法案怎样成为法律",
+      "url": "https://www.parliament.uk/about/how/laws/passage-bill/",
+      "publisher": "UK Parliament",
+      "categoryIds": [
+        "politics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "观察两院审议、修正和批准的制度流程。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "观察两院审议、修正和批准的制度流程。",
+        "scope": "核对议会原站正文索引和议事程序说明；用于制度比较，不作英国法律意见。",
+        "evidenceUrl": "https://www.parliament.uk/about/how/laws/passage-bill/",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.parliament.uk/about/how/laws/passage-bill/",
+            "title": "一项英国议会法案怎样成为法律",
+            "reason": "核对议会原站正文索引和议事程序说明；用于制度比较，不作英国法律意见。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-mofcom-services",
+      "title": "跨境服务贸易负面清单：政策为何这样设计",
+      "url": "https://www.mofcom.gov.cn/zcjd/zhsw/art/2024/art_a0059dcf9ae24ea5a818df39fb893a9f.html",
+      "publisher": "商务部",
+      "categoryIds": [
+        "politics",
+        "economics"
+      ],
+      "primaryCategoryId": "politics",
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "region": "CN",
+      "minutes": null,
+      "description": "从2024年全国版与自贸试验区版答记者问认识制度型开放。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从2024年全国版与自贸试验区版答记者问认识制度型开放。",
+        "scope": "已读2024-03-25官方解读；属历史政策案例，不替代当前清单或合规审查。",
+        "evidenceUrl": "https://www.mofcom.gov.cn/zcjd/zhsw/art/2024/art_a0059dcf9ae24ea5a818df39fb893a9f.html",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-boe-money",
+      "title": "银行如何创造货币",
+      "url": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+      "publisher": "Bank of England",
+      "categoryIds": [
+        "economics"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "用贷款和银行账户的例子认识存款货币怎样产生和消失。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "用贷款和银行账户的例子认识存款货币怎样产生和消失。",
+        "scope": "已读贷款、偿还、存款货币和监管约束的解释；英国示例不直接等同中国制度。",
+        "evidenceUrl": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-imf-inflation",
+      "title": "通胀：价格上涨意味着什么",
+      "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+      "publisher": "IMF / Ceyda Oner",
+      "categoryIds": [
+        "economics"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "区分名义收入、购买力、价格指数与不同价格的调整速度。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "区分名义收入、购买力、价格指数与不同价格的调整速度。",
+        "scope": "已读2019年原文结构化正文，覆盖CPI、核心通胀和购买力；非实时通胀数据。",
+        "evidenceUrl": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-econlib-comparative",
+      "title": "比较优势：为什么擅长所有事情仍可能需要分工",
+      "url": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+      "publisher": "Econlib",
+      "categoryIds": [
+        "economics"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从具体分工例子理解机会成本，而非只比较绝对生产效率。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从具体分工例子理解机会成本，而非只比较绝对生产效率。",
+        "scope": "核对比较优势主题正文和机会成本例子；用作概念讨论。",
+        "evidenceUrl": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-owid-growth",
+      "title": "经济增长和生活条件到底有什么关系",
+      "url": "https://ourworldindata.org/what-is-economic-growth",
+      "publisher": "Our World in Data / Max Roser",
+      "categoryIds": [
+        "economics",
+        "society"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "用商品服务的可获得性和历史生活条件理解经济增长与衡量局限。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "用商品服务的可获得性和历史生活条件理解经济增长与衡量局限。",
+        "scope": "已读文章的核心定义、衡量困难及生活条件叙述；可分段阅读。",
+        "evidenceUrl": "https://ourworldindata.org/what-is-economic-growth",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-owid-trade",
+      "title": "全球贸易如何变化：历史图表",
+      "url": "https://ourworldindata.org/trade-and-globalization",
+      "publisher": "Our World in Data",
+      "categoryIds": [
+        "economics"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "用历史统计图观察贸易规模、全球化以及不同地区之间的联系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "用历史统计图观察贸易规模、全球化以及不同地区之间的联系。",
+        "scope": "核对原站专题正文、图表与2025年更新说明；数据随来源更新，不代表固定结论。",
+        "evidenceUrl": "https://ourworldindata.org/trade-and-globalization",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-compound-calculator",
+      "title": "复利计算器：时间与假设利率的关系",
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+      "publisher": "Investor.gov / SEC",
+      "categoryIds": [
+        "economics",
+        "math"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "interactive",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "改变本金、投入、期限与假设收益率，观察复利关系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2027-01-01",
+        "reason": "改变本金、投入、期限与假设收益率，观察复利关系。",
+        "scope": "已核对监管机构实际计算器及参数；未操作真机，假设收益不是保证或投资建议。",
+        "evidenceUrl": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "flexible"
+    },
+    {
+      "id": "c-menu-econ",
+      "title": "菜单经济学：为什么商家不随时改价",
+      "url": "https://www.xiaoyuzhoufm.com/episode/660de07b6881bd2df33ec215",
+      "publisher": "商业就是这样 / 肖文杰、约小亚",
+      "categoryIds": [
+        "economics"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "podcast",
+      "language": "zh",
+      "access": "unknown",
+      "region": "CN",
+      "minutes": {
+        "min": 29,
+        "max": 29,
+        "estimated": false
+      },
+      "description": "从餐厅菜单、超市价签与动态定价理解价格黏性。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从餐厅菜单、超市价签与动态定价理解价格黏性。",
+        "scope": "核对单集29分钟、完整简介、时间轴及曼昆原论文延伸入口；未完整试听。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/660de07b6881bd2df33ec215",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.xiaoyuzhoufm.com/episode/660de07b6881bd2df33ec215",
+            "title": "菜单经济学：为什么商家不随时改价",
+            "reason": "核对单集29分钟、完整简介、时间轴及曼昆原论文延伸入口；未完整试听。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-book-pricing",
+      "title": "书为什么会把价格直接印在书上",
+      "url": "https://www.xiaoyuzhoufm.com/episode/655e895e210b96d2e59e7a1a",
+      "publisher": "商业就是这样",
+      "categoryIds": [
+        "economics",
+        "business"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "podcast",
+      "language": "zh",
+      "access": "unknown",
+      "region": "CN",
+      "minutes": {
+        "min": 32,
+        "max": 32,
+        "estimated": false
+      },
+      "description": "从图书印刷定价与折扣讨论市场价格形成及零售模式。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从图书印刷定价与折扣讨论市场价格形成及零售模式。",
+        "scope": "核对32分钟单集简介及时间轴，未完整试听；不作各国现行定价法规依据。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/655e895e210b96d2e59e7a1a",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.xiaoyuzhoufm.com/episode/655e895e210b96d2e59e7a1a",
+            "title": "书为什么会把价格直接印在书上",
+            "reason": "核对32分钟单集简介及时间轴，未完整试听；不作各国现行定价法规依据。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-boe-interest",
+      "title": "利率是什么：储蓄、借贷和经济",
+      "url": "https://www.bankofengland.co.uk/explainers/what-are-interest-rates",
+      "publisher": "Bank of England",
+      "categoryIds": [
+        "economics"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "理解借款成本、储蓄报酬及中央银行利率的传导。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "理解借款成本、储蓄报酬及中央银行利率的传导。",
+        "scope": "已读2026-12-17更新的官方解释；不提供个人产品建议。",
+        "evidenceUrl": "https://www.bankofengland.co.uk/explainers/what-are-interest-rates",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-core-market",
+      "title": "市场怎样传递信息：印度渔业与价格机制",
+      "url": "https://books.core-econ.org/the-economy-v1/book/text/11.html",
+      "publisher": "CORE Econ",
+      "categoryIds": [
+        "economics"
+      ],
+      "primaryCategoryId": "economics",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从渔民寻找买家和鱼价差异的案例进入价格机制、经济租与市场动态。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从渔民寻找买家和鱼价差异的案例进入价格机制、经济租与市场动态。",
+        "scope": "已读第11单元介绍、渔业案例与主要概念；章节较长，自主选择片段，不要求学完整门课。",
+        "evidenceUrl": "https://books.core-econ.org/the-economy-v1/book/text/11.html",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-birthday-problem",
+      "title": "生日悖论：为什么相同生日并不罕见",
+      "url": "https://mathworld.wolfram.com/BirthdayProblem.html",
+      "publisher": "Wolfram MathWorld",
+      "categoryIds": [
+        "math"
+      ],
+      "primaryCategoryId": "math",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "用组合概率解释小群体内生日重复的概率，比较直觉和数学。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "用组合概率解释小群体内生日重复的概率，比较直觉和数学。",
+        "scope": "已核对数学百科具体条目及公式；留意生日分布假设。",
+        "evidenceUrl": "https://mathworld.wolfram.com/BirthdayProblem.html",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-eigenvectors",
+      "title": "特征向量与特征值的几何直觉",
+      "url": "https://www.3blue1brown.com/lessons/eigenvalues/",
+      "publisher": "3Blue1Brown / Grant Sanderson",
+      "categoryIds": [
+        "math"
+      ],
+      "primaryCategoryId": "math",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "通过线性变换可视化重新理解不改变方向的向量与缩放关系。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "通过线性变换可视化重新理解不改变方向的向量与缩放关系。",
+        "scope": "已读作者原始课文及先备线性变换说明；有图文与视频入口，未完整播放视频。",
+        "evidenceUrl": "https://www.3blue1brown.com/lessons/eigenvalues/",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-seeing-probability",
+      "title": "看见统计：概率、期望与方差",
+      "url": "https://seeing-theory.brown.edu/basic-probability/cn.html",
+      "publisher": "Seeing Theory / Brown University",
+      "categoryIds": [
+        "math"
+      ],
+      "primaryCategoryId": "math",
+      "format": "interactive",
+      "language": "zh",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "利用掷硬币、骰子和抽牌图形体验随机变量及其分布。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2027-01-01",
+        "reason": "利用掷硬币、骰子和抽牌图形体验随机变量及其分布。",
+        "scope": "已读中文交互页面各节说明与操作入口；未进行移动端实操。",
+        "evidenceUrl": "https://seeing-theory.brown.edu/basic-probability/cn.html",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "flexible"
+    },
+    {
+      "id": "c-simpson",
+      "title": "辛普森悖论：汇总数据为什么可能反转结论",
+      "url": "https://plato.stanford.edu/entries/paradox-simpson/",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "categoryIds": [
+        "math"
+      ],
+      "primaryCategoryId": "math",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从分组与总体相关性反转进入统计解释和因果推断。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从分组与总体相关性反转进入统计解释和因果推断。",
+        "scope": "核对条目2026-06-06修订、概念及案例章节；可只读前两节或深入理论，不作为医疗研究结论。",
+        "evidenceUrl": "https://plato.stanford.edu/entries/paradox-simpson/",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-monty-hall",
+      "title": "三门问题：为什么应该考虑换门",
+      "url": "https://mathworld.wolfram.com/MontyHallProblem.html",
+      "publisher": "Wolfram MathWorld",
+      "categoryIds": [
+        "math"
+      ],
+      "primaryCategoryId": "math",
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "region": "overseas",
+      "minutes": null,
+      "description": "在主持人知道奖品位置并按特定规则开门的情境下理解条件概率。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "在主持人知道奖品位置并按特定规则开门的情境下理解条件概率。",
+        "scope": "核对原条目三门情境、概率和推广条件。",
+        "evidenceUrl": "https://mathworld.wolfram.com/MontyHallProblem.html",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "content"
+      },
+      "sessionMode": "segment"
+    },
+    {
+      "id": "c-language-thought",
+      "title": "语言会怎样影响我们思考",
+      "url": "https://www.ted.com/talks/lera_boroditsky_how_language_shapes_the_way_we_think",
+      "publisher": "TED / Lera Boroditsky",
+      "categoryIds": [
+        "language",
+        "psychology"
+      ],
+      "primaryCategoryId": "language",
+      "format": "video",
+      "language": "en",
+      "access": "unknown",
+      "region": "overseas",
+      "minutes": null,
+      "description": "从不同语言的空间方向和颜色表达理解语言与认知的关联。",
+      "resourceId": null,
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2027-01-01",
+        "reason": "从不同语言的空间方向和颜色表达理解语言与认知的关联。",
+        "scope": "核对TEDWomen 2017原演讲页、认知科学家署名及具体例子；未完整观看，不将演讲概括成语言决定思想。",
+        "evidenceUrl": "https://www.ted.com/talks/lera_boroditsky_how_language_shapes_the_way_we_think",
+        "fit": "自主兴趣探索；可按兴趣选择片段，不要求输出",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核资源及公开入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "url": "https://www.ted.com/talks/lera_boroditsky_how_language_shapes_the_way_we_think",
+            "title": "语言会怎样影响我们思考",
+            "reason": "核对TEDWomen 2017原演讲页、认知科学家署名及具体例子；未完整观看，不将演讲概括成语言决定思想。"
+          }
+        ]
+      },
+      "sessionMode": "segment"
     }
   ]
 }

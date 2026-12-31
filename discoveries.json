@@ -1,0 +1,819 @@
+{
+  "schemaVersion": 1,
+  "release": "1.0.0",
+  "updatedAt": "2026-12-31",
+  "description": "未知兴趣主题；ready=false 是待补充的主题，不参与默认直达盲盒。",
+  "items": [
+    {
+      "id": "d-deep-ocean",
+      "title": "深海生物",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [
+        "c-deep-sea"
+      ],
+      "resourceIds": [],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-astronomy",
+      "title": "天文学",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-nasa-apod",
+        "r-phet"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-botany",
+      "title": "植物识别",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-iplant",
+        "r-iplant-app"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-wildlife",
+      "title": "野生动物保护",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [
+        "c-otters"
+      ],
+      "resourceIds": [],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-natural-selection",
+      "title": "自然选择",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-phet"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-gemstones",
+      "title": "珠宝与矿物",
+      "categoryIds": [
+        "art"
+      ],
+      "contentIds": [
+        "c-ruby",
+        "c-corundum"
+      ],
+      "resourceIds": [
+        "r-gia"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-archaeology",
+      "title": "考古与文明起源",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [
+        "c-archaeology-china"
+      ],
+      "resourceIds": [
+        "r-national-museum-video"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-bronze",
+      "title": "青铜器与冶铸",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [
+        "c-bronze-city"
+      ],
+      "resourceIds": [
+        "r-digital-palace"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-paintings",
+      "title": "古代绘画",
+      "categoryIds": [
+        "art"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-digital-palace"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-museum",
+      "title": "世界博物馆",
+      "categoryIds": [
+        "art"
+      ],
+      "contentIds": [
+        "c-art-trip-intro",
+        "c-art-trip-chendanqing"
+      ],
+      "resourceIds": [
+        "r-google-arts",
+        "r-shanghai-museum"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-radio",
+      "title": "世界电台",
+      "categoryIds": [
+        "music"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-radio-garden"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-street-view",
+      "title": "随机街景旅行",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-mapcrunch"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-architecture",
+      "title": "建筑与空间美学",
+      "categoryIds": [
+        "architecture"
+      ],
+      "contentIds": [
+        "c-architecture-portfolio",
+        "c-arch-shanghai"
+      ],
+      "resourceIds": [
+        "r-archdaily",
+        "r-gooood"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-symphony",
+      "title": "交响曲鉴赏",
+      "categoryIds": [
+        "music"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-chenli-music"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-film-language",
+      "title": "影视语言",
+      "categoryIds": [
+        "film"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-film-mooc"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-visual-ai",
+      "title": "AI动态图像",
+      "categoryIds": [
+        "ai"
+      ],
+      "contentIds": [
+        "c-runway-motion"
+      ],
+      "resourceIds": [
+        "r-media-storm-ai"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-legal-ideas",
+      "title": "法律思想与规则",
+      "categoryIds": [
+        "law"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-law-database",
+        "r-court-cases"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-science-history",
+      "title": "发明与科技史",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-science-history"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-cognitive-bias",
+      "title": "认知偏差",
+      "categoryIds": [
+        "psychology"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-cas-psychology"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-traditional-craft",
+      "title": "传统工艺",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-ich"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-ornaments",
+      "title": "首饰与审美",
+      "categoryIds": [
+        "style"
+      ],
+      "contentIds": [
+        "c-royal-ruby"
+      ],
+      "resourceIds": [
+        "r-gia"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-cosmos-photo",
+      "title": "天文摄影",
+      "categoryIds": [
+        "photo"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-nasa-apod"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-physics",
+      "title": "生活物理实验",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-phet"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-city-history",
+      "title": "城市历史",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [
+        "c-arch-shanghai"
+      ],
+      "resourceIds": [
+        "r-national-museum-video"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-geology",
+      "title": "地质与矿物",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [
+        "c-corundum"
+      ],
+      "resourceIds": [],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-birding",
+      "title": "观鸟",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-insects",
+      "title": "昆虫世界",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-weather",
+      "title": "气象学",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-evolution",
+      "title": "人类演化",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-fossils",
+      "title": "古生物",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-mythology",
+      "title": "神话传说",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-religion-culture",
+      "title": "宗教文化",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-ancient-writing",
+      "title": "古文字",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-ethnography",
+      "title": "世界民族与民俗",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-language-origin",
+      "title": "语言起源",
+      "categoryIds": [
+        "history"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-fashion-history",
+      "title": "服饰历史",
+      "categoryIds": [
+        "style"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-perfume",
+      "title": "香水与嗅觉",
+      "categoryIds": [
+        "style"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-watches",
+      "title": "钟表机械",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-floral",
+      "title": "花艺",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-ceramics",
+      "title": "陶瓷",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-digital-palace",
+        "r-ich"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-calligraphy",
+      "title": "书法",
+      "categoryIds": [
+        "art"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-digital-palace"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-furniture",
+      "title": "家具设计",
+      "categoryIds": [
+        "architecture"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-gardens",
+      "title": "园林艺术",
+      "categoryIds": [
+        "architecture"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-color",
+      "title": "色彩美学",
+      "categoryIds": [
+        "art"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-style-color"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-aviation",
+      "title": "航空",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-car-design",
+      "title": "汽车设计",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-railway",
+      "title": "铁路",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-robotics",
+      "title": "机器人",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-bridge",
+      "title": "桥梁建筑",
+      "categoryIds": [
+        "architecture"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-industrial-design",
+      "title": "工业设计",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-materials",
+      "title": "材料科学",
+      "categoryIds": [
+        "science"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-coffee",
+      "title": "咖啡文化",
+      "categoryIds": [
+        "food"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-tea",
+      "title": "茶文化",
+      "categoryIds": [
+        "food"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-baking",
+      "title": "烘焙",
+      "categoryIds": [
+        "food"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-spices",
+      "title": "香料",
+      "categoryIds": [
+        "food"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-world-food",
+      "title": "世界料理",
+      "categoryIds": [
+        "food"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-food-science",
+      "title": "食品科学",
+      "categoryIds": [
+        "food"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-guokr"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-sound-art",
+      "title": "声音艺术",
+      "categoryIds": [
+        "music"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-soundtrack",
+      "title": "电影配乐",
+      "categoryIds": [
+        "music"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-3d",
+      "title": "3D建模",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-animation",
+      "title": "动画制作",
+      "categoryIds": [
+        "ai"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-illustration",
+      "title": "插画",
+      "categoryIds": [
+        "art"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-miniature",
+      "title": "微缩模型",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-woodwork",
+      "title": "木工",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    },
+    {
+      "id": "d-creative-coding",
+      "title": "创意编程",
+      "categoryIds": [
+        "ai"
+      ],
+      "contentIds": [],
+      "resourceIds": [
+        "r-neal"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-leather",
+      "title": "皮具制作",
+      "categoryIds": [
+        "craft"
+      ],
+      "contentIds": [],
+      "resourceIds": [],
+      "status": "active",
+      "ready": false
+    }
+  ]
+}

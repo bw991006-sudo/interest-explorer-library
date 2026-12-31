@@ -30,7 +30,7 @@
     "directDiscoveries": 20,
     "featured": 2
   },
-  "reviewScope": "V1.6.0独立审核草案：原162条L2及6条L1按既有审核记录复核，重点重查原文；新增74条具体内容；各方向库存初步达标，尚需最终联合验收，禁止正式导入。",
+  "reviewScope": "V1.6.0最终审核草案：74条新增资源逐项尝试重开，60条取得原页面内容、14条以原机构正文索引或官方节目资料核对；162条旧内容与6条入口保留原有审核历史，重点重查。30方向库存达标；待真机与正式发布，禁止直接导入草案。",
   "syncPolicy": {
     "publishManifestLast": true,
     "requireSameRelease": true,
@@ -436,6 +436,18 @@
       ]
     },
     "publishReady": false,
-    "newConcrete": 74
+    "newConcrete": 74,
+    "finalReview": {
+      "checkedAt": "2027-01-01",
+      "newEntriesReopened": 74,
+      "directPageContent": 60,
+      "officialIndexOrProgramMetadata": 14,
+      "correctedLinks": 4,
+      "oldReview": "162条旧资源及6条入口已按既有审核证据与实质归属复核；本轮重开重点旧条目，不声称重新访问所有旧链接。",
+      "clientSource": "2.8.0 RC6.2",
+      "sourceFingerprint": "3c0761d3 (FNV1a UTF16 without trailing newline)",
+      "devicePlayback": "未测试国内访问、完整音视频播放及iPhone真机；不将网页可读当作可观看。",
+      "publishReady": false
+    }
   }
 }

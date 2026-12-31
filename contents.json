@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.3.0",
+  "release": "1.4.0",
   "updatedAt": "2027-01-01",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -74,132 +74,6 @@
       "sessionMode": "segment"
     },
     {
-      "id": "c-art-trip-intro",
-      "title": "跟着艺术去旅行：和我一起拥抱出发的冲动",
-      "url": "https://www.xiaoyuzhoufm.com/episode/668ce4ae8fcadceb900cbfb0",
-      "publisher": "曾焱／三联中读",
-      "categoryIds": [
-        "art",
-        "interview"
-      ],
-      "format": "podcast",
-      "language": "zh",
-      "access": "unknown",
-      "minutes": {
-        "min": 4,
-        "max": 4,
-        "estimated": false
-      },
-      "description": "了解从博物馆和美术馆展开艺术旅行的方式。",
-      "region": "CN",
-      "resourceId": null,
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "appreciation",
-        "reviewedAt": "2026-12-31",
-        "reason": "艺术记者的节目介绍，适合短时判断是否喜欢博物馆旅行。",
-        "scope": "核对节目页、简介与4分钟时长；未实际播放。",
-        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/668ce4ae8fcadceb900cbfb0",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "c-art-trip-chendanqing",
-      "title": "跟着艺术去旅行：对话陈丹青（下）",
-      "url": "https://xiaoyuzhoufm.com/episode/68311ed641ef875a12ef25ea",
-      "publisher": "跟着艺术去旅行",
-      "categoryIds": [
-        "art",
-        "interview"
-      ],
-      "format": "podcast",
-      "language": "zh",
-      "access": "unknown",
-      "minutes": {
-        "min": 43,
-        "max": 43,
-        "estimated": false
-      },
-      "description": "艺术游历、创作和美术馆建设的故事。",
-      "region": "CN",
-      "resourceId": null,
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "appreciation",
-        "reviewedAt": "2026-12-31",
-        "reason": "画家与艺术写作者讨论美术馆实践，有明确时间轴可选段。",
-        "scope": "核对参与者、节目主题与43分钟时长；未实际播放。",
-        "evidenceUrl": "https://xiaoyuzhoufm.com/episode/68311ed641ef875a12ef25ea",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "c-archaeology-china",
-      "title": "忽左忽右：165 发掘最早的中国",
-      "url": "https://www.xiaoyuzhoufm.com/episode/61c057b8751c0724dbe59dfd",
-      "publisher": "忽左忽右／JustPod",
-      "categoryIds": [
-        "history",
-        "interview"
-      ],
-      "format": "podcast",
-      "language": "zh",
-      "access": "unknown",
-      "minutes": {
-        "min": 94,
-        "max": 94,
-        "estimated": false
-      },
-      "description": "听考古与早期中国文明的谈话。",
-      "region": "CN",
-      "resourceId": "r-huzuo",
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "knowledge",
-        "reviewedAt": "2026-12-31",
-        "reason": "历史写作与考古主题长谈，明确节目来源，适合沉浸探索。",
-        "scope": "核对节目简介、参与者及94分钟时长；未试听全文，不作为最新考古综述。",
-        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/61c057b8751c0724dbe59dfd",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "c-bronze-city",
-      "title": "人文地理：一个博物馆和一座城市·青铜的证明",
-      "url": "https://tv.cctv.com/2017/07/05/VIDEvIKiKkqF0DLMCBzHjCnL170705.shtml",
-      "publisher": "央视网",
-      "categoryIds": [
-        "history",
-        "art",
-        "documentary"
-      ],
-      "format": "video",
-      "language": "zh",
-      "access": "unknown",
-      "minutes": null,
-      "description": "从博物馆展陈认识历史。",
-      "region": "CN",
-      "resourceId": null,
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
       "id": "c-runway-motion",
       "title": "Runway 图生视频提示词指南",
       "url": "https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide",
@@ -236,54 +110,6 @@
       "sessionMode": "segment"
     },
     {
-      "id": "c-architecture-portfolio",
-      "title": "ArchDaily：最佳建筑作品集设计",
-      "url": "https://www.archdaily.com/zh/1182571/zui-jia-jian-zhu-zuo-pin-ji-she-ji",
-      "publisher": "ArchDaily",
-      "categoryIds": [
-        "architecture",
-        "art"
-      ],
-      "format": "article",
-      "language": "zh",
-      "access": "paid",
-      "minutes": {
-        "min": 10,
-        "max": 20,
-        "estimated": true
-      },
-      "description": "欣赏作品集的构图、排版与表达方式。",
-      "region": "overseas",
-      "resourceId": "r-archdaily",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "页面标示订阅者专属，未完整核验；暂不参与默认推荐。"
-    },
-    {
-      "id": "c-arch-shanghai",
-      "title": "谷德设计网：《上海新建筑》",
-      "url": "https://www.gooood.cn/gooood-book-shanghai-modern-architecture.htm",
-      "publisher": "谷德设计网",
-      "categoryIds": [
-        "architecture",
-        "history"
-      ],
-      "format": "article",
-      "language": "zh",
-      "access": "unknown",
-      "minutes": {
-        "min": 5,
-        "max": 15,
-        "estimated": true
-      },
-      "description": "通过书籍介绍了解上海现代建筑案例。",
-      "region": "CN",
-      "resourceId": "r-gooood",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前为图书介绍及推广页，非完整建筑鉴赏内容。"
-    },
-    {
       "id": "c-ruby",
       "title": "GIA：红宝石",
       "url": "https://www.gia.edu/CN/ruby",
@@ -318,31 +144,6 @@
         "depth": "content"
       },
       "sessionMode": "segment"
-    },
-    {
-      "id": "c-royal-ruby",
-      "title": "GIA：皇家红宝石",
-      "url": "https://www.gia.edu/cn/royal-ruby",
-      "publisher": "GIA",
-      "categoryIds": [
-        "art",
-        "science",
-        "history"
-      ],
-      "format": "article",
-      "language": "zh",
-      "access": "free",
-      "minutes": {
-        "min": 5,
-        "max": 10,
-        "estimated": true
-      },
-      "description": "了解红宝石的文化历史与常见处理。",
-      "region": "overseas",
-      "resourceId": "r-gia",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "与较完整的GIA红宝石百科重叠，内容发表于2013年并有商业指导背景；保留以供自选。"
     },
     {
       "id": "c-corundum",
@@ -731,7 +532,7 @@
         "estimated": true
       },
       "sessionMode": "segment",
-      "resourceId": "r-ncpa-classical",
+      "resourceId": null,
       "quality": {
         "profile": "appreciation",
         "reviewedAt": "2026-12-31",
@@ -742,7 +543,8 @@
         "recheckAfter": "2027-12-31",
         "recheckReason": "复核原文访问及内容适用性；经典音乐作品不因年代淘汰",
         "depth": "content"
-      }
+      },
+      "legacySourceId": "r-ncpa-classical"
     },
     {
       "id": "c-music-yixi-tartu",
@@ -1509,6 +1311,888 @@
         "recheckReason": "复核专业证据、适用条件、时效与链接",
         "depth": "content",
         "basis": "辽宁省卫健委2024-07-25转载中国医科大学附属第一医院文章；AAD专业公众防晒说明 https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/choosing-right-sunscreen 辅助核对。一般科普，敏感或患病皮肤需专业评估。"
+      }
+    },
+    {
+      "id": "c-yixi-shang-archaeology",
+      "title": "唐际根｜地下有个商王朝",
+      "url": "https://www.yixi.tv/h5/speech/480/",
+      "publisher": "一席／唐际根",
+      "categoryIds": [
+        "history",
+        "interview"
+      ],
+      "primaryCategoryId": "history",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "description": "通过殷墟与洹北商城的考古故事，认识研究者如何从遗址、陶片和田野调查重建历史。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": "r-yixi",
+      "minutes": {
+        "min": 12,
+        "max": 25,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "讲者有长期田野考古经历，公开讲稿有实际寻找遗址、讨论编年框架的过程，能理解历史证据而非只记年代。",
+        "scope": "读取公开演讲讲稿的相关段落及出土资料说明；作为讲者当时研究经验，不保证涵盖最新考古进展；未核验视频播放。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/480/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-neal-space-scale",
+      "title": "The Size of Space｜宇宙尺度",
+      "url": "https://neal.fun/size-of-space/",
+      "publisher": "Neal Agarwal",
+      "categoryIds": [
+        "science"
+      ],
+      "primaryCategoryId": "science",
+      "format": "interactive",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "description": "沿着不同尺度向外探索，从人和天体到更宏大的宇宙结构，直观感受数量级。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": "r-neal",
+      "minutes": null,
+      "sessionMode": "flexible",
+      "quality": {
+        "profile": "discovery",
+        "reason": "明确作者、独立互动作品和科学图像/星系资料出处，有区别于文字科普的尺度体验。",
+        "scope": "核对互动页面、操作提示及NASA/ESA等图像和观测资料出处；未实际完成交互或验证每个尺度数据及本机加载。",
+        "evidenceUrl": "https://neal.fun/size-of-space/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "原互动作品",
+            "url": "https://neal.fun/size-of-space/",
+            "reason": "具体互动入口、左右/滑动操作与数据来源说明"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-psych-sleep-memory-echo",
+      "title": "中国科学院心理研究所｜睡眠中记忆重激活的“回声”",
+      "url": "https://psych.cas.cn/news/kyjz/202503/t20250318_7560387.html",
+      "publisher": "中国科学院心理研究所／王亮研究组",
+      "categoryIds": [
+        "psychology",
+        "science"
+      ],
+      "primaryCategoryId": "psychology",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "description": "理解慢波睡眠、记忆再激活与不同脑区的协作如何成为记忆研究问题。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 6,
+        "max": 12,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "直接研究团队介绍实验与机制，并指向同行评议论文；适合区分睡眠记忆研究与流行学习偏方。",
+        "scope": "读取2025-03-18研究报道中的实验结果及论文DOI 10.1038/s41467-025-57766-x；不据此保证特定个人记忆效果。",
+        "evidenceUrl": "https://psych.cas.cn/news/kyjz/202503/t20250318_7560387.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-luoxiang-legality-01",
+      "title": "罗翔｜在法律中“名实不符”的危害有多大？罪刑法定（一）",
+      "url": "https://www.bilibili.com/video/BV1PWNWeVETD/",
+      "publisher": "罗翔说刑法",
+      "categoryIds": [
+        "law"
+      ],
+      "primaryCategoryId": "law",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "从罪刑法定原则理解刑事法律如何限制定罪处罚的边界。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": "r-luoxiang",
+      "minutes": null,
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "professional",
+        "reason": "原作者的具体系列节目有明确讨论主题；已直接核对简介涉及的核心法条，提供比案例阅读不同的法律思考入口。",
+        "scope": "核对2025-02-07原视频页、署名及简介，并直接核对官方转载刑法第三条；没有完整播放，未逐一核验视频内其他观点、片长、评论或权限。",
+        "evidenceUrl": "https://www.bilibili.com/video/BV1PWNWeVETD/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "核对专业依据、时效、适用范围及入口",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "罗翔原视频页",
+            "url": "https://www.bilibili.com/video/BV1PWNWeVETD/",
+            "reason": "作品主题及创作者"
+          },
+          {
+            "title": "国家市场监督管理总局网站公布的中华人民共和国刑法",
+            "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_890f1333b6284c3cbb225c3cd2647c4b.html",
+            "reason": "直接核对总则第三条的罪刑法定原则；仅核对视频简介明确的该原则，不推断未观看细节。"
+          }
+        ],
+        "basis": "中国大陆；中华人民共和国刑法第三条，2027-01-01直接核对官方转载条文。一般法学讨论，具体案件须另查现行法与事实。",
+        "professionalChecked26": true,
+        "primarySources26": [
+          {
+            "title": "国家市场监督管理总局网站公布的中华人民共和国刑法",
+            "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_890f1333b6284c3cbb225c3cd2647c4b.html",
+            "reason": "直接核对总则第三条的罪刑法定原则；仅核对视频简介明确的该原则，不推断未观看细节。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-pod-designer-brand-retail",
+      "title": "时尚是怎样｜门店排队，海外打卡，设计师品牌真的“火”了吗？",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6aacbb679d326477816af5bb",
+      "publisher": "时尚是怎样／Alicia",
+      "categoryIds": [
+        "business",
+        "style"
+      ],
+      "primaryCategoryId": "business",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "从设计师品牌、买手店、订货体系与社交媒体渠道，探索原创服装生意的经营逻辑。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 30,
+        "max": 30,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "单集时间轴具体，兼顾品牌创意与渠道商业问题，不是简单种草。",
+        "scope": "核对节目页面、30分钟时长及时间轴；未试听、未独立核实全部行业数据，属于主播观点，关注概念及案例而非投资结论。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/6aacbb679d326477816af5bb",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "小宇宙节目页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6aacbb679d326477816af5bb",
+            "reason": "完整主题、订货和销售渠道讨论、时间轴及作者"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-yixi-ceramic-gui",
+      "title": "郑岩｜陶鬶的故事",
+      "url": "https://yixi.tv/h5/speech/678/",
+      "publisher": "一席／郑岩",
+      "categoryIds": [
+        "art",
+        "history",
+        "craft"
+      ],
+      "primaryCategoryId": "art",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "description": "从一个古代陶器的材料、造型及考古发现，看日常器物如何成为艺术。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": "r-yixi",
+      "minutes": {
+        "min": 12,
+        "max": 25,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "具体器物、不同形制、材料和考古故事形成清晰审美线索，而非抽象艺术定义。",
+        "scope": "阅读公开演讲讲稿中陶鬶形制、发现过程、材料演化段落，原文含图像链接；未核验视频或全部图片真机加载。",
+        "evidenceUrl": "https://yixi.tv/h5/speech/678/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-bach-cello-suite1-prelude",
+      "title": "巴赫｜G大调第一无伴奏大提琴组曲·前奏曲",
+      "url": "https://commons.wikimedia.org/wiki/File%3AJOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.ogg",
+      "publisher": "John Michel／Wikimedia Commons",
+      "categoryIds": [
+        "music"
+      ],
+      "primaryCategoryId": "music",
+      "format": "audio",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "description": "直接听一段无伴奏大提琴，留意单件乐器如何通过连续音型构成音乐空间。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 2.17,
+        "max": 2.17,
+        "estimated": false
+      },
+      "sessionMode": "complete",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "明确原曲、独立录音和2分10秒文件资料；提供短时直接音乐体验，不需要先阅读赏析。",
+        "scope": "核对公开录音文件页的曲目、BWV编号及音频长度；未实际试听，不对演奏质量或真机播放作保证。",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File%3AJOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.ogg",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "具体音频文件页",
+            "url": "https://commons.wikimedia.org/wiki/File%3AJOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.ogg",
+            "reason": "具体曲目、录音来源和2分10秒文件长度"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-nfb-the-sweater",
+      "title": "The Sweater｜冰球球衣",
+      "url": "https://www.nfb.ca/film/sweater/",
+      "publisher": "National Film Board of Canada",
+      "categoryIds": [
+        "film",
+        "history"
+      ],
+      "primaryCategoryId": "film",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "description": "通过一件寄错的冰球球衣欣赏童年幽默、群体认同和加拿大文化。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": null,
+      "sessionMode": "complete",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "加拿大国家电影局具体经典动画作品页，故事有明确的文化背景与视觉叙事价值。",
+        "scope": "核对NFB官方具体作品简介；页面含租购入口，未确认当前可免费播放、准确片长、字幕或地区权益，未完整观看。",
+        "evidenceUrl": "https://www.nfb.ca/film/sweater/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "NFB作品页",
+            "url": "https://www.nfb.ca/film/sweater/",
+            "reason": "明确作品、原故事、冰球文化及动画形式"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-arch-shanghai-metal-adaptive",
+      "title": "ArchDaily｜上海历史风貌区核心区改造项目",
+      "url": "https://www.archdaily.com/zh/1039900/shang-hai-jing-an-qu-jian-zhu-gai-zao-xiang-mu-dongqi-design-dong-qi-she-ji",
+      "publisher": "栋栖设计／ArchDaily 中文版",
+      "categoryIds": [
+        "architecture",
+        "art"
+      ],
+      "primaryCategoryId": "architecture",
+      "format": "article",
+      "language": "zh",
+      "region": "overseas",
+      "access": "unknown",
+      "description": "观察旧厂房如何通过金属展架、悬挂天桥和零售餐饮组合获得新的空间体验。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": "r-archdaily",
+      "minutes": {
+        "min": 6,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "具体建成项目有设计说明、结构细节与项目图库，适合比较新旧材料和空间关系。",
+        "scope": "读取2026-10-06项目正文、结构与材料描述及图库入口；设计说明来自建筑师，不是独立工程验收；未测试图库真机加载。",
+        "evidenceUrl": "https://www.archdaily.com/zh/1039900/shang-hai-jing-an-qu-jian-zhu-gai-zao-xiang-mu-dongqi-design-dong-qi-she-ji",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-pod-bdfm-film-editing",
+      "title": "BDFM｜独立小楼风满袖：电影导演和剪辑的光影艺术",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6a9fbed7a0210c197dcf697b",
+      "publisher": "BDFM",
+      "categoryIds": [
+        "photo",
+        "film",
+        "interview"
+      ],
+      "primaryCategoryId": "photo",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "认识长片剪辑师怎样从剧本阶段介入，和导演协作，并处理叙事节奏、素材与配乐。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 79,
+        "max": 79,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "详细时间轴包括真实工作流、导演风格和剪辑反馈，适合探索影视制作的幕后过程，不只是软件按键教学。",
+        "scope": "核对79分钟节目介绍及详细时间轴；没有试听，节目中行业经验为受访者观点，不能当成普遍规律或完整教程。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/6a9fbed7a0210c197dcf697b",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "小宇宙单集页面",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6a9fbed7a0210c197dcf697b",
+            "reason": "实际节目时间轴含剪辑工作流和电影创作话题"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-pod-donghua-ai-fashion",
+      "title": "东华服装品牌研究中心｜AI如何重塑服装设计的逻辑",
+      "url": "https://www.xiaoyuzhoufm.com/episode/678c5b1f9420ede9d10c53fd",
+      "publisher": "东华服装品牌研究中心",
+      "categoryIds": [
+        "ai",
+        "style",
+        "business"
+      ],
+      "primaryCategoryId": "ai",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "了解生成式AI在服装设计、制版与真实行业工作流中的可能用途。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 38,
+        "max": 38,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "主题将AI从视觉生成扩展到具体行业应用，有明确嘉宾与时间轴，可激发跨领域探索。",
+        "scope": "核对38分钟节目页、嘉宾和时间轴；未试听或试用其工具，技术能力、商业判断属于节目观点，有听众反馈音质欠佳。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/678c5b1f9420ede9d10c53fd",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "小宇宙节目页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/678c5b1f9420ede9d10c53fd",
+            "reason": "具体讨论可控设计、制版、场景和行业工作流，并有音质反馈"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-douyin-base-makeup-wxy",
+      "title": "王小媛教化妆｜新手底妆巨详细细节",
+      "url": "https://www.douyin.com/video/7426686880349015355",
+      "publisher": "王小媛教化妆（底妆版）",
+      "categoryIds": [
+        "makeup"
+      ],
+      "primaryCategoryId": "makeup",
+      "format": "video",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "观察底妆粉扑按压、局部上妆和卡粉问题，按自己的肤质与现有产品选择可借鉴的手法。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": null,
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "skill",
+        "reason": "检索页有具体底妆问题及手法摘要，提供实际视频示范入口，区别于只推荐产品。",
+        "scope": "核对2024-10-17抖音检索页的作者、标题及智能文稿摘要；再次直接打开无可读正文，未观看视频、验证效果、时长或权限。不将视频产品用量与防水宣传当成普遍保证。",
+        "evidenceUrl": "https://www.douyin.com/video/7426686880349015355",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "抖音具体视频及可检索智能文稿",
+            "url": "https://www.douyin.com/video/7426686880349015355?source=OAI-SearchBot",
+            "reason": "检索摘要列出底妆问题、工具和按压手法；未取得完整视频"
+          }
+        ],
+        "version": "2024年底妆示范，按肤质、工具及已有化妆品调整；非医疗护肤建议。"
+      }
+    },
+    {
+      "id": "c-pod-hishow-fashion-taste",
+      "title": "嗨咻｜聊时尚，品味能被钱堆出来么？",
+      "url": "https://www.xiaoyuzhoufm.com/episode/64367c8966e4c00c6ae77959",
+      "publisher": "嗨咻／你好竹子",
+      "categoryIds": [
+        "style",
+        "art",
+        "interview"
+      ],
+      "primaryCategoryId": "style",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "从古着、设计师品牌到个人风格，听创作者分享审美、身份表达和消费选择。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 55,
+        "max": 55,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "具体节目时间轴包括风格探索与设计师品牌体验，有听众对个人风格观点的具体讨论。",
+        "scope": "核对55分钟节目页、时间轴及公开评论；未试听。节目含NET-A-PORTER促销与主播品牌背景，相关消费推荐需独立判断，不必购买。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/64367c8966e4c00c6ae77959",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "小宇宙节目页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/64367c8966e4c00c6ae77959",
+            "reason": "具体风格主题、设计师品牌经历、听众评论与商业合作说明"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-aad-oily-skin",
+      "title": "美国皮肤科学会｜如何管理油性皮肤",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+      "publisher": "American Academy of Dermatology",
+      "categoryIds": [
+        "skincare"
+      ],
+      "primaryCategoryId": "skincare",
+      "format": "article",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "description": "认识油性皮肤清洁、保湿、防晒和避免过度刺激的常见日常护理原则。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 4,
+        "max": 8,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "professional",
+        "reason": "专业皮肤科学会面向公众的具体护理材料，可纠正油皮需要过度去油的误区。",
+        "scope": "直接阅读AAD公开页面的清洁、保湿、防晒、刺激提醒及护理适用范围；英文一般科普，不作为个体诊疗或产品处方。",
+        "evidenceUrl": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "核对专业依据、时效、适用范围及入口",
+        "depth": "content",
+        "basis": "American Academy of Dermatology 公开专业科普；2027-01-01读取。刺激、持续症状或皮肤疾病需专业评估；产品选择按当地实际条件。"
+      }
+    },
+    {
+      "id": "c-origami-crane",
+      "title": "Origami.me｜折一只传统纸鹤",
+      "url": "https://origami.me/crane/",
+      "publisher": "Origami.me／Peter Saydak",
+      "categoryIds": [
+        "craft",
+        "art"
+      ],
+      "primaryCategoryId": "craft",
+      "format": "guide",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "description": "只用一张方形纸，练习经典鸟形基础折法并做出纸鹤。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 5,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "flexible",
+      "quality": {
+        "profile": "skill",
+        "reason": "实际逐步图文包含难度、材料和折叠顺序，短时可尝试，不必购买专用工具。",
+        "scope": "核对传统纸鹤的逐步图文和建议5–10分钟时长；按初次操作放宽至15分钟，未亲自折叠或播放视频，页面含商品链接。",
+        "evidenceUrl": "https://origami.me/crane/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "content",
+        "version": "传统鸟形基础折法；方形纸即可。"
+      }
+    },
+    {
+      "id": "c-xiachufang-tomato-egg-106879115",
+      "title": "噜噜汩汩｜番茄炒蛋的做法步骤图",
+      "url": "https://www.xiachufang.com/recipe/106879115/",
+      "publisher": "下厨房／噜噜汩汩",
+      "categoryIds": [
+        "food"
+      ],
+      "primaryCategoryId": "food",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "用一份具体图文练习番茄出汁与鸡蛋定型的先后关系，可读也可实际做。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 10,
+        "max": 25,
+        "estimated": true
+      },
+      "sessionMode": "flexible",
+      "quality": {
+        "profile": "skill",
+        "reason": "明确用量、步骤照片及先处理番茄后合炒鸡蛋的思路，比仅给菜名更可执行。",
+        "scope": "读取食材和实际步骤文本；未亲自试做，时长估计含准备，按个人口味与安全加热调整；不要求购买特定产品。",
+        "evidenceUrl": "https://www.xiachufang.com/recipe/106879115/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "content",
+        "version": "家常炉灶、普通番茄和鸡蛋；注意热油及充分加热。"
+      }
+    },
+    {
+      "id": "c-gutenberg-pride-prejudice",
+      "title": "Jane Austen｜Pride and Prejudice《傲慢与偏见》",
+      "url": "https://www.gutenberg.org/ebooks/1342",
+      "publisher": "Jane Austen／Project Gutenberg",
+      "categoryIds": [
+        "reading",
+        "history"
+      ],
+      "primaryCategoryId": "reading",
+      "format": "book",
+      "language": "en",
+      "region": "overseas",
+      "access": "free",
+      "description": "自由阅读一部经典小说，观察初印象、社会身份、婚姻与人的判断。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": null,
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "公共领域经典作品的完整原文阅读入口，有独立文学和娱乐价值，不强制英文精读或做作业。",
+        "scope": "核对Project Gutenberg具体书目、在线阅读及下载入口；未重新阅读全书，不保证各地版权制度及真机下载。",
+        "evidenceUrl": "https://www.gutenberg.org/ebooks/1342",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "Project Gutenberg书目",
+            "url": "https://www.gutenberg.org/ebooks/1342",
+            "reason": "作者、作品及原文阅读入口"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-nfb-ryan",
+      "title": "Ryan｜动画纪录短片",
+      "url": "https://www.nfb.ca/film/ryan/",
+      "publisher": "National Film Board of Canada／Chris Landreth",
+      "categoryIds": [
+        "documentary",
+        "film",
+        "art"
+      ],
+      "primaryCategoryId": "documentary",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "description": "通过电脑动画与真实访谈认识动画创作者Ryan Larkin的人生。涉及成瘾及成人主题，可自行跳过。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": null,
+      "sessionMode": "complete",
+      "quality": {
+        "profile": "appreciation",
+        "reason": "把纪录片访谈与动画形象结合，有独特的媒介探索价值及创作者经历。",
+        "scope": "核对NFB具体作品说明、导演及访谈配音人员；原页有成熟主题和语言提醒，未完整观看、确认片长、播放权限或字幕。",
+        "evidenceUrl": "https://www.nfb.ca/film/ryan/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "NFB作品和制作名单",
+            "url": "https://www.nfb.ca/film/ryan/",
+            "reason": "具体真实采访背景、动画形式及内容提醒"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-pod-so-zhuoxiang",
+      "title": "SO影视男女｜他拍出了台前幕后的魂：对话卓翔",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6712157c0d2f24f2890db311",
+      "publisher": "SO影视男女／木子",
+      "categoryIds": [
+        "interview",
+        "documentary",
+        "photo"
+      ],
+      "primaryCategoryId": "interview",
+      "format": "podcast",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "听纪录片导演谈创作、拍摄对象、导演与制片关系以及影像表达。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 88,
+        "max": 88,
+        "estimated": false
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "访谈有具体导演经历与问题时间轴，能够从陌生创作行业理解不同工作方式。",
+        "scope": "核对88分钟节目页、嘉宾说明和实际问题时间轴；未试听或独立核实所有个人履历，属于创作者经验。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/6712157c0d2f24f2890db311",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "小宇宙节目页",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6712157c0d2f24f2890db311",
+            "reason": "节目时长、具体嘉宾和纪录片创作话题"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-ifixit-iphone17pro-video",
+      "title": "iFixit｜iPhone 17 Pro 拆解：散热、材料与可维修性",
+      "url": "https://www.youtube.com/watch?v=sUn0_GdGDk4",
+      "publisher": "iFixit",
+      "categoryIds": [
+        "tech",
+        "science"
+      ],
+      "primaryCategoryId": "tech",
+      "format": "video",
+      "language": "en",
+      "region": "overseas",
+      "access": "unknown",
+      "description": "从拆机观察均热板、螺丝固定电池、表面材料及维修结构，而不只是看参数和购买评价。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": null,
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "有原作者详细拆解报告、显微镜与测试方法，视频章节可按兴趣选择；结合工程与产品设计。",
+        "scope": "核对2025-09-23原视频说明及时间轴、iFixit同日图文实验报告；未播放。含工具商业宣传，非自行拆机教程；未验证国内访问或总时长。",
+        "evidenceUrl": "https://www.youtube.com/watch?v=sUn0_GdGDk4",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "iFixit原视频",
+            "url": "https://www.youtube.com/watch?v=sUn0_GdGDk4",
+            "reason": "拆解章节和原作者"
+          },
+          {
+            "title": "iFixit详细拆解报告",
+            "url": "https://www.ifixit.com/News/113388/iphone-17-pro-teardown",
+            "reason": "直接阅读材料、均热板和维修结构分析"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-law-labor-cases-2026",
+      "title": "最高人民法院等｜2026年劳动法律监督典型案例",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/521541.html",
+      "publisher": "最高人民法院／全国总工会／最高人民检察院",
+      "categoryIds": [
+        "law",
+        "business"
+      ],
+      "primaryCategoryId": "law",
+      "format": "article",
+      "language": "zh",
+      "region": "CN",
+      "access": "free",
+      "description": "从竞业限制、单方降薪、工资及劳动保护案例观察劳动权益的实际适用，可按案例选读。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": {
+        "min": 15,
+        "max": 35,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "quality": {
+        "profile": "professional",
+        "reason": "新近发布的具体真实案例有事实、协作处置和专业依据，兼顾个人与经营者理解劳动关系。",
+        "scope": "核对2026-12-31官方正文目录和单方降薪案例具体案情及其引用条文；其余案例可自选阅读，不声称已审阅全部细节。",
+        "evidenceUrl": "https://www.court.gov.cn/zixun/xiangqing/521541.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "核对专业依据、时效、适用范围及入口",
+        "depth": "content",
+        "basis": "中国大陆；2026-12-31三方官方典型案例，直接读取单方降薪案例涉及劳动合同法第四、第三十五条及协作处置说明；实际纠纷须核对现行规则及事实。"
+      }
+    },
+    {
+      "id": "c-autohome-ev-range-board",
+      "title": "汽车之家实测榜｜纯电续航达成率",
+      "url": "https://www.autohome.com.cn/rank/8-101-1011-0-0_9000.html",
+      "publisher": "汽车之家",
+      "categoryIds": [
+        "tech"
+      ],
+      "primaryCategoryId": "tech",
+      "format": "interactive",
+      "language": "zh",
+      "region": "CN",
+      "access": "unknown",
+      "description": "查看不同电动车的实测续航、标称达成率、车型版本与测试温度，理解为什么不能只看一个续航数字。",
+      "status": "active",
+      "review": "verified",
+      "resourceId": null,
+      "minutes": null,
+      "sessionMode": "flexible",
+      "quality": {
+        "profile": "discovery",
+        "reason": "原平台具体实测数据视图包含车型和测试环境，适合短时汽车知识探索而非盲目追榜。",
+        "scope": "读取榜单中的具体车型、实测里程、达成率及测试温度；测试条件不完全统一，排名随时间更新，不作为严格同场比较或购车结论；未实测交互。",
+        "evidenceUrl": "https://www.autohome.com.cn/rank/8-101-1011-0-0_9000.html",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主兴趣探索；不强制成果或购买",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核实际入口、内容与版本",
+        "depth": "evidence",
+        "evidenceSources": [
+          {
+            "title": "汽车之家具体实测视图",
+            "url": "https://www.autohome.com.cn/rank/8-101-1011-0-0_9000.html",
+            "reason": "实测里程、车型版本与测试温度字段"
+          }
+        ],
+        "version": "动态实测榜，以打开时的车型版本、条件及测试日期为准。"
       }
     }
   ]

@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "release": "1.0.0",
+  "updatedAt": "2026-12-31",
+  "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
+  "items": [
+    {
+      "id": "c-deep-sea",
+      "title": "深海：从海面潜到海底",
+      "url": "https://neal.fun/zh/deep-sea/",
+      "publisher": "Neal Agarwal",
+      "categoryIds": [
+        "science"
+      ],
+      "format": "interactive",
+      "language": "zh",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 15,
+        "estimated": true
+      },
+      "description": "下滑探索海洋深处的生物。",
+      "region": "overseas",
+      "resourceId": "r-neal",
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-otters",
+      "title": "一席：有獭 有獭",
+      "url": "https://www.yixi.tv/h5/speech/1219/",
+      "publisher": "一席／韩雪松",
+      "categoryIds": [
+        "science",
+        "interview"
+      ],
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "minutes": {
+        "min": 33,
+        "max": 33,
+        "estimated": false
+      },
+      "description": "了解欧亚水獭的调查与保护，亦有文字内容。",
+      "region": "CN",
+      "resourceId": "r-yixi",
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-art-trip-intro",
+      "title": "跟着艺术去旅行：和我一起拥抱出发的冲动",
+      "url": "https://www.xiaoyuzhoufm.com/episode/668ce4ae8fcadceb900cbfb0",
+      "publisher": "曾焱／三联中读",
+      "categoryIds": [
+        "art",
+        "interview"
+      ],
+      "format": "podcast",
+      "language": "zh",
+      "access": "unknown",
+      "minutes": null,
+      "description": "了解从博物馆和美术馆展开艺术旅行的方式。",
+      "region": "CN",
+      "resourceId": null,
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-art-trip-chendanqing",
+      "title": "跟着艺术去旅行：对话陈丹青（下）",
+      "url": "https://xiaoyuzhoufm.com/episode/68311ed641ef875a12ef25ea",
+      "publisher": "跟着艺术去旅行",
+      "categoryIds": [
+        "art",
+        "interview"
+      ],
+      "format": "podcast",
+      "language": "zh",
+      "access": "unknown",
+      "minutes": null,
+      "description": "艺术游历、创作和美术馆建设的故事。",
+      "region": "CN",
+      "resourceId": null,
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-archaeology-china",
+      "title": "忽左忽右：165 发掘最早的中国",
+      "url": "https://www.xiaoyuzhoufm.com/episode/61c057b8751c0724dbe59dfd",
+      "publisher": "忽左忽右／JustPod",
+      "categoryIds": [
+        "history",
+        "interview"
+      ],
+      "format": "podcast",
+      "language": "zh",
+      "access": "unknown",
+      "minutes": null,
+      "description": "听考古与早期中国文明的谈话。",
+      "region": "CN",
+      "resourceId": "r-huzuo",
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-bronze-city",
+      "title": "人文地理：一个博物馆和一座城市·青铜的证明",
+      "url": "https://tv.cctv.com/2017/07/05/VIDEvIKiKkqF0DLMCBzHjCnL170705.shtml",
+      "publisher": "央视网",
+      "categoryIds": [
+        "history",
+        "art",
+        "documentary"
+      ],
+      "format": "video",
+      "language": "zh",
+      "access": "unknown",
+      "minutes": null,
+      "description": "从博物馆展陈认识历史。",
+      "region": "CN",
+      "resourceId": null,
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-runway-motion",
+      "title": "Runway 图生视频提示词指南",
+      "url": "https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide",
+      "publisher": "Runway",
+      "categoryIds": [
+        "ai",
+        "photo"
+      ],
+      "format": "article",
+      "language": "en",
+      "access": "free",
+      "minutes": {
+        "min": 10,
+        "max": 25,
+        "estimated": true
+      },
+      "description": "阅读运动、镜头与时间变化的提示词示例。",
+      "region": "overseas",
+      "resourceId": null,
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-architecture-portfolio",
+      "title": "ArchDaily：最佳建筑作品集设计",
+      "url": "https://www.archdaily.com/zh/1182571/zui-jia-jian-zhu-zuo-pin-ji-she-ji",
+      "publisher": "ArchDaily",
+      "categoryIds": [
+        "architecture",
+        "art"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "unknown",
+      "minutes": {
+        "min": 10,
+        "max": 20,
+        "estimated": true
+      },
+      "description": "欣赏作品集的构图、排版与表达方式。",
+      "region": "overseas",
+      "resourceId": "r-archdaily",
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-arch-shanghai",
+      "title": "谷德设计网：《上海新建筑》",
+      "url": "https://www.gooood.cn/gooood-book-shanghai-modern-architecture.htm",
+      "publisher": "谷德设计网",
+      "categoryIds": [
+        "architecture",
+        "history"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "unknown",
+      "minutes": {
+        "min": 5,
+        "max": 15,
+        "estimated": true
+      },
+      "description": "通过书籍介绍了解上海现代建筑案例。",
+      "region": "CN",
+      "resourceId": "r-gooood",
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-ruby",
+      "title": "GIA：红宝石",
+      "url": "https://www.gia.edu/CN/ruby",
+      "publisher": "GIA",
+      "categoryIds": [
+        "art",
+        "science",
+        "style"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 15,
+        "estimated": true
+      },
+      "description": "认识红宝石的矿物性质与颜色。",
+      "region": "overseas",
+      "resourceId": "r-gia",
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-royal-ruby",
+      "title": "GIA：皇家红宝石",
+      "url": "https://www.gia.edu/cn/royal-ruby",
+      "publisher": "GIA",
+      "categoryIds": [
+        "art",
+        "science",
+        "history"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 10,
+        "estimated": true
+      },
+      "description": "了解红宝石的文化历史与常见处理。",
+      "region": "overseas",
+      "resourceId": "r-gia",
+      "status": "active",
+      "review": "entry_only"
+    },
+    {
+      "id": "c-corundum",
+      "title": "GIA 古柏林宝石项目：刚玉",
+      "url": "https://www.gia.edu/CN/gia-gem-corundum",
+      "publisher": "GIA",
+      "categoryIds": [
+        "science",
+        "art"
+      ],
+      "format": "collection",
+      "language": "zh",
+      "access": "free",
+      "minutes": {
+        "min": 5,
+        "max": 20,
+        "estimated": true
+      },
+      "description": "观察不同产地和颜色的刚玉样本。",
+      "region": "overseas",
+      "resourceId": "r-gia",
+      "status": "active",
+      "review": "entry_only"
+    }
+  ]
+}

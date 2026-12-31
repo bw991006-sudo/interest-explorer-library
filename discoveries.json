@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.1.0",
+  "release": "1.2.0",
   "updatedAt": "2026-12-31",
   "description": "未知兴趣主题；ready=false 是待补充的主题，不参与默认直达盲盒。",
   "items": [
@@ -29,7 +29,7 @@
         "r-phet"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-botany",
@@ -43,7 +43,7 @@
         "r-iplant-app"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-wildlife",
@@ -69,7 +69,7 @@
         "r-phet"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-gemstones",
@@ -79,7 +79,9 @@
       ],
       "contentIds": [
         "c-ruby",
-        "c-corundum"
+        "c-corundum",
+        "c-emerald",
+        "c-sapphire-colors"
       ],
       "resourceIds": [
         "r-gia"
@@ -100,7 +102,7 @@
         "r-national-museum-video"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-bronze",
@@ -123,7 +125,10 @@
       "categoryIds": [
         "art"
       ],
-      "contentIds": [],
+      "contentIds": [
+        "c-qianli-jiangshan",
+        "c-han-xizai"
+      ],
       "resourceIds": [
         "r-digital-palace"
       ],
@@ -145,7 +150,7 @@
         "r-shanghai-museum"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-radio",
@@ -158,7 +163,7 @@
         "r-radio-garden"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-street-view",
@@ -171,7 +176,7 @@
         "r-mapcrunch"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-architecture",
@@ -181,14 +186,16 @@
       ],
       "contentIds": [
         "c-architecture-portfolio",
-        "c-arch-shanghai"
+        "c-arch-shanghai",
+        "c-yixi-architecture-walk",
+        "c-yixi-building-code"
       ],
       "resourceIds": [
         "r-archdaily",
         "r-gooood"
       ],
       "status": "active",
-      "ready": false
+      "ready": true
     },
     {
       "id": "d-symphony",
@@ -201,7 +208,7 @@
         "r-chenli-music"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-film-language",
@@ -291,7 +298,9 @@
         "style"
       ],
       "contentIds": [
-        "c-royal-ruby"
+        "c-royal-ruby",
+        "c-emerald",
+        "c-sapphire-colors"
       ],
       "resourceIds": [
         "r-gia"
@@ -323,7 +332,7 @@
         "r-phet"
       ],
       "status": "active",
-      "ready": true
+      "ready": false
     },
     {
       "id": "d-city-history",
@@ -332,7 +341,9 @@
         "history"
       ],
       "contentIds": [
-        "c-arch-shanghai"
+        "c-arch-shanghai",
+        "c-yixi-architecture-walk",
+        "c-yixi-building-code"
       ],
       "resourceIds": [
         "r-national-museum-video"
@@ -347,7 +358,9 @@
         "science"
       ],
       "contentIds": [
-        "c-corundum"
+        "c-corundum",
+        "c-emerald",
+        "c-sapphire-colors"
       ],
       "resourceIds": [],
       "status": "active",
@@ -370,10 +383,12 @@
       "categoryIds": [
         "science"
       ],
-      "contentIds": [],
+      "contentIds": [
+        "c-yixi-insects"
+      ],
       "resourceIds": [],
       "status": "active",
-      "ready": false
+      "ready": true
     },
     {
       "id": "d-weather",
@@ -685,10 +700,12 @@
       "categoryIds": [
         "food"
       ],
-      "contentIds": [],
+      "contentIds": [
+        "c-yixi-spices"
+      ],
       "resourceIds": [],
       "status": "active",
-      "ready": false
+      "ready": true
     },
     {
       "id": "d-world-food",

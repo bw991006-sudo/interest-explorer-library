@@ -43,3 +43,12 @@
 | 品牌官网、独立设计师与专业协会网站 | 品牌故事、珠宝、汽车、新品、工艺、行业观察 | 以主题和作品搜索，不预设品牌优劣；明确原始发布方 |
 
 新渠道直接追加到适合的行或新增行，避免重复；不按发现次数累计日志。
+
+## 2027-01-01 初期储备补充：已实际利用的新增研究渠道
+
+| 渠道 | 适合发现 | 使用范围与限制 |
+|---|---|---|
+| [Google for Developers 机器学习课程](https://developers.google.com/machine-learning/crash-course/) | AI原理、交互练习、专业入门 | 实际读取中文大模型单元；注意先修要求和地区访问 |
+| [Teachable Machine](https://www.teachablemachine.withgoogle.com/) | 无代码机器学习体验 | 已读公开项目步骤；设备权限、训练和真机体验未实测 |
+| [IIHS](https://www.iihs.org/) | 车辆碰撞安全原理、测试与评价 | 已读小偏置测试原理；不同重量/标准不可简单比较 |
+| [The Woks of Life](https://thewoksoflife.com/) / [Just One Cookbook](https://www.justonecookbook.com/) | 中式烹饪技术、日式食物与食材文化 | 已读实际技法与图文配方；有原作者视频，未播放或亲自试做；注意广告及语言限制 |

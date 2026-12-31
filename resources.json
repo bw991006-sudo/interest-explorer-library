@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.0.0",
+  "release": "1.1.0",
   "updatedAt": "2026-12-31",
   "description": "长期资源入口，不包含个人档案。",
   "categories": [
@@ -121,7 +121,17 @@
       "description": "展览、考古及文物短片。",
       "region": "CN",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "博物馆官方视频目录按展览及藏品组织，机构来源明确。",
+        "scope": "核对公开目录；单集播放、时长和费用待具体确认，不把旧直播当新活动。",
+        "evidenceUrl": "https://www.chnmuseum.cn/sp/",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "r-digital-palace",
@@ -140,7 +150,17 @@
       "description": "选择名画记、全景故宫或数字多宝阁，欣赏名画、建筑或三维文物。",
       "region": "CN",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "故宫官方数字项目含名画、全景建筑和三维文物，适合自主欣赏。",
+        "scope": "同日TinyFish读取官方介绍；另一次网页访问未返回正文，真机及展项可用性未验证。",
+        "evidenceUrl": "https://www.dpm.org.cn/bottom/friend.html",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "r-shanghai-museum",
@@ -157,8 +177,9 @@
       "access": "unknown",
       "description": "从新版官网选择数字馆藏或线上展览。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-google-arts",
@@ -175,8 +196,9 @@
       "access": "free",
       "description": "浏览各地博物馆、艺术作品和线上展览。",
       "region": "overseas",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-science-museum",
@@ -191,8 +213,9 @@
       "access": "unknown",
       "description": "探索科学现象、技术专题和科普讲座。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-cas-science",
@@ -207,8 +230,9 @@
       "access": "unknown",
       "description": "从科研机构的科普入口选择感兴趣的主题。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-science-history",
@@ -225,8 +249,9 @@
       "access": "unknown",
       "description": "科学思想、技术发明及历史背景。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-guokr",
@@ -243,8 +268,9 @@
       "access": "mixed",
       "description": "选择日常科学、自然或食品相关内容。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-phet",
@@ -260,7 +286,17 @@
       "description": "操作光学、自然选择、行星运动等互动实验。",
       "region": "overseas",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2026-12-31",
+        "reason": "大学研究型教育项目，中文HTML5模拟目录支持自然科学互动实验。",
+        "scope": "同日TinyFish读取实际模拟列表；页面需要脚本，未逐项运行。",
+        "evidenceUrl": "https://phet.colorado.edu/zh_CN/simulations/filter?type=html",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "r-iplant",
@@ -275,8 +311,9 @@
       "access": "unknown",
       "description": "浏览物种百科及植物图像。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-iplant-app",
@@ -292,7 +329,17 @@
       "description": "散步时尝试拍摄陌生植物，核对物种资料。",
       "region": "CN",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2026-12-31",
+        "reason": "植物研究机构提供识别和百科说明，可结合自然观察核对物种。",
+        "scope": "同日TinyFish读取功能说明；未安装或验证识别准确性，不据此判断可食性。",
+        "evidenceUrl": "https://www.iplant.cn/app/",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "r-nasa-apod",
@@ -308,8 +355,9 @@
       "access": "free",
       "description": "每日天文影像与说明，可借助翻译。",
       "region": "overseas",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-cas-psychology",
@@ -325,8 +373,9 @@
       "access": "unknown",
       "description": "阅读心理与行为科学内容。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-ted",
@@ -344,8 +393,9 @@
       "access": "free",
       "description": "按主题选择演讲；字幕以单集为准。",
       "region": "overseas",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-law-database",
@@ -360,8 +410,9 @@
       "access": "free",
       "description": "查阅法律原文，不作为个案法律意见。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-court-cases",
@@ -376,8 +427,9 @@
       "access": "unknown",
       "description": "选择真实案例，阅读事实和裁判理由；可能需登录。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-luoxiang",
@@ -412,8 +464,9 @@
       "access": "mixed",
       "description": "社会、文化、经济与生活方式报道。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-latepost",
@@ -429,8 +482,9 @@
       "access": "unknown",
       "description": "企业、产业变化和商业模式报道。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-ncpa-classical",
@@ -446,8 +500,9 @@
       "access": "unknown",
       "description": "选择音乐作品或赏析。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-chenli-music",
@@ -463,7 +518,17 @@
       "description": "从交响曲赏析开始。",
       "region": "CN",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "国家大剧院古典音乐频道有陈立交响曲赏析及具体节目目录。",
+        "scope": "核对栏目及节目介绍；实际播放、单集时长和费用未验证。",
+        "evidenceUrl": "https://ncpa-classic.cntv.cn/clt/index.shtml",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "r-film-mooc",
@@ -479,8 +544,9 @@
       "access": "unknown",
       "description": "选择经典电影分析章节；开放时间以平台为准。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-archdaily",
@@ -496,8 +562,9 @@
       "access": "mixed",
       "description": "欣赏建筑设计及公共空间案例。",
       "region": "overseas",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-gooood",
@@ -513,8 +580,9 @@
       "access": "unknown",
       "description": "浏览建筑、景观与室内项目。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-uisdc",
@@ -531,8 +599,9 @@
       "access": "mixed",
       "description": "选择设计、创意或 AI 教程。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-dji-pocket3",
@@ -548,7 +617,18 @@
       "description": "设备操作与拍摄模式。",
       "region": "overseas",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reviewedAt": "2026-12-31",
+        "reason": "设备官方教程适合对应设备操作及实拍前参考。",
+        "scope": "核对官方教程页；未逐个播放，功能以固件和设备为准。",
+        "evidenceUrl": "https://www.dji.com/osmo-pocket-3/video",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "version": "Osmo Pocket 3；核对固件"
+      }
     },
     {
       "id": "r-dji-nano",
@@ -564,7 +644,18 @@
       "description": "拍摄参数、自动录制和素材传输。",
       "region": "overseas",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reviewedAt": "2026-12-31",
+        "reason": "设备官方教程适合拍摄及传输前查阅。",
+        "scope": "核对官方教程页；未逐个播放，功能以固件和设备为准。",
+        "evidenceUrl": "https://www.dji.com/nano/video",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "version": "Osmo Nano；核对固件"
+      }
     },
     {
       "id": "r-davinci",
@@ -580,7 +671,18 @@
       "description": "剪辑、调色与声音教程；部分资料需电脑。",
       "region": "overseas",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reviewedAt": "2026-12-31",
+        "reason": "软件官方培训按剪辑、调色、声音等分类，可结合实际练习。",
+        "scope": "核对官方培训页面；未逐个试听，部分需电脑，按教材版本选择。",
+        "evidenceUrl": "https://www.blackmagicdesign.com/cn/products/davinciresolve/training",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-03-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "version": "以具体教材注明的DaVinci Resolve版本为准"
+      }
     },
     {
       "id": "r-media-storm-edit",
@@ -595,8 +697,9 @@
       "access": "paid",
       "description": "剪辑工作流、A/B-roll、蒙太奇与调色。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "付费课程完整教学质量与当前适用版本尚未核验；保留个人购买入口。"
     },
     {
       "id": "r-media-storm-ai",
@@ -612,8 +715,9 @@
       "access": "paid",
       "description": "AI视频生成；第三方工具费用以实际账户为准。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "付费课程完整教学质量与当前适用版本尚未核验；保留个人购买入口。"
     },
     {
       "id": "r-makeup-course",
@@ -629,8 +733,9 @@
       "access": "unknown",
       "description": "底妆、脸型、五官与整体造型演示。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-style-color",
@@ -646,8 +751,9 @@
       "access": "unknown",
       "description": "用实际穿搭场景理解配色；课程开放以平台为准。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-gia",
@@ -665,7 +771,17 @@
       "description": "认识宝石的颜色、矿物、产地与鉴赏特征。",
       "region": "overseas",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "专业宝石分类百科，有图片、性质、研究入口，可反复探索。",
+        "scope": "核对中文百科目录及红宝石正文；不等于商业购买建议。",
+        "evidenceUrl": "https://www.gia.edu/CN/gem-encyclopedia",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "r-ich",
@@ -682,8 +798,9 @@
       "access": "unknown",
       "description": "浏览传统工艺、表演艺术与民俗。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-nmpa",
@@ -714,8 +831,9 @@
       "access": "mixed",
       "description": "选择一种想尝试的食材或菜品。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-mooc",
@@ -733,8 +851,9 @@
       "access": "mixed",
       "description": "查找高校公开课程，不要求学完。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-bili-documentary",
@@ -751,8 +870,9 @@
       "access": "mixed",
       "description": "按人文、自然、科技、美食等选择纪录片。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-yixi",
@@ -770,8 +890,9 @@
       "access": "mixed",
       "description": "研究者、创作者及从业者的演讲。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-huzuo",
@@ -788,8 +909,9 @@
       "access": "mixed",
       "description": "历史、文化与社会议题长谈。",
       "region": "CN",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-neal",
@@ -805,8 +927,9 @@
       "access": "free",
       "description": "创意网页和互动可视化。",
       "region": "overseas",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "r-radio-garden",
@@ -823,7 +946,17 @@
       "description": "转动地球仪，聆听其他城市的直播电台。",
       "region": "overseas",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "全球电台地图结合声音与地理探索，适合自主体验。",
+        "scope": "同日TinyFish读取中文界面及电台目录；需JS，实际播放与地区可用性未验证。",
+        "evidenceUrl": "https://radio.garden/?hl=zh-Hans",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "r-mapcrunch",
@@ -840,7 +973,17 @@
       "description": "随机街景探索，依赖地图服务。",
       "region": "overseas",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2026-12-31",
+        "reason": "随机街景具有明确互动方式与地区筛选，可探索地理和空间。",
+        "scope": "核对网页界面及说明；地图加载、真机访问未验证。",
+        "evidenceUrl": "https://www.mapcrunch.com/",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-06-30",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     }
   ]
 }

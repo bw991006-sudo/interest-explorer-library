@@ -12,7 +12,7 @@
     },
     {
       "path": "contents.json",
-      "count": 162
+      "count": 187
     },
     {
       "path": "discoveries.json",
@@ -23,14 +23,14 @@
     "categories": 30,
     "resources": 6,
     "activeResources": 6,
-    "contents": 162,
-    "activeContents": 161,
+    "contents": 187,
+    "activeContents": 186,
     "discoveries": 73,
     "readyDiscoveries": 24,
     "directDiscoveries": 20,
     "featured": 2
   },
-  "reviewScope": "V1.6.0独立迁移草案：原有162条L2、6条L1逐项按既有审核记录复核归属及体验适用性，重点重查原文；尚未补足各方向库存、未完成全部原链接与实际客户端联合验收。禁止正式导入。",
+  "reviewScope": "V1.6.0独立审核草案：原162条L2及6条L1按既有审核记录复核，重点重查原文；新增25条具体内容，未完成库存及最终客户端验收，禁止正式导入。",
   "syncPolicy": {
     "publishManifestLast": true,
     "requireSameRelease": true,
@@ -260,8 +260,8 @@
       {
         "id": "politics",
         "name": "政治与国际关系",
-        "count": 1,
-        "missing": 9
+        "count": 10,
+        "missing": 0
       },
       {
         "id": "law",
@@ -272,26 +272,26 @@
       {
         "id": "society",
         "name": "社会与公共生活",
-        "count": 7,
-        "missing": 3
+        "count": 8,
+        "missing": 2
       },
       {
         "id": "economics",
         "name": "经济与金融",
-        "count": 0,
-        "missing": 10
+        "count": 12,
+        "missing": 0
       },
       {
         "id": "business",
         "name": "商业与机会探索",
-        "count": 11,
+        "count": 12,
         "missing": 0
       },
       {
         "id": "psychology",
         "name": "心理学与人类行为",
-        "count": 9,
-        "missing": 1
+        "count": 10,
+        "missing": 0
       },
       {
         "id": "philosophy",
@@ -308,8 +308,8 @@
       {
         "id": "language",
         "name": "语言与文字文化",
-        "count": 0,
-        "missing": 10
+        "count": 1,
+        "missing": 9
       },
       {
         "id": "science",
@@ -320,8 +320,8 @@
       {
         "id": "math",
         "name": "数学与逻辑",
-        "count": 4,
-        "missing": 6
+        "count": 10,
+        "missing": 0
       },
       {
         "id": "health",
@@ -426,7 +426,7 @@
         "missing": 0
       }
     ],
-    "totalMissing": 80,
+    "totalMissing": 52,
     "originalReview": {
       "method": "基于逐条原审核记录与重点原页复查，非每一链接重新观看或重读",
       "l2": 162,
@@ -436,6 +436,6 @@
       ]
     },
     "publishReady": false,
-    "newConcrete": 0
+    "newConcrete": 25
   }
 }

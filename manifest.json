@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "release": "1.2.1",
-  "updatedAt": "2026-12-31",
+  "release": "1.2.2",
+  "updatedAt": "2027-01-01",
   "libraryId": "interest-explorer-library",
   "title": "兴趣探索器公共资源库",
-  "releaseType": "targeted-music-coverage",
+  "releaseType": "coverage-first-increment",
   "files": [
     {
       "path": "resources.json",
@@ -12,7 +12,7 @@
     },
     {
       "path": "contents.json",
-      "count": 23
+      "count": 29
     },
     {
       "path": "discoveries.json",
@@ -23,14 +23,14 @@
     "categories": 20,
     "resources": 43,
     "activeResources": 2,
-    "contents": 23,
-    "activeContents": 16,
+    "contents": 29,
+    "activeContents": 22,
     "discoveries": 66,
-    "readyDiscoveries": 15,
-    "directDiscoveries": 12,
+    "readyDiscoveries": 16,
+    "directDiscoveries": 13,
     "featured": 2
   },
-  "reviewScope": "V1.2.1：针对音乐鉴赏无可抽取内容的问题，新增3条有实际公开正文/讲稿的音乐导赏与文化内容；仅核验可阅读文本，不宣称验证音视频播放、移动端访问及付费权益。继承V1.2.0原审核记录。",
+  "reviewScope": "V1.2.2：新增6条公开正文核验的具体内容，优先补法律、心理及手工三个原零覆盖方向。法律采用中国大陆官方典型案例，保留依据、日期与半年内复核。文字阅读时长为估算；未验证手机端链接和音视频播放。",
   "syncPolicy": {
     "publishManifestLast": true,
     "requireSameRelease": true,
@@ -49,6 +49,7 @@
     "读书训练营等个人资源由客户端单独补充。",
     "v1.1.0：质量状态不等于个人偏好；未核验条目与原主题关联全部保留，已筛选条目记录具体审核依据与复核期限。",
     "v1.2.0：L1/ L2 与 L3 附加标记；审核深度独立。直达盲盒以合格具体内容为准，主题含L1入口也可供自主浏览。长内容按弹性预算分段；所有旧ID保留，个人状态不上传。",
-    "v1.2.1：音乐鉴赏补齐3条L2，实际作品导赏/音乐文化讲稿的文字阅读入口；保留原有全部ID及审核依据，不改变客户端代码和筛选规则。"
+    "v1.2.1：音乐鉴赏补齐3条L2，实际作品导赏/音乐文化讲稿的文字阅读入口；保留原有全部ID及审核依据，不改变客户端代码和筛选规则。",
+    "V1.2.2：覆盖优先增量，保留原资源与ID。不是全方向覆盖已完成；仍需补齐无可抽取条目的类别。"
   ]
 }

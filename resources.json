@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.1.0",
+  "release": "1.2.0",
   "updatedAt": "2026-12-31",
   "description": "长期资源入口，不包含个人档案。",
   "categories": [
@@ -120,8 +120,8 @@
       "access": "unknown",
       "description": "展览、考古及文物短片。",
       "region": "CN",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "appreciation",
         "reviewedAt": "2026-12-31",
@@ -130,8 +130,10 @@
         "evidenceUrl": "https://www.chnmuseum.cn/sp/",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "r-digital-palace",
@@ -155,12 +157,24 @@
         "profile": "appreciation",
         "reviewedAt": "2026-12-31",
         "reason": "故宫官方数字项目含名画、全景建筑和三维文物，适合自主欣赏。",
-        "scope": "同日TinyFish读取官方介绍；另一次网页访问未返回正文，真机及展项可用性未验证。",
+        "scope": "本轮读取数字故宫项目入口及两幅名画的实际文字资料；只核验这些代表内容，不保证其他项目、高清交互或真机访问。",
         "evidenceUrl": "https://www.dpm.org.cn/bottom/friend.html",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "entry",
+        "entrySamples": [
+          {
+            "url": "https://minghuaji.dpm.org.cn/paint/detail?id=b0a15b3767a5c12089ec45563741112b",
+            "reason": "读取故宫名画记《千里江山图》构图和色彩介绍。"
+          },
+          {
+            "url": "https://www.dpm.org.cn/collection/paint/228200.html",
+            "reason": "读取故宫《韩熙载夜宴图》馆藏资料。"
+          }
+        ]
+      },
+      "sessionMode": "flexible"
     },
     {
       "id": "r-shanghai-museum",
@@ -285,8 +299,8 @@
       "access": "free",
       "description": "操作光学、自然选择、行星运动等互动实验。",
       "region": "overseas",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "discovery",
         "reviewedAt": "2026-12-31",
@@ -295,8 +309,10 @@
         "evidenceUrl": "https://phet.colorado.edu/zh_CN/simulations/filter?type=html",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "r-iplant",
@@ -328,8 +344,8 @@
       "access": "unknown",
       "description": "散步时尝试拍摄陌生植物，核对物种资料。",
       "region": "CN",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "knowledge",
         "reviewedAt": "2026-12-31",
@@ -338,8 +354,10 @@
         "evidenceUrl": "https://www.iplant.cn/app/",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "r-nasa-apod",
@@ -517,8 +535,8 @@
       "access": "unknown",
       "description": "从交响曲赏析开始。",
       "region": "CN",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "appreciation",
         "reviewedAt": "2026-12-31",
@@ -527,8 +545,10 @@
         "evidenceUrl": "https://ncpa-classic.cntv.cn/clt/index.shtml",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "r-film-mooc",
@@ -616,8 +636,8 @@
       "access": "free",
       "description": "设备操作与拍摄模式。",
       "region": "overseas",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "skill",
         "reviewedAt": "2026-12-31",
@@ -627,8 +647,10 @@
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
         "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "version": "Osmo Pocket 3；核对固件"
-      }
+        "version": "Osmo Pocket 3；核对固件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "r-dji-nano",
@@ -643,8 +665,8 @@
       "access": "free",
       "description": "拍摄参数、自动录制和素材传输。",
       "region": "overseas",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "skill",
         "reviewedAt": "2026-12-31",
@@ -654,8 +676,10 @@
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
         "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "version": "Osmo Nano；核对固件"
-      }
+        "version": "Osmo Nano；核对固件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "r-davinci",
@@ -670,8 +694,8 @@
       "access": "free",
       "description": "剪辑、调色与声音教程；部分资料需电脑。",
       "region": "overseas",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "skill",
         "reviewedAt": "2026-12-31",
@@ -681,8 +705,10 @@
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-03-31",
         "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "version": "以具体教材注明的DaVinci Resolve版本为准"
-      }
+        "version": "以具体教材注明的DaVinci Resolve版本为准",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "r-media-storm-edit",
@@ -776,12 +802,24 @@
         "profile": "appreciation",
         "reviewedAt": "2026-12-31",
         "reason": "专业宝石分类百科，有图片、性质、研究入口，可反复探索。",
-        "scope": "核对中文百科目录及红宝石正文；不等于商业购买建议。",
+        "scope": "本轮读到百科入口及两项实质中文宝石介绍；不是购买、估价或鉴定建议。",
         "evidenceUrl": "https://www.gia.edu/CN/gem-encyclopedia",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-12-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "entry",
+        "entrySamples": [
+          {
+            "url": "https://www.gia.edu/CN/emerald",
+            "reason": "读到祖母绿中文正文，矿物和色彩介绍。"
+          },
+          {
+            "url": "https://www.gia.edu/CN/sapphire-quality-factor",
+            "reason": "读到蓝宝石色彩和性质的实质图文。"
+          }
+        ]
+      },
+      "sessionMode": "flexible"
     },
     {
       "id": "r-ich",
@@ -945,8 +983,8 @@
       "access": "free",
       "description": "转动地球仪，聆听其他城市的直播电台。",
       "region": "overseas",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "appreciation",
         "reviewedAt": "2026-12-31",
@@ -955,8 +993,10 @@
         "evidenceUrl": "https://radio.garden/?hl=zh-Hans",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     },
     {
       "id": "r-mapcrunch",
@@ -972,8 +1012,8 @@
       "access": "free",
       "description": "随机街景探索，依赖地图服务。",
       "region": "overseas",
-      "status": "active",
-      "review": "verified",
+      "status": "pending_review",
+      "review": "entry_only",
       "quality": {
         "profile": "discovery",
         "reviewedAt": "2026-12-31",
@@ -982,8 +1022,10 @@
         "evidenceUrl": "https://www.mapcrunch.com/",
         "fit": "大众自主兴趣；是否深入由个人决定",
         "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
-      }
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "depth": "pending"
+      },
+      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
     }
   ]
 }

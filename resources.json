@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.4.1",
+  "release": "1.5.0",
   "updatedAt": "2027-01-01",
   "description": "长期资源入口，不包含个人档案。",
   "categories": [
@@ -107,6 +107,31 @@
     {
       "id": "tech",
       "name": "科技产品与汽车",
+      "group": "open"
+    },
+    {
+      "id": "geography",
+      "name": "地理与旅行文化",
+      "group": "knowledge"
+    },
+    {
+      "id": "philosophy",
+      "name": "哲学与思想",
+      "group": "knowledge"
+    },
+    {
+      "id": "engineering",
+      "name": "工程与制造",
+      "group": "knowledge"
+    },
+    {
+      "id": "sports",
+      "name": "体育与运动文化",
+      "group": "open"
+    },
+    {
+      "id": "games",
+      "name": "游戏与互动娱乐",
       "group": "open"
     }
   ],

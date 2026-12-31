@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.2.0",
+  "release": "1.2.1",
   "updatedAt": "2026-12-31",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -670,6 +670,113 @@
         "fit": "自主兴趣探索；不要求产出",
         "recheckAfter": "2027-12-31",
         "recheckReason": "维护者复核链接、内容及适用条件",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-music-debussy-impression",
+      "title": "王纪宴｜德彪西的印象派音乐世界",
+      "url": "https://www.chinawriter.com.cn/n1/2018/0404/c404004-29906685.html",
+      "publisher": "光明日报 / 王纪宴（中国作家网转载）",
+      "categoryIds": [
+        "music",
+        "art",
+        "reading"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "description": "认识德彪西如何把诗歌、绘画式意境与音乐表现联系起来。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 8,
+        "max": 18,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": null,
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "有实际评论正文，讨论多部作品及音乐与象征主义诗歌的关联，适合普通读者欣赏。",
+        "scope": "已核对2018年公开文章正文及作者来源；以艺术评论为主，不把文章中的审美判断视作唯一解释；本条推荐为阅读，未核验任何录音。",
+        "evidenceUrl": "https://www.chinawriter.com.cn/n1/2018/0404/c404004-29906685.html",
+        "fit": "大众自主音乐欣赏；无需专业基础",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核原文访问及内容适用性；经典音乐作品不因年代淘汰",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-music-beethoven-five",
+      "title": "夏小汤｜解读贝多芬第五交响曲《命运》",
+      "url": "https://www.chncpa.org/zwzt/spzt/jdysjtzt/videos/ztyyh/202012/t20201221_224669.shtml",
+      "publisher": "国家大剧院 / 夏小汤",
+      "categoryIds": [
+        "music",
+        "art"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "description": "从四个乐章的主题对比与发展，感受贝多芬第五交响曲的音乐叙事。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 8,
+        "max": 15,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": "r-ncpa-classical",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "指挥家按乐章分析音乐动机、旋律与调性，正文附谱例，入门者可按段落阅读。",
+        "scope": "已核对2020年官方导赏的实际文字与四乐章分析；推荐阅读部分，视频、音频及谱例图像实际加载未测试；情绪与哲学解释属于讲者的解读。",
+        "evidenceUrl": "https://www.chncpa.org/zwzt/spzt/jdysjtzt/videos/ztyyh/202012/t20201221_224669.shtml",
+        "fit": "大众自主音乐欣赏；无需专业基础",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核原文访问及内容适用性；经典音乐作品不因年代淘汰",
+        "depth": "content"
+      }
+    },
+    {
+      "id": "c-music-yixi-tartu",
+      "title": "一席｜叶尔波利、热依达：塔尔图",
+      "url": "https://www.yixi.tv/h5/speech/1175/",
+      "publisher": "一席 / 叶尔波利、热依达",
+      "categoryIds": [
+        "music",
+        "history",
+        "interview"
+      ],
+      "format": "article",
+      "language": "zh",
+      "access": "free",
+      "description": "两位来自阿勒泰的音乐人分享冬不拉、库布孜与创作经历。",
+      "region": "CN",
+      "status": "active",
+      "review": "verified",
+      "minutes": {
+        "min": 10,
+        "max": 20,
+        "estimated": true
+      },
+      "sessionMode": "segment",
+      "resourceId": "r-yixi",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "真实音乐人以个人经历讲述传统乐器、家乡与当代音乐创作，适合发现不同音乐文化。",
+        "scope": "已核对2023年公开讲稿的实质内容；页面提及完整视频和演出版本，但未实际播放，视频时长及权益未知。此条仅按文字阅读估算时长。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/1175/",
+        "fit": "大众自主音乐欣赏；无需专业基础",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核原文访问及内容适用性；经典音乐作品不因年代淘汰",
         "depth": "content"
       }
     }

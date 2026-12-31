@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.3.0",
+  "release": "1.4.0",
   "updatedAt": "2027-01-01",
   "description": "未知兴趣主题；ready=false 是待补充的主题，不参与默认直达盲盒。",
   "items": [
@@ -24,10 +24,7 @@
         "science"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-nasa-apod",
-        "r-phet"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -38,10 +35,7 @@
         "science"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-iplant",
-        "r-iplant-app"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -65,9 +59,7 @@
         "science"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-phet"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -95,12 +87,8 @@
       "categoryIds": [
         "history"
       ],
-      "contentIds": [
-        "c-archaeology-china"
-      ],
-      "resourceIds": [
-        "r-national-museum-video"
-      ],
+      "contentIds": [],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -110,9 +98,7 @@
       "categoryIds": [
         "history"
       ],
-      "contentIds": [
-        "c-bronze-city"
-      ],
+      "contentIds": [],
       "resourceIds": [
         "r-digital-palace"
       ],
@@ -141,14 +127,8 @@
       "categoryIds": [
         "art"
       ],
-      "contentIds": [
-        "c-art-trip-intro",
-        "c-art-trip-chendanqing"
-      ],
-      "resourceIds": [
-        "r-google-arts",
-        "r-shanghai-museum"
-      ],
+      "contentIds": [],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -159,9 +139,7 @@
         "music"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-radio-garden"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -172,9 +150,7 @@
         "history"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-mapcrunch"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -185,14 +161,11 @@
         "architecture"
       ],
       "contentIds": [
-        "c-architecture-portfolio",
-        "c-arch-shanghai",
         "c-yixi-architecture-walk",
         "c-yixi-building-code"
       ],
       "resourceIds": [
-        "r-archdaily",
-        "r-gooood"
+        "r-archdaily"
       ],
       "status": "active",
       "ready": true
@@ -206,9 +179,7 @@
       "contentIds": [
         "c-music-beethoven-five"
       ],
-      "resourceIds": [
-        "r-chenli-music"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": true
     },
@@ -219,9 +190,7 @@
         "film"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-film-mooc"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -234,9 +203,7 @@
       "contentIds": [
         "c-runway-motion"
       ],
-      "resourceIds": [
-        "r-media-storm-ai"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": true
     },
@@ -247,10 +214,7 @@
         "law"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-law-database",
-        "r-court-cases"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -261,9 +225,7 @@
         "history"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-science-history"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -274,9 +236,7 @@
         "psychology"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-cas-psychology"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -290,9 +250,7 @@
         "c-craft-paper-cutting",
         "c-craft-space-tie-dye"
       ],
-      "resourceIds": [
-        "r-ich"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": true
     },
@@ -303,7 +261,6 @@
         "style"
       ],
       "contentIds": [
-        "c-royal-ruby",
         "c-emerald",
         "c-sapphire-colors"
       ],
@@ -320,9 +277,7 @@
         "photo"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-nasa-apod"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -333,9 +288,7 @@
         "science"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-phet"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -346,13 +299,10 @@
         "history"
       ],
       "contentIds": [
-        "c-arch-shanghai",
         "c-yixi-architecture-walk",
         "c-yixi-building-code"
       ],
-      "resourceIds": [
-        "r-national-museum-video"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": true
     },
@@ -535,8 +485,7 @@
       ],
       "contentIds": [],
       "resourceIds": [
-        "r-digital-palace",
-        "r-ich"
+        "r-digital-palace"
       ],
       "status": "active",
       "ready": true
@@ -583,9 +532,7 @@
         "art"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-style-color"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -730,9 +677,7 @@
         "food"
       ],
       "contentIds": [],
-      "resourceIds": [
-        "r-guokr"
-      ],
+      "resourceIds": [],
       "status": "active",
       "ready": false
     },
@@ -824,7 +769,7 @@
         "r-neal"
       ],
       "status": "active",
-      "ready": false
+      "ready": true
     },
     {
       "id": "d-leather",
@@ -877,6 +822,64 @@
       "contentIds": [
         "c-chopin-nocturne-op9-1",
         "c-debussy-prelude-moonlit-terrace"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-product-teardown",
+      "title": "产品内部的工程设计",
+      "categoryIds": [
+        "tech",
+        "science"
+      ],
+      "resourceIds": [],
+      "contentIds": [
+        "c-ifixit-iphone17pro-video"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-ev-range",
+      "title": "电动车为什么实际续航不同",
+      "categoryIds": [
+        "tech"
+      ],
+      "resourceIds": [],
+      "contentIds": [
+        "c-autohome-ev-range-board"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-fashion-business-ai",
+      "title": "服装品牌与技术创新",
+      "categoryIds": [
+        "style",
+        "business",
+        "ai"
+      ],
+      "resourceIds": [],
+      "contentIds": [
+        "c-pod-designer-brand-retail",
+        "c-pod-donghua-ai-fashion"
+      ],
+      "status": "active",
+      "ready": true
+    },
+    {
+      "id": "d-criminal-law-principles",
+      "title": "理解刑法的基本原则",
+      "categoryIds": [
+        "law"
+      ],
+      "resourceIds": [
+        "r-luoxiang"
+      ],
+      "contentIds": [
+        "c-luoxiang-legality-01"
       ],
       "status": "active",
       "ready": true

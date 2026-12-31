@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.3.0",
+  "release": "1.4.0",
   "updatedAt": "2027-01-01",
   "description": "长期资源入口，不包含个人档案。",
   "categories": [
@@ -56,7 +56,7 @@
     },
     {
       "id": "ai",
-      "name": "AI技能与创作",
+      "name": "AI学习与应用",
       "group": "skill"
     },
     {
@@ -103,38 +103,14 @@
       "id": "interview",
       "name": "人物访谈与演讲",
       "group": "open"
+    },
+    {
+      "id": "tech",
+      "name": "科技产品与汽车",
+      "group": "open"
     }
   ],
   "items": [
-    {
-      "id": "r-national-museum-video",
-      "title": "中国国家博物馆·视频",
-      "url": "https://www.chnmuseum.cn/sp/",
-      "publisher": "中国国家博物馆",
-      "categoryIds": [
-        "history",
-        "art"
-      ],
-      "format": "video",
-      "language": "zh",
-      "access": "unknown",
-      "description": "展览、考古及文物短片。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "appreciation",
-        "reviewedAt": "2026-12-31",
-        "reason": "博物馆官方视频目录按展览及藏品组织，机构来源明确。",
-        "scope": "核对公开目录；单集播放、时长和费用待具体确认，不把旧直播当新活动。",
-        "evidenceUrl": "https://www.chnmuseum.cn/sp/",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
     {
       "id": "r-digital-palace",
       "title": "数字故宫",
@@ -177,279 +153,6 @@
       "sessionMode": "flexible"
     },
     {
-      "id": "r-shanghai-museum",
-      "title": "上海博物馆",
-      "url": "https://www.shanghaimuseum.cn/",
-      "publisher": "上海博物馆",
-      "categoryIds": [
-        "art",
-        "history",
-        "craft"
-      ],
-      "format": "collection",
-      "language": "zh",
-      "access": "unknown",
-      "description": "从新版官网选择数字馆藏或线上展览。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-google-arts",
-      "title": "Google Arts & Culture",
-      "url": "https://artsandculture.google.com/?hl=zh-CN",
-      "publisher": "Google Arts & Culture",
-      "categoryIds": [
-        "art",
-        "history",
-        "architecture"
-      ],
-      "format": "interactive",
-      "language": "multilingual",
-      "access": "free",
-      "description": "浏览各地博物馆、艺术作品和线上展览。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-science-museum",
-      "title": "中国数字科技馆",
-      "url": "https://cdstm.cn/",
-      "publisher": "中国科学技术馆",
-      "categoryIds": [
-        "science"
-      ],
-      "format": "website",
-      "language": "zh",
-      "access": "unknown",
-      "description": "探索科学现象、技术专题和科普讲座。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-cas-science",
-      "title": "中国科学院·科学普及",
-      "url": "https://www.cas.cn/kx/",
-      "publisher": "中国科学院",
-      "categoryIds": [
-        "science"
-      ],
-      "format": "website",
-      "language": "zh",
-      "access": "unknown",
-      "description": "从科研机构的科普入口选择感兴趣的主题。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-science-history",
-      "title": "自然科学史研究所·科学传播",
-      "url": "https://www.ihns.ac.cn/kxcb_/",
-      "publisher": "中国科学院自然科学史研究所",
-      "categoryIds": [
-        "science",
-        "history",
-        "reading"
-      ],
-      "format": "article",
-      "language": "zh",
-      "access": "unknown",
-      "description": "科学思想、技术发明及历史背景。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-guokr",
-      "title": "果壳",
-      "url": "https://www.guokr.com/",
-      "publisher": "果壳",
-      "categoryIds": [
-        "science",
-        "reading",
-        "food"
-      ],
-      "format": "website",
-      "language": "zh",
-      "access": "mixed",
-      "description": "选择日常科学、自然或食品相关内容。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-phet",
-      "title": "PhET 中文互动模拟",
-      "url": "https://phet.colorado.edu/zh_CN/simulations/filter?type=html",
-      "publisher": "科罗拉多大学博尔德分校",
-      "categoryIds": [
-        "science"
-      ],
-      "format": "interactive",
-      "language": "zh",
-      "access": "free",
-      "description": "操作光学、自然选择、行星运动等互动实验。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "discovery",
-        "reviewedAt": "2026-12-31",
-        "reason": "大学研究型教育项目，中文HTML5模拟目录支持自然科学互动实验。",
-        "scope": "同日TinyFish读取实际模拟列表；页面需要脚本，未逐项运行。",
-        "evidenceUrl": "https://phet.colorado.edu/zh_CN/simulations/filter?type=html",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "r-iplant",
-      "title": "植物智 iPlant",
-      "url": "https://www.iplant.cn/",
-      "publisher": "中国科学院植物研究所",
-      "categoryIds": [
-        "science"
-      ],
-      "format": "collection",
-      "language": "zh",
-      "access": "unknown",
-      "description": "浏览物种百科及植物图像。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-iplant-app",
-      "title": "植物智·识别工具",
-      "url": "https://www.iplant.cn/app/",
-      "publisher": "中国科学院植物研究所",
-      "categoryIds": [
-        "science"
-      ],
-      "format": "app",
-      "language": "zh",
-      "access": "unknown",
-      "description": "散步时尝试拍摄陌生植物，核对物种资料。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "knowledge",
-        "reviewedAt": "2026-12-31",
-        "reason": "植物研究机构提供识别和百科说明，可结合自然观察核对物种。",
-        "scope": "同日TinyFish读取功能说明；未安装或验证识别准确性，不据此判断可食性。",
-        "evidenceUrl": "https://www.iplant.cn/app/",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "r-nasa-apod",
-      "title": "Astronomy Picture of the Day",
-      "url": "https://apod.nasa.gov/apod/",
-      "publisher": "NASA APOD",
-      "categoryIds": [
-        "science",
-        "photo"
-      ],
-      "format": "collection",
-      "language": "en",
-      "access": "free",
-      "description": "每日天文影像与说明，可借助翻译。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-cas-psychology",
-      "title": "中国科学院心理研究所·科普",
-      "url": "https://www.psych.cas.cn/kxcb/",
-      "publisher": "中国科学院心理研究所",
-      "categoryIds": [
-        "psychology",
-        "reading"
-      ],
-      "format": "article",
-      "language": "zh",
-      "access": "unknown",
-      "description": "阅读心理与行为科学内容。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-ted",
-      "title": "TED Talks",
-      "url": "https://www.ted.com/talks",
-      "publisher": "TED",
-      "categoryIds": [
-        "psychology",
-        "science",
-        "business",
-        "interview"
-      ],
-      "format": "video",
-      "language": "multilingual",
-      "access": "free",
-      "description": "按主题选择演讲；字幕以单集为准。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-law-database",
-      "title": "国家法律法规数据库",
-      "url": "https://flk.npc.gov.cn/",
-      "publisher": "全国人大",
-      "categoryIds": [
-        "law"
-      ],
-      "format": "reference",
-      "language": "zh",
-      "access": "free",
-      "description": "查阅法律原文，不作为个案法律意见。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-court-cases",
-      "title": "人民法院案例库",
-      "url": "https://rmfyalk.court.gov.cn/dist/home.html",
-      "publisher": "最高人民法院",
-      "categoryIds": [
-        "law"
-      ],
-      "format": "reference",
-      "language": "zh",
-      "access": "unknown",
-      "description": "选择真实案例，阅读事实和裁判理由；可能需登录。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
       "id": "r-luoxiang",
       "title": "罗翔说刑法·视频空间",
       "url": "https://space.bilibili.com/517327498",
@@ -462,111 +165,32 @@
       "access": "unknown",
       "description": "选择刑法、法理或社会议题视频。",
       "region": "CN",
-      "status": "pending_review",
-      "review": "needs_check"
-    },
-    {
-      "id": "r-lifeweek",
-      "title": "三联生活周刊",
-      "url": "https://www.lifeweek.com.cn/",
-      "publisher": "三联生活周刊",
-      "categoryIds": [
-        "reading",
-        "history",
-        "business",
-        "psychology",
-        "food"
-      ],
-      "format": "article",
-      "language": "zh",
-      "access": "mixed",
-      "description": "社会、文化、经济与生活方式报道。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-latepost",
-      "title": "晚点 LatePost",
-      "url": "https://www.latepost.com/",
-      "publisher": "晚点 LatePost",
-      "categoryIds": [
-        "business",
-        "interview"
-      ],
-      "format": "article",
-      "language": "zh",
-      "access": "unknown",
-      "description": "企业、产业变化和商业模式报道。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-ncpa-classical",
-      "title": "国家大剧院古典音乐频道",
-      "url": "https://ncpa-classic.cntv.cn/",
-      "publisher": "国家大剧院／央视网",
-      "categoryIds": [
-        "music",
-        "art"
-      ],
-      "format": "audio",
-      "language": "zh",
-      "access": "unknown",
-      "description": "选择音乐作品或赏析。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-chenli-music",
-      "title": "陈立讲音乐",
-      "url": "https://ncpa-classic.cntv.cn/clt/index.shtml",
-      "publisher": "国家大剧院古典音乐频道",
-      "categoryIds": [
-        "music"
-      ],
-      "format": "video",
-      "language": "zh",
-      "access": "unknown",
-      "description": "从交响曲赏析开始。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
+      "status": "active",
+      "review": "verified",
       "quality": {
-        "profile": "appreciation",
-        "reviewedAt": "2026-12-31",
-        "reason": "国家大剧院古典音乐频道有陈立交响曲赏析及具体节目目录。",
-        "scope": "核对栏目及节目介绍；实际播放、单集时长和费用未验证。",
-        "evidenceUrl": "https://ncpa-classic.cntv.cn/clt/index.shtml",
-        "fit": "大众自主兴趣；是否深入由个人决定",
+        "profile": "professional",
+        "reason": "法学公开讲解作者的原视频空间，可按主题自主浏览；具体节目仍按所涉专业依据筛选。",
+        "scope": "核对原账号具体罪刑法定和正当防卫节目页面，直接核对刑法第三条；并未核验频道全部观点或实际播放，不作为个案意见。",
+        "evidenceUrl": "https://space.bilibili.com/517327498",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主长期浏览；不等于每件作品均已筛选",
         "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "r-film-mooc",
-      "title": "扬州大学《影视鉴赏》",
-      "url": "https://www.icourse163.org/course/YZU-1449650164",
-      "publisher": "扬州大学／中国大学MOOC",
-      "categoryIds": [
-        "film",
-        "art"
-      ],
-      "format": "course",
-      "language": "zh",
-      "access": "unknown",
-      "description": "选择经典电影分析章节；开放时间以平台为准。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
+        "recheckReason": "复核来源、代表样本、访问与适用范围",
+        "depth": "entry",
+        "entrySamples": [
+          {
+            "title": "罪刑法定（一）",
+            "url": "https://www.bilibili.com/video/BV1PWNWeVETD/",
+            "reason": "作者原节目及明确法条主题"
+          },
+          {
+            "title": "正当防卫的难题与破题",
+            "url": "https://www.bilibili.com/video/BV1mJ4m147PG/",
+            "reason": "原作者公开普法节目；仅核对节目主题，不等于内容已独立审核"
+          }
+        ],
+        "basis": "中国大陆；2027-01-01核对官方转载中华人民共和国刑法第三条及具体节目来源。原账号其他内容须另行核对法条、时效及事实。"
+      }
     },
     {
       "id": "r-archdaily",
@@ -582,204 +206,31 @@
       "access": "mixed",
       "description": "欣赏建筑设计及公共空间案例。",
       "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-gooood",
-      "title": "谷德设计网",
-      "url": "https://www.gooood.cn/",
-      "publisher": "谷德设计网",
-      "categoryIds": [
-        "architecture",
-        "art"
-      ],
-      "format": "collection",
-      "language": "zh",
-      "access": "unknown",
-      "description": "浏览建筑、景观与室内项目。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-uisdc",
-      "title": "优设网",
-      "url": "https://www.uisdc.com/",
-      "publisher": "优设网",
-      "categoryIds": [
-        "ai",
-        "art",
-        "craft"
-      ],
-      "format": "article",
-      "language": "zh",
-      "access": "mixed",
-      "description": "选择设计、创意或 AI 教程。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-dji-pocket3",
-      "title": "Osmo Pocket 3 官方教程",
-      "url": "https://www.dji.com/osmo-pocket-3/video",
-      "publisher": "DJI",
-      "categoryIds": [
-        "photo"
-      ],
-      "format": "video",
-      "language": "multilingual",
-      "access": "free",
-      "description": "设备操作与拍摄模式。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
+      "status": "active",
+      "review": "verified",
       "quality": {
-        "profile": "skill",
-        "reviewedAt": "2026-12-31",
-        "reason": "设备官方教程适合对应设备操作及实拍前参考。",
-        "scope": "核对官方教程页；未逐个播放，功能以固件和设备为准。",
-        "evidenceUrl": "https://www.dji.com/osmo-pocket-3/video",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "version": "Osmo Pocket 3；核对固件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "r-dji-nano",
-      "title": "Osmo Nano 官方教程",
-      "url": "https://www.dji.com/nano/video",
-      "publisher": "DJI",
-      "categoryIds": [
-        "photo"
-      ],
-      "format": "video",
-      "language": "multilingual",
-      "access": "free",
-      "description": "拍摄参数、自动录制和素材传输。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "skill",
-        "reviewedAt": "2026-12-31",
-        "reason": "设备官方教程适合拍摄及传输前查阅。",
-        "scope": "核对官方教程页；未逐个播放，功能以固件和设备为准。",
-        "evidenceUrl": "https://www.dji.com/nano/video",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "version": "Osmo Nano；核对固件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "r-davinci",
-      "title": "DaVinci Resolve 官方培训",
-      "url": "https://www.blackmagicdesign.com/cn/products/davinciresolve/training",
-      "publisher": "Blackmagic Design",
-      "categoryIds": [
-        "photo"
-      ],
-      "format": "course",
-      "language": "multilingual",
-      "access": "free",
-      "description": "剪辑、调色与声音教程；部分资料需电脑。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "skill",
-        "reviewedAt": "2026-12-31",
-        "reason": "软件官方培训按剪辑、调色、声音等分类，可结合实际练习。",
-        "scope": "核对官方培训页面；未逐个试听，部分需电脑，按教材版本选择。",
-        "evidenceUrl": "https://www.blackmagicdesign.com/cn/products/davinciresolve/training",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-03-31",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "version": "以具体教材注明的DaVinci Resolve版本为准",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "r-media-storm-edit",
-      "title": "影视飓风·剪辑全能必修课",
-      "url": "https://www.bilibili.com/cheese/play/ss847199644",
-      "publisher": "影视飓风／B站课堂",
-      "categoryIds": [
-        "photo"
-      ],
-      "format": "course",
-      "language": "zh",
-      "access": "paid",
-      "description": "剪辑工作流、A/B-roll、蒙太奇与调色。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "付费课程完整教学质量与当前适用版本尚未核验；保留个人购买入口。"
-    },
-    {
-      "id": "r-media-storm-ai",
-      "title": "影视飓风·AI实战课",
-      "url": "https://www.bilibili.com/cheese/play/ep2741027",
-      "publisher": "影视飓风／B站课堂",
-      "categoryIds": [
-        "ai",
-        "photo"
-      ],
-      "format": "course",
-      "language": "zh",
-      "access": "paid",
-      "description": "AI视频生成；第三方工具费用以实际账户为准。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "付费课程完整教学质量与当前适用版本尚未核验；保留个人购买入口。"
-    },
-    {
-      "id": "r-makeup-course",
-      "title": "浙江传媒学院《一刻钟学会：生活化妆》",
-      "url": "https://www.chinaooc.com.cn/course/642b5700af1f1b5d3ed13e27",
-      "publisher": "浙江传媒学院",
-      "categoryIds": [
-        "makeup",
-        "style"
-      ],
-      "format": "course",
-      "language": "zh",
-      "access": "unknown",
-      "description": "底妆、脸型、五官与整体造型演示。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-style-color",
-      "title": "湖南师范大学《穿出时尚—服饰的色彩搭配艺术》",
-      "url": "https://www.chinaooc.com.cn/course/69052e3c5345b68214577397",
-      "publisher": "湖南师范大学",
-      "categoryIds": [
-        "style",
-        "art"
-      ],
-      "format": "course",
-      "language": "zh",
-      "access": "unknown",
-      "description": "用实际穿搭场景理解配色；课程开放以平台为准。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
+        "profile": "appreciation",
+        "reason": "建筑案例及项目资料入口，便于探索空间和设计，而非仅看效果图。",
+        "scope": "核对上海旧厂房改造、沙美大楼改造项目正文及图集入口；设计方描述不等于独立验收。",
+        "evidenceUrl": "https://www.archdaily.com/zh",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主长期浏览；不等于每件作品均已筛选",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核来源、代表样本、访问与适用范围",
+        "depth": "entry",
+        "entrySamples": [
+          {
+            "title": "历史风貌区核心区改造",
+            "url": "https://www.archdaily.com/zh/1039900/shang-hai-jing-an-qu-jian-zhu-gai-zao-xiang-mu-dongqi-design-dong-qi-she-ji",
+            "reason": "具体结构和材料描述"
+          },
+          {
+            "title": "沙美大楼改造",
+            "url": "https://www.archdaily.com/zh/998286/huan-xing-fei-xu-sha-mei-da-lou-gai-zao-shi-suo-she-ji",
+            "reason": "具体历史建筑及改造范围"
+          }
+        ]
+      }
     },
     {
       "id": "r-gia",
@@ -822,97 +273,6 @@
       "sessionMode": "flexible"
     },
     {
-      "id": "r-ich",
-      "title": "中国非物质文化遗产网",
-      "url": "https://www.ihchina.cn/",
-      "publisher": "中国非物质文化遗产网",
-      "categoryIds": [
-        "craft",
-        "art",
-        "history"
-      ],
-      "format": "collection",
-      "language": "zh",
-      "access": "unknown",
-      "description": "浏览传统工艺、表演艺术与民俗。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-nmpa",
-      "title": "国家药监局·化妆品信息",
-      "url": "https://www.nmpa.gov.cn/hzhp/index.html",
-      "publisher": "国家药品监督管理局",
-      "categoryIds": [
-        "skincare"
-      ],
-      "format": "reference",
-      "language": "zh",
-      "access": "free",
-      "description": "查阅官方化妆品信息，不替代个体医疗意见。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "needs_check"
-    },
-    {
-      "id": "r-xiachufang",
-      "title": "下厨房",
-      "url": "https://www.xiachufang.com/",
-      "publisher": "下厨房",
-      "categoryIds": [
-        "food"
-      ],
-      "format": "collection",
-      "language": "zh",
-      "access": "mixed",
-      "description": "选择一种想尝试的食材或菜品。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-mooc",
-      "title": "中国大学MOOC",
-      "url": "https://www.icourse163.org/",
-      "publisher": "中国大学MOOC",
-      "categoryIds": [
-        "reading",
-        "style",
-        "craft",
-        "science"
-      ],
-      "format": "course",
-      "language": "zh",
-      "access": "mixed",
-      "description": "查找高校公开课程，不要求学完。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-bili-documentary",
-      "title": "B站纪录片索引",
-      "url": "https://www.bilibili.com/documentary/index/",
-      "publisher": "哔哩哔哩",
-      "categoryIds": [
-        "documentary",
-        "history",
-        "science"
-      ],
-      "format": "video",
-      "language": "zh",
-      "access": "mixed",
-      "description": "按人文、自然、科技、美食等选择纪录片。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
       "id": "r-yixi",
       "title": "一席",
       "url": "https://yixi.tv/",
@@ -928,28 +288,31 @@
       "access": "mixed",
       "description": "研究者、创作者及从业者的演讲。",
       "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-huzuo",
-      "title": "忽左忽右",
-      "url": "https://podcasts.apple.com/cn/podcast/%E5%BF%BD%E5%B7%A6%E5%BF%BD%E5%8F%B3/id1493503146",
-      "publisher": "JustPod",
-      "categoryIds": [
-        "interview",
-        "history",
-        "reading"
-      ],
-      "format": "podcast",
-      "language": "zh",
-      "access": "mixed",
-      "description": "历史、文化与社会议题长谈。",
-      "region": "CN",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
+      "status": "active",
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reason": "一席公开演讲入口，可按主题探索真实研究者、创作者和行业经历。",
+        "scope": "核对多篇实际公开讲稿（唐际根、郑岩）；入口不代表所有视频已播放或每个观点准确。",
+        "evidenceUrl": "https://yixi.tv/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主长期浏览；不等于每件作品均已筛选",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核来源、代表样本、访问与适用范围",
+        "depth": "entry",
+        "entrySamples": [
+          {
+            "title": "地下有个商王朝",
+            "url": "https://www.yixi.tv/h5/speech/480/",
+            "reason": "实际考古讲稿"
+          },
+          {
+            "title": "陶鬶的故事",
+            "url": "https://yixi.tv/h5/speech/678/",
+            "reason": "实际美术史讲稿"
+          }
+        ]
+      }
     },
     {
       "id": "r-neal",
@@ -965,67 +328,31 @@
       "access": "free",
       "description": "创意网页和互动可视化。",
       "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
-    },
-    {
-      "id": "r-radio-garden",
-      "title": "Radio Garden",
-      "url": "https://radio.garden/?hl=zh-Hans",
-      "publisher": "Radio Garden",
-      "categoryIds": [
-        "music",
-        "history"
-      ],
-      "format": "interactive",
-      "language": "multilingual",
-      "access": "free",
-      "description": "转动地球仪，聆听其他城市的直播电台。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
-      "quality": {
-        "profile": "appreciation",
-        "reviewedAt": "2026-12-31",
-        "reason": "全球电台地图结合声音与地理探索，适合自主体验。",
-        "scope": "同日TinyFish读取中文界面及电台目录；需JS，实际播放与地区可用性未验证。",
-        "evidenceUrl": "https://radio.garden/?hl=zh-Hans",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
-    },
-    {
-      "id": "r-mapcrunch",
-      "title": "MapCrunch",
-      "url": "https://www.mapcrunch.com/",
-      "publisher": "MapCrunch",
-      "categoryIds": [
-        "history",
-        "architecture"
-      ],
-      "format": "interactive",
-      "language": "en",
-      "access": "free",
-      "description": "随机街景探索，依赖地图服务。",
-      "region": "overseas",
-      "status": "pending_review",
-      "review": "entry_only",
+      "status": "active",
+      "review": "verified",
       "quality": {
         "profile": "discovery",
-        "reviewedAt": "2026-12-31",
-        "reason": "随机街景具有明确互动方式与地区筛选，可探索地理和空间。",
-        "scope": "核对网页界面及说明；地图加载、真机访问未验证。",
-        "evidenceUrl": "https://www.mapcrunch.com/",
-        "fit": "大众自主兴趣；是否深入由个人决定",
-        "recheckAfter": "2027-06-30",
-        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
-        "depth": "pending"
-      },
-      "reviewReason": "V1.2 复核：既有审核仅覆盖目录、节目简介、入口说明或未实测的互动功能；缺少本层所需的实质内容/多个代表样本。保留原依据，待后续核验。"
+        "reason": "独立互动作品入口，实际具体项目适合轻量发现科学与设计。",
+        "scope": "核对宇宙尺度互动页面与原已审核深海项目，未逐项运行全部互动。",
+        "evidenceUrl": "https://neal.fun/",
+        "reviewedAt": "2027-01-01",
+        "fit": "自主长期浏览；不等于每件作品均已筛选",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "复核来源、代表样本、访问与适用范围",
+        "depth": "entry",
+        "entrySamples": [
+          {
+            "title": "The Size of Space",
+            "url": "https://neal.fun/size-of-space/",
+            "reason": "具体互动项目及来源说明"
+          },
+          {
+            "title": "深海",
+            "url": "https://neal.fun/zh/deep-sea/",
+            "reason": "原库已审核具体互动内容"
+          }
+        ]
+      }
     }
   ]
 }

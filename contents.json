@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "1.0.0",
+  "release": "1.1.0",
   "updatedAt": "2026-12-31",
   "description": "具体文章、视频、节目及体验；个人探索状态在客户端单独保存。",
   "items": [
@@ -24,7 +24,17 @@
       "region": "overseas",
       "resourceId": "r-neal",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "discovery",
+        "reviewedAt": "2026-12-31",
+        "reason": "图文按海洋深度组织，明确作者，适合中文短时互动探索。",
+        "scope": "已读取页面文字与正文；未真机操作，不是专业分类学资料。",
+        "evidenceUrl": "https://neal.fun/zh/deep-sea/",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "c-otters",
@@ -47,7 +57,17 @@
       "region": "CN",
       "resourceId": "r-yixi",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2026-12-31",
+        "reason": "野生动物保护工作者分享三江源水獭调查，讲稿可直接阅读，真实研究与故事结合。",
+        "scope": "已读公开讲稿；未实际播放，内容反映2023年报告。",
+        "evidenceUrl": "https://www.yixi.tv/h5/speech/1219/",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "c-art-trip-intro",
@@ -61,12 +81,26 @@
       "format": "podcast",
       "language": "zh",
       "access": "unknown",
-      "minutes": null,
+      "minutes": {
+        "min": 4,
+        "max": 4,
+        "estimated": false
+      },
       "description": "了解从博物馆和美术馆展开艺术旅行的方式。",
       "region": "CN",
       "resourceId": null,
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "艺术记者的节目介绍，适合短时判断是否喜欢博物馆旅行。",
+        "scope": "核对节目页、简介与4分钟时长；未实际播放。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/668ce4ae8fcadceb900cbfb0",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "c-art-trip-chendanqing",
@@ -80,12 +114,26 @@
       "format": "podcast",
       "language": "zh",
       "access": "unknown",
-      "minutes": null,
+      "minutes": {
+        "min": 43,
+        "max": 43,
+        "estimated": false
+      },
       "description": "艺术游历、创作和美术馆建设的故事。",
       "region": "CN",
       "resourceId": null,
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "画家与艺术写作者讨论美术馆实践，有明确时间轴可选段。",
+        "scope": "核对参与者、节目主题与43分钟时长；未实际播放。",
+        "evidenceUrl": "https://xiaoyuzhoufm.com/episode/68311ed641ef875a12ef25ea",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "c-archaeology-china",
@@ -99,12 +147,26 @@
       "format": "podcast",
       "language": "zh",
       "access": "unknown",
-      "minutes": null,
+      "minutes": {
+        "min": 94,
+        "max": 94,
+        "estimated": false
+      },
       "description": "听考古与早期中国文明的谈话。",
       "region": "CN",
       "resourceId": "r-huzuo",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "knowledge",
+        "reviewedAt": "2026-12-31",
+        "reason": "历史写作与考古主题长谈，明确节目来源，适合沉浸探索。",
+        "scope": "核对节目简介、参与者及94分钟时长；未试听全文，不作为最新考古综述。",
+        "evidenceUrl": "https://www.xiaoyuzhoufm.com/episode/61c057b8751c0724dbe59dfd",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "c-bronze-city",
@@ -123,8 +185,9 @@
       "description": "从博物馆展陈认识历史。",
       "region": "CN",
       "resourceId": null,
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前仅有初步入口资料，待人工核验实际内容价值、适用性及访问条件。"
     },
     {
       "id": "c-runway-motion",
@@ -147,7 +210,18 @@
       "region": "overseas",
       "resourceId": null,
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "skill",
+        "reviewedAt": "2026-12-31",
+        "reason": "官方图生视频指南，针对运动、镜头与时序提示词提供示例，可结合实际练习。",
+        "scope": "已阅读英文指南；阅读免费，实际生成费用和权益未核验。",
+        "evidenceUrl": "https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-03-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件",
+        "version": "Runway Gen-4.5；不同模型可能变化"
+      }
     },
     {
       "id": "c-architecture-portfolio",
@@ -160,7 +234,7 @@
       ],
       "format": "article",
       "language": "zh",
-      "access": "unknown",
+      "access": "paid",
       "minutes": {
         "min": 10,
         "max": 20,
@@ -169,8 +243,9 @@
       "description": "欣赏作品集的构图、排版与表达方式。",
       "region": "overseas",
       "resourceId": "r-archdaily",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "页面标示订阅者专属，未完整核验；暂不参与默认推荐。"
     },
     {
       "id": "c-arch-shanghai",
@@ -192,8 +267,9 @@
       "description": "通过书籍介绍了解上海现代建筑案例。",
       "region": "CN",
       "resourceId": "r-gooood",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "当前为图书介绍及推广页，非完整建筑鉴赏内容。"
     },
     {
       "id": "c-ruby",
@@ -217,7 +293,17 @@
       "region": "overseas",
       "resourceId": "r-gia",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "宝石专业机构提供图文、矿物属性和处理说明，适合审美与科普入门。",
+        "scope": "已读取中文正文；不用于投资、购买或鉴定个体宝石。",
+        "evidenceUrl": "https://www.gia.edu/CN/ruby",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     },
     {
       "id": "c-royal-ruby",
@@ -240,8 +326,9 @@
       "description": "了解红宝石的文化历史与常见处理。",
       "region": "overseas",
       "resourceId": "r-gia",
-      "status": "active",
-      "review": "entry_only"
+      "status": "pending_review",
+      "review": "entry_only",
+      "reviewReason": "与较完整的GIA红宝石百科重叠，内容发表于2013年并有商业指导背景；保留以供自选。"
     },
     {
       "id": "c-corundum",
@@ -264,7 +351,17 @@
       "region": "overseas",
       "resourceId": "r-gia",
       "status": "active",
-      "review": "entry_only"
+      "review": "verified",
+      "quality": {
+        "profile": "appreciation",
+        "reviewedAt": "2026-12-31",
+        "reason": "专业宝石项目提供不同产地和颜色的样本图像，便于欣赏比较。",
+        "scope": "已读取图文样本目录；不作购买或鉴定建议。",
+        "evidenceUrl": "https://www.gia.edu/CN/gia-gem-corundum",
+        "fit": "大众自主兴趣；是否深入由个人决定",
+        "recheckAfter": "2027-12-31",
+        "recheckReason": "到期后由维护者复核入口、内容与适用条件"
+      }
     }
   ]
 }

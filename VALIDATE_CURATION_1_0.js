@@ -43,7 +43,8 @@ function linkKey(u){if(u===null)return null;if(typeof u!=='string')return null;c
  const q=(m[4]||'').slice(1).split('&').filter(Boolean).filter(k=>!/^utm_[a-z_]+=|^(spm_id_from|from_spmid|vd_source|fbclid|gclid|dclid|msclkid|igshid|mc_cid|mc_eid)=/i.test(k)).join('&');
  return host+p+(q?'?'+q:'')+(m[5]||'');
 }
-function privateData(raw){if(typeof raw==='string'){need(raw.length<=8*1024*1024,'private-size');try{raw=JSON.parse(raw)}catch(_){throw new SyncError('private-json')}}
+function bytes(s){let n=0;for(const c of s){const p=c.codePointAt(0);n+=p<128?1:p<2048?2:p<65536?3:4;if(n>8*1024*1024)return n;}return n;}
+function privateData(raw){if(typeof raw==='string'){need(bytes(raw)<=8*1024*1024,'private-size');try{raw=JSON.parse(raw)}catch(_){throw new SyncError('private-json')}}else need(bytes(JSON.stringify(raw)||'')<=8*1024*1024,'private-size');
  need(keys(raw,['schema','scope','includeText','items','updatedAt'])&&Object.keys(raw).length===5&&raw.schema==='interest-explorer-sync/1'&&raw.scope==='public-only'&&typeof raw.includeText==='boolean'&&ts(raw.updatedAt)&&Array.isArray(raw.items)&&raw.items.length<=50000,'private-schema');
  const seen=new Set(),links=new Set(),rows=new Map();for(const x of raw.items){need(obj(x)&&!seen.has(x.id),'private-id');const v=normalizedRow(x,{includeText:raw.includeText});need(v&&equal(v,x),'private-row');seen.add(x.id);rows.set(x.id,x);if(x.url)links.add(linkKey(x.url));}
  need(equal([...raw.items].sort((a,b)=>a.id.localeCompare(b.id)),raw.items),'private-order');
@@ -81,7 +82,7 @@ function audit(input){
  if(!readOnly&&B.m.minClientVersion&&(!A.m.minClientVersion||cmp(A.m.minClientVersion,B.m.minClientVersion)<0))issue('minimum-client-regressed');
  const matureBefore=B.m.lifecycleStage==='mature'||B.expected.activeContents>=B.target;
  if(B.m.lifecycleStage==='mature'&&A.m.lifecycleStage!=='mature')issue('mature-stage-regressed');
- if(!readOnly&&A.expected.activeContents>=A.target&&A.m.lifecycleStage!=='mature')issue('mature-stage-marker-required');
+ if(!readOnly&&(matureBefore||A.expected.activeContents>=A.target)&&A.m.lifecycleStage!=='mature')issue('mature-stage-marker-required');
  const reMap=new Map(),declared=new Map(),identityChanges=new Map(),evidence=new Set(input?.workIdentityReviewedIds||[]);
  for(const r of input?.reentries||[]){if(!obj(r)||!id(r.id)||!sha(r.commit)||!linkKey(r.url)||reMap.has(r.id))issue('reentry-proof-invalid');else reMap.set(r.id,r);}
  for(const r of input?.retirements||[]){if(!obj(r)||!id(r.id)||!['completed','quality','duplicate','invalid-link','outdated','replacement','balance'].includes(r.reason)||typeof r.evidence!=='string'||!r.evidence.trim()||declared.has(r.id))issue('retirement-plan-invalid');else declared.set(r.id,r);}
@@ -97,7 +98,7 @@ function audit(input){
   if(B.urls.has(linkKey(x.url))&&B.urls.get(linkKey(x.url))!==k)issue('previous-work-new-id');
   if(B.alias.has(k))issue('previous-alias-reused');
   if(x.kind==='content'&&!qualified(x,date,A.ret))issue('new-content-not-eligible');
-  if(x.kind==='source'&&(x.review!=='verified'||!x.quality))issue('new-source-not-verified');
+  if(x.kind==='source'){const q=x.quality;if(x.review!=='verified'||!q||!['entry','content','comparison','evidence'].includes(q.depth)||!Array.isArray(q.entrySamples)||!q.entrySamples.length||!q.reviewedAt||q.reviewedAt>date||q.recheckAfter&&q.recheckAfter<date||x.expiresAt&&x.expiresAt<date)issue('new-source-not-verified');}
   if(!fresh)continue; // Old pending promotion is not a truly new work.
   const re=reMap.get(k);
   if(re){usedReentries.add(k);if(linkKey(re.url)!==linkKey(x.url))issue('reentry-link-mismatch');reentries++;if(x.kind==='content'&&A.counts[x.primaryCategoryId])A.counts[x.primaryCategoryId].reentry++;}
@@ -111,7 +112,8 @@ function audit(input){
  for(const [k,x] of B.rows){const y=A.rows.get(k),removed=!y,paused=!!y&&x.status==='active'&&y.status!=='active';if(!removed&&!paused)continue;
   const r=declared.get(k);if(!r){issue('retirement-plan-required');continue;}usedPlans.add(k);retired++;
   const personalOrCapacity=['completed','replacement','balance'].includes(r.reason);
-  if(removed||personalOrCapacity){if(!gateOK||!minOK||r.historyProtected!==true)issue('retirement-release-gate');}
+  if(x.kind==='source'&&r.reason==='balance')issue('source-not-l2-capacity');
+  if(removed||personalOrCapacity){if(!gateOK||!minOK||r.historyProtected!==true)issue('retirement-release-gate');if(!privateValid)issue('retirement-private-required');}
   else if(['quality','invalid-link','outdated','duplicate'].includes(r.reason))objectivePaused++;
   if(r.reason==='completed'){const ar=P?.rows.get(k);if(x.kind!=='content'||!privateValid||!complete(ar,x)||!ar.url||linkKey(ar.url)!==linkKey(x.url)||!ts(ar.markedAt)||Date.parse(asOf)-Date.parse(ar.markedAt)<7*DAY)issue('completion-retirement-ineligible');}
   if(r.reason==='replacement'){const replacement=A.rows.get(r.replacementId);if(!replacement||!introduced.has(replacement.id)||replacement.kind!==x.kind||!replacement.categoryIds?.some(c=>x.categoryIds?.includes(c)))issue('replacement-not-established');}
